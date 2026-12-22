@@ -542,24 +542,46 @@
         }
       ]
     },
-    "AKI": {
-      "jp": "秋芳洞",
-      "name": "Akiyoshido",
-      "lat": 34.23,
-      "lon": 131.3,
-      "label": "b",
+    "HAG": {
+      "jp": "萩",
+      "name": "Hagi",
+      "lat": 34.41,
+      "lon": 131.4,
+      "label": "t",
       "kultur": [
         {
-          "text": "Akiyoshido: Tropfsteinhöhle mit Sinterterrassen",
-          "maps": "Akiyoshido Cave"
+          "text": "Samurai-Viertel Horiuchi mit Lehmmauern",
+          "maps": "Horiuchi Samurai District Hagi"
         },
         {
-          "text": "Akiyoshidai: Karstplateau mit Kalksteinfeldern",
-          "maps": "Akiyoshidai Karst Plateau"
+          "text": "Burgruine im Shizuki-Park",
+          "maps": "Hagi Castle Ruins Shizuki Park"
+        },
+        {
+          "text": "Shokasonjuku: Schule von Yoshida Shoin, UNESCO-Welterbe",
+          "maps": "Shokasonjuku Academy"
+        },
+        {
+          "text": "Hagi-yaki-Töpfereien, viele mit Verkauf",
+          "maps": "Hagi ware pottery Hagi"
         }
       ],
-      "essen": [],
-      "trinken": []
+      "essen": [
+        {
+          "text": "Natsumikan, Hagis Sommerzitrusfrucht, als Saft oder Süßes",
+          "maps": "Hagi natsumikan"
+        },
+        {
+          "text": "Kensaki-Tintenfisch",
+          "maps": "Hagi Sea Mart"
+        }
+      ],
+      "trinken": [
+        {
+          "text": "Sake aus Hagi, z. B. Toyo Bijin",
+          "maps": "Sumikawa Shuzo Toyo Bijin"
+        }
+      ]
     },
     "HIR": {
       "jp": "広島",
@@ -1154,23 +1176,23 @@
       "tag": 15,
       "wochentag": "Mo",
       "region": "Yamaguchi",
-      "titel": "Tropfsteinhöhle und weiter nach Hiroshima",
+      "titel": "Samuraistadt Hagi und weiter nach Hiroshima",
       "art": "car",
       "stopps": [
         "NAG",
-        "AKI",
+        "HAG",
         "HIR"
       ],
       "tags": [
-        "Auto ~175 km"
+        "Auto ~195 km"
       ],
       "plan": [
-        "Ausschlafen und morgens noch ein Bad, heute ist wenig zu fahren.",
-        "Akiyoshido (30 min), eine der größten Tropfsteinhöhlen Japans, und die Karst-Hochebene Akiyoshidai darüber.",
-        "Über den Chugoku-Expressway nach Hiroshima (ca. 1:45 h), Auto für zwei Nächte parken."
+        "Morgens noch ein Bad, dann nach Hagi (40 min).",
+        "Hagi: Samurai-Viertel mit Lehmmauern, Burgruine im Shizuki-Park und Hagi-yaki-Töpfereien.",
+        "Über den Chugoku-Expressway nach Hiroshima (ca. 2 h), Auto für zwei Nächte parken."
       ],
       "essen": "Okonomiyaki im Okonomimura: drei Etagen voller kleiner Theken-Grills.",
-      "abseits": "Am Nachmittag in Hiroshima sein und den Abend ohne Programm in Nagarekawa verbringen.",
+      "abseits": "Hagi ist eine der ruhigsten Burgstädte Japans und kaum auf Tourrouten.",
       "uebernachtung": "Hiroshima, Nacht 1 von 2",
       "hotel": 7
     },
@@ -1550,20 +1572,20 @@
     {
       "tag": 15,
       "von": "NAG",
-      "nach": "AKI",
+      "nach": "HAG",
       "mittel": "Mietwagen",
-      "dauer": "ca. 30 min",
-      "strecke": "ca. 25 km",
+      "dauer": "ca. 40 min",
+      "strecke": "ca. 35 km",
       "preis": "",
       "hinweis": ""
     },
     {
       "tag": 15,
-      "von": "AKI",
+      "von": "HAG",
       "nach": "HIR",
       "mittel": "Mietwagen, Chugoku-Expressway",
-      "dauer": "ca. 1:45 h",
-      "strecke": "ca. 150 km",
+      "dauer": "ca. 2 h",
+      "strecke": "ca. 165 km",
       "preis": "Maut über ETC",
       "hinweis": "Auto in Hiroshima für zwei Nächte parken, ca. ¥1.000–2.500 pro Nacht."
     },
