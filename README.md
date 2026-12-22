@@ -11,7 +11,7 @@ Interaktive Reiseübersicht: Karte mit Zeitstrahl, Tagespläne, Orts-Highlights 
 | `japan/index.html` | Japan-Seite: liest `../trip.json` und zeigt Karte, Zeitstrahl und Tabellen. Muss bei Routenänderungen nicht angefasst werden. |
 | `tools/check.py` | Prüft `trip.json` auf Tippfehler und kaputte Verweise. |
 | `griechenland/index.html` | Roadtrip Griechenland: Karte mit Tagesansicht, kleineren Zielen und Abstechern pro Tag, Kosten. Eine Datei, Fotos sind eingebettet. Direkt zu einem Tag mit `#tag-5`. |
-| `tuerkei/index.html` | Roadtrip Türkei, gleich aufgebaut. |
+| `tuerkei/index.html` | Roadtrip Türkei, gleich aufgebaut. Verworfen (Dezember 2026, Entscheidung für Griechenland), bleibt als Archiv online und steht auf der Startseite nur noch klein unten. |
 
 Es gibt keinen Build-Schritt. Karte: Leaflet mit Kacheln von Esri und OpenStreetMap.
 
@@ -22,7 +22,7 @@ Es gibt keinen Build-Schritt. Karte: Leaflet mit Kacheln von Esri und OpenStreet
 | `/` | Übersicht mit allen drei Karten |
 | `/japan/` (oder `/jp`) | Japan-Trip |
 | `/griechenland/` (oder `/gr`) | Roadtrip Griechenland |
-| `/tuerkei/` (oder `/tr`) | Roadtrip Türkei |
+| `/tuerkei/` (oder `/tr`) | Roadtrip Türkei (verworfen, Archiv) |
 
 Jede Karte hat oben einen Link „← Alle Karten“ zurück zur Übersicht. Alte Links wie `/#tag-12` leitet die Übersicht auf `/japan/#tag-12` weiter. Die Kurzadressen stehen in `netlify.toml`. Die beiden Roadtrip-Seiten brauchen kein `trip.json`, man kann sie auch lokal per Doppelklick öffnen.
 
