@@ -64,6 +64,8 @@ for i, h in enumerate(hotels):
 paare = {(t.get("tag"), a, b) for t in tage for a, b in zip(t.get("stopps", []), t.get("stopps", [])[1:])}
 for v in T.get("verbindungen", []):
     k = (v.get("tag"), v.get("von"), v.get("nach"))
+    if v.get("art") and v["art"] not in ARTEN:
+        fehler.append(f"Verbindung {k}: art '{v['art']}' unbekannt")
     if k not in paare:
         fehler.append(f"Verbindung {k}: passt zu keinem Stopp-Paar in 'tage'")
 fehlt = paare - {(v.get("tag"), v.get("von"), v.get("nach")) for v in T.get("verbindungen", [])}

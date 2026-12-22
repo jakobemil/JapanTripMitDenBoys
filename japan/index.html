@@ -286,7 +286,7 @@ if(on)L.polyline(pts,{color:"#d93a1f",weight:w+12,opacity:.35,interactive:false}
 L.polyline(pts,{color:"#fff",weight:w+4,opacity:op*.9,interactive:false}).addTo(LY);
 L.polyline(pts,{color:COL[md],weight:on?w+2:w,opacity:on?1:op,dashArray:md==="fl"?"8 8":md==="tr"?"2 9":md==="sk"?"14 6":null,lineCap:"round",interactive:false}).addTo(LY);
 if(day&&VB[key])L.polyline(pts,{color:"#000",opacity:.01,weight:22,interactive:true,bubblingMouseEvents:false}).addTo(LY).on("click",()=>{stop();showConn(+day,a,b)}).bindTooltip(`${P[a][1]} → ${P[b][1]}: ${VB[key].dauer}`,{sticky:true,className:"lab"})};
-const trunk=[];Object.keys(S).forEach(d=>{const [md,st]=S[d];if(md==="car"||md==="fl"||md==="sk")for(let i=0;i<st.length-1;i++)trunk.push([st[i],st[i+1],md,d])});
+const trunk=[];Object.keys(S).forEach(d=>{const [md,st]=S[d];if(md==="car"||md==="fl"||md==="sk")for(let i=0;i<st.length-1;i++)trunk.push([st[i],st[i+1],(VB[d+"|"+st[i]+"|"+st[i+1]]||{}).art||md,d])});
 const DIR={l:"left",r:"right",t:"top",b:"bottom"};
 const draw=()=>{LY.clearLayers();const small=mb.clientWidth<600,day=sel?S[sel]:null,ds=day?day[1]:[];
 trunk.forEach(t=>seg(t[0],t[1],t[2],sel?3:4,sel?.35:.95,t[3]));
@@ -309,7 +309,7 @@ tl+=D.map((d,i)=>{const st=S[d[1]][1],last=P[st[st.length-1]][1].split(" ")[0];r
 $("tl").innerHTML=tl;
 const pan=$("pan");
 const showAll=()=>{sel=null;selP=null;selC=null;document.querySelectorAll(".dbtn").forEach(b=>{b.classList.remove("sel");b.setAttribute("aria-selected","false")});
-pan.innerHTML=`<div class="dhead"><b>17</b><div><span>Nächte, 8.–25. März</span><h2>Die ganze Route</h2></div></div><ul class="chips"><li class="car">Mietwagen 10.–18.3.</li><li>Shinkansen 21.3.</li><li>Flug 9.3.</li></ul><ul class="pl">${NL.map(n=>`<li><button class="lnk" type="button" data-p="${n[4]}">${n[0]}</button>: ${n[1]}, ${n[2]}</li>`).join("")}</ul><p class="small">Einen Ort antippen für Kultur, Essen und Trinken, oder einen Tag im Zeitstrahl wählen.</p>`;
+pan.innerHTML=`<div class="dhead"><b>17</b><div><span>Nächte, 8.–25. März</span><h2>Die ganze Route</h2></div></div><ul class="chips"><li class="car">Mietwagen 9.–18.3.</li><li>Shinkansen 21.3.</li><li>Flug 9.3.</li></ul><ul class="pl">${NL.map(n=>`<li><button class="lnk" type="button" data-p="${n[4]}">${n[0]}</button>: ${n[1]}, ${n[2]}</li>`).join("")}</ul><p class="small">Einen Ort antippen für Kultur, Essen und Trinken, oder einen Tag im Zeitstrahl wählen.</p>`;
 flyTo(overview())};
 pan.addEventListener("click",e=>{const b=e.target.closest("[data-p],[data-d],[data-c]");if(!b)return;stop();if(b.dataset.c){const c=b.dataset.c.split("|");showConn(+c[0],c[1],c[2])}else b.dataset.p?showPlace(b.dataset.p):pick(b.dataset.d,true)});
 const visits=k=>Object.keys(S).map(Number).filter(d=>S[d][1].includes(k));
@@ -336,7 +336,7 @@ pan.scrollTop=0;
 const near=Object.keys(P).filter(j=>j!==k&&Math.abs(P[j][2]-p[2])<.35&&Math.abs(P[j][3]-p[3])<.25&&j!=="HND");
 flyTo(fit([k,...near],.6,.4));try{history.replaceState(null,"","#ort-"+k.toLowerCase())}catch(e){}};
 const TM={car:"driving",tr:"transit",sk:"transit",loc:"transit",arr:"transit",dep:"transit"};
-const showConn=(day,a,b)=>{const key=day+"|"+a+"|"+b,v=VB[key];if(!v)return;selC=key;selP=null;const md=S[day][0],D0=D.find(x=>x[1]===String(day));
+const showConn=(day,a,b)=>{const key=day+"|"+a+"|"+b,v=VB[key];if(!v)return;selC=key;selP=null;const md=v.art||S[day][0],D0=D.find(x=>x[1]===String(day));
 const gm=TM[md]?`https://www.google.com/maps/dir/?api=1&origin=${P[a][3]},${P[a][2]}&destination=${P[b][3]},${P[b][2]}&travelmode=${TM[md]}`:"";
 const rowC=(l,x)=>x?`<tr><th scope="row">${l}</th><td>${x}</td></tr>`:"";
 pan.innerHTML=`<div class="dhead"><b>${day}</b><div><span>Verbindung am ${D0[2]}, ${day}. März</span><h2>${P[a][1]} → ${P[b][1]}</h2></div></div><ul class="chips"><li class="${md==="car"?"car":""}">${{car:"Mietwagen",tr:"Zug, Fähre",sk:"Shinkansen",fl:"Flug",loc:"Vor Ort",arr:"Ankunft",dep:"Abreise"}[md]}</li><li>${v.dauer}</li></ul><table class="ctab">${rowC("Verkehrsmittel",v.mittel)}${rowC("Dauer",v.dauer)}${rowC("Strecke",v.strecke)}${rowC("Preis",v.preis)}${rowC("Hinweis",v.hinweis)}</table><p class="small">Zeiten und Entfernungen sind Richtwerte.</p><div class="pact">${gm?`<a class="btn on" href="${gm}" target="_blank" rel="noopener">Route in Google Maps</a>`:""}<button class="btn" type="button" data-d="${day}">Ganzer Tag ${day}. März</button></div><p>Start: <button class="lnk" type="button" data-p="${a}">${P[a][1]}</button>, Ziel: <button class="lnk" type="button" data-p="${b}">${P[b][1]}</button></p>`;

@@ -55,15 +55,15 @@ Jede Karte hat oben einen Link „← Alle Karten“ zurück zur Übersicht. Alt
 
 ```json
 {
-  "tag": 12, "wochentag": "Fr", "region": "Yamaguchi",
+  "tag": 14, "wochentag": "So", "region": "Yamaguchi",
   "titel": "Kanmon-Straße, Fischmarkt und Torii an der Klippe",
   "art": "car",
-  "stopps": ["BEP", "KAN", "TSU", "MOT", "NAG"],
-  "tags": ["Auto ~260 km", "Langer Tag"],
+  "stopps": ["FUK", "KAN", "TSU", "MOT", "NAG"],
+  "tags": ["Auto ~200 km", "Langer Tag"],
   "plan": ["Erster Punkt", "Zweiter Punkt"],
   "essen": "…", "abseits": "…",
   "uebernachtung": "Nagato Yumoto, 1 Nacht",
-  "hotel": 3
+  "hotel": 6
 }
 ```
 
@@ -75,11 +75,11 @@ Jede Karte hat oben einen Link „← Alle Karten“ zurück zur Übersicht. Alt
 **`verbindungen`**: Infos zu jeder Strecke zwischen zwei Stopps eines Tages. Erscheinen beim Klick auf die Linie in der Karte und in der Tagesansicht.
 
 ```json
-{ "tag": 12, "von": "BEP", "nach": "KAN", "mittel": "Mietwagen, Higashi-Kyushu-Expressway",
-  "dauer": "ca. 2 h", "strecke": "ca. 130 km", "preis": "Maut über ETC", "hinweis": "…" }
+{ "tag": 14, "von": "FUK", "nach": "KAN", "mittel": "Mietwagen, Kyushu-Autobahn",
+  "dauer": "ca. 1:30 h", "strecke": "ca. 90 km", "preis": "Maut über ETC", "hinweis": "…" }
 ```
 
-`tag`, `von` und `nach` müssen zu zwei aufeinanderfolgenden `stopps` des Tages passen. Ändert ihr die Stopps eines Tages, meldet `tools/check.py` fehlende oder überflüssige Verbindungen.
+`tag`, `von` und `nach` müssen zu zwei aufeinanderfolgenden `stopps` des Tages passen. Optional `art` setzt die Linie für diese eine Strecke, wenn sie anders ist als der Tag (am 9.3. ist der Tag ein Flug, die Fahrten danach haben `"art": "car"`). Ändert ihr die Stopps eines Tages, meldet `tools/check.py` fehlende oder überflüssige Verbindungen.
 
 **`hotels`**: erscheinen auf der Seite als ToDos in der Checkliste „Vor der Reise erledigen“ (und als Kostenposten). `ort` (Kürzel), `naechte`, `stadt`, `empfehlung`, `alternativen`, `preis` (Text), `hinweis`, `preisMin`/`preisMax` in Yen pro Nacht für den Budget-Rechner, `anzahlNaechte`.
 

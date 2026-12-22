@@ -100,91 +100,192 @@
         }
       ]
     },
-    "FUK": {
-      "jp": "福岡",
-      "name": "Fukuoka",
-      "lat": 33.59,
-      "lon": 130.4,
+    "KMI": {
+      "jp": "宮崎空港",
+      "name": "Flughafen Miyazaki",
+      "lat": 31.88,
+      "lon": 131.45,
+      "label": "r",
+      "klein": true,
+      "kultur": [],
+      "essen": [],
+      "trinken": []
+    },
+    "AOS": {
+      "jp": "青島",
+      "name": "Aoshima",
+      "lat": 31.8,
+      "lon": 131.47,
+      "label": "r",
+      "kultur": [
+        {
+          "text": "Aoshima-Schrein auf der kleinen Palmeninsel, Zugang über eine Brücke",
+          "maps": "Aoshima Shrine"
+        },
+        {
+          "text": "Oni no Sentakuita: gerippte Felsplatten rund um die Insel, das „Waschbrett des Teufels“",
+          "maps": "Oni no Sentakuita Aoshima"
+        }
+      ],
+      "essen": [],
+      "trinken": []
+    },
+    "UDO": {
+      "jp": "鵜戸神宮",
+      "name": "Udo-Jingu",
+      "lat": 31.65,
+      "lon": 131.47,
+      "label": "r",
+      "kultur": [
+        {
+          "text": "Schrein in einer Meereshöhle an der Steilküste, Eintritt frei",
+          "maps": "Udo Jingu"
+        },
+        {
+          "text": "Undama: Glückskugeln aus Ton auf den Felsen in der Brandung werfen",
+          "maps": "Udo Jingu undama"
+        },
+        {
+          "text": "Aussichtspunkt Horikiri-Pass an der Küstenstraße R220",
+          "maps": "Horikiri Pass Nichinan"
+        }
+      ],
+      "essen": [],
+      "trinken": []
+    },
+    "MYZ": {
+      "jp": "宮崎",
+      "name": "Miyazaki",
+      "lat": 31.91,
+      "lon": 131.42,
       "label": "l",
       "kultur": [
         {
-          "text": "Kushida-Schrein, Herz des Yamakasa-Festes",
-          "maps": "Kushida Shrine Fukuoka"
+          "text": "Miyazaki-Schrein im Wald, dem ersten Kaiser Jimmu geweiht",
+          "maps": "Miyazaki Jingu"
         },
         {
-          "text": "Tochoji-Tempel mit großem Holzbuddha",
-          "maps": "Tochoji Temple Fukuoka"
-        },
-        {
-          "text": "Ohori-Park und Burgruine Maizuru",
-          "maps": "Ohori Park Fukuoka"
-        },
-        {
-          "text": "Fukuoka Asian Art Museum",
-          "maps": "Fukuoka Asian Art Museum"
+          "text": "Heiwadai-Park mit dem Friedensturm",
+          "maps": "Heiwadai Park"
         }
       ],
       "essen": [
         {
-          "text": "Hakata-Ramen (Tonkotsu) in Nagahama",
-          "maps": "Nagahama ramen Fukuoka"
+          "text": "Chicken Nanban: frittiertes Hähnchen mit Essig-Marinade und Tartar, hier erfunden",
+          "maps": "Ogura chicken nanban Miyazaki"
         },
         {
-          "text": "Mentaiko (scharfer Fischrogen)",
-          "maps": "Fukuya Mentaiko Nakasu"
+          "text": "Jidori vom Holzkohlegrill, schwarz geräuchert",
+          "maps": "Miyazaki jidori sumibiyaki Nishitachi"
         },
         {
-          "text": "Motsunabe und Mizutaki (Hühner-Eintopf)",
-          "maps": "Motsunabe Hakata"
-        },
-        {
-          "text": "Yanagibashi Rengo Market, Hakatas Küche",
-          "maps": "Yanagibashi Rengo Market"
+          "text": "Kama-age-Udon im Shigenoi",
+          "maps": "Shigenoi Miyazaki"
         }
       ],
       "trinken": [
         {
-          "text": "Yatai in Nakasu, Tenjin und Nagahama, nur Bargeld",
-          "maps": "Nakasu Yatai"
+          "text": "Nishitachi, Miyazakis Kneipenviertel",
+          "maps": "Nishitachi Miyazaki"
         },
         {
-          "text": "Bars in Daimyo und Tenjin",
-          "maps": "Daimyo Fukuoka"
+          "text": "Imo- und Soba-Shochu aus Miyazaki, mit Wasser oder heiß",
+          "maps": "Miyazaki shochu bar Nishitachi"
         }
       ]
     },
-    "DAZ": {
-      "jp": "太宰府",
-      "name": "Dazaifu",
-      "lat": 33.52,
-      "lon": 130.53,
-      "label": "b",
+    "TAK": {
+      "jp": "高千穂",
+      "name": "Takachiho",
+      "lat": 32.7,
+      "lon": 131.3,
+      "label": "r",
       "kultur": [
         {
-          "text": "Dazaifu Tenmangu, Schrein des Gelehrtengottes",
-          "maps": "Dazaifu Tenmangu"
+          "text": "Takachiho-Schlucht mit Manai-Wasserfall, per Ruderboot oder vom Uferweg",
+          "maps": "Takachiho Gorge"
         },
         {
-          "text": "Kyushu National Museum gleich nebenan",
-          "maps": "Kyushu National Museum"
+          "text": "Amano-Iwato-Schrein und die Höhle Amano Yasukawara mit unzähligen Steintürmchen",
+          "maps": "Amano Yasukawara"
         },
         {
-          "text": "Komyozenji: stiller Steingarten, kaum besucht",
-          "maps": "Komyozenji Dazaifu"
+          "text": "Yokagura im Takachiho-Schrein, jeden Abend um 20 Uhr",
+          "maps": "Takachiho Shrine"
         }
       ],
       "essen": [
         {
-          "text": "Umegae-mochi: gefüllte Reiskuchen frisch vom Grill",
-          "maps": "Dazaifu Tenmangu Omotesando"
+          "text": "Takachiho-Rind",
+          "maps": "Takachiho beef restaurant"
+        },
+        {
+          "text": "Nagashi-Somen: Nudeln schwimmen durch eine Bambusrinne",
+          "maps": "Chiho no Ie Takachiho"
+        }
+      ],
+      "trinken": []
+    },
+    "ASO": {
+      "jp": "阿蘇",
+      "name": "Aso",
+      "lat": 32.88,
+      "lon": 131.06,
+      "label": "l",
+      "kultur": [
+        {
+          "text": "Kusasenri: Grasebene mit Teich unter dem Vulkan",
+          "maps": "Kusasenri"
+        },
+        {
+          "text": "Daikanbo: Aussichtspunkt über die riesige Caldera",
+          "maps": "Daikanbo"
+        },
+        {
+          "text": "Aso-Vulkanmuseum am Kusasenri",
+          "maps": "Aso Volcano Museum"
+        }
+      ],
+      "essen": [
+        {
+          "text": "Akaushi-Don: rotes Aso-Rind auf Reis",
+          "maps": "Aso akaushi don"
         }
       ],
       "trinken": [
         {
-          "text": "Starbucks im Holzstab-Bau von Kengo Kuma an der Schreinstraße",
-          "maps": "Starbucks Dazaifu Tenmangu Omotesando"
+          "text": "Milch und Softeis von den Weiden an der Milk Road",
+          "maps": "Aso Milk Road"
         }
       ]
+    },
+    "KRK": {
+      "jp": "黒川温泉",
+      "name": "Kurokawa Onsen",
+      "lat": 33.08,
+      "lon": 131.14,
+      "label": "l",
+      "kultur": [
+        {
+          "text": "Nyuto Tegata: Holzpass für drei Außenbäder, ¥1.500",
+          "maps": "Kurokawa Onsen Kaze no Ya"
+        },
+        {
+          "text": "Privatbäder (kashikiri), z. B. im Yamabiko Ryokan",
+          "maps": "Yamabiko Ryokan Kurokawa"
+        },
+        {
+          "text": "Abends mit Laternen durch das Dorf am Fluss",
+          "maps": "Kurokawa Onsen"
+        }
+      ],
+      "essen": [
+        {
+          "text": "Kaiseki im Ryokan, oft mit Kumamoto-Rind",
+          "maps": "Kurokawa Onsen ryokan"
+        }
+      ],
+      "trinken": []
     },
     "YUF": {
       "jp": "由布院",
@@ -260,6 +361,92 @@
         {
           "text": "Mugi-Shochu aus Oita",
           "maps": "Beppu izakaya"
+        }
+      ]
+    },
+    "DAZ": {
+      "jp": "太宰府",
+      "name": "Dazaifu",
+      "lat": 33.52,
+      "lon": 130.53,
+      "label": "b",
+      "kultur": [
+        {
+          "text": "Dazaifu Tenmangu, Schrein des Gelehrtengottes",
+          "maps": "Dazaifu Tenmangu"
+        },
+        {
+          "text": "Kyushu National Museum gleich nebenan",
+          "maps": "Kyushu National Museum"
+        },
+        {
+          "text": "Komyozenji: stiller Steingarten, kaum besucht",
+          "maps": "Komyozenji Dazaifu"
+        }
+      ],
+      "essen": [
+        {
+          "text": "Umegae-mochi: gefüllte Reiskuchen frisch vom Grill",
+          "maps": "Dazaifu Tenmangu Omotesando"
+        }
+      ],
+      "trinken": [
+        {
+          "text": "Starbucks im Holzstab-Bau von Kengo Kuma an der Schreinstraße",
+          "maps": "Starbucks Dazaifu Tenmangu Omotesando"
+        }
+      ]
+    },
+    "FUK": {
+      "jp": "福岡",
+      "name": "Fukuoka",
+      "lat": 33.59,
+      "lon": 130.4,
+      "label": "l",
+      "kultur": [
+        {
+          "text": "Kushida-Schrein, Herz des Yamakasa-Festes",
+          "maps": "Kushida Shrine Fukuoka"
+        },
+        {
+          "text": "Tochoji-Tempel mit großem Holzbuddha",
+          "maps": "Tochoji Temple Fukuoka"
+        },
+        {
+          "text": "Ohori-Park und Burgruine Maizuru",
+          "maps": "Ohori Park Fukuoka"
+        },
+        {
+          "text": "Fukuoka Asian Art Museum",
+          "maps": "Fukuoka Asian Art Museum"
+        }
+      ],
+      "essen": [
+        {
+          "text": "Hakata-Ramen (Tonkotsu) in Nagahama",
+          "maps": "Nagahama ramen Fukuoka"
+        },
+        {
+          "text": "Mentaiko (scharfer Fischrogen)",
+          "maps": "Fukuya Mentaiko Nakasu"
+        },
+        {
+          "text": "Motsunabe und Mizutaki (Hühner-Eintopf)",
+          "maps": "Motsunabe Hakata"
+        },
+        {
+          "text": "Yanagibashi Rengo Market, Hakatas Küche",
+          "maps": "Yanagibashi Rengo Market"
+        }
+      ],
+      "trinken": [
+        {
+          "text": "Yatai in Nakasu, Tenjin und Nagahama, nur Bargeld",
+          "maps": "Nakasu Yatai"
+        },
+        {
+          "text": "Bars in Daimyo und Tenjin",
+          "maps": "Daimyo Fukuoka"
         }
       ]
     },
@@ -511,39 +698,6 @@
         }
       ]
     },
-    "SAI": {
-      "jp": "西条",
-      "name": "Saijo",
-      "lat": 34.43,
-      "lon": 132.74,
-      "label": "r",
-      "kultur": [
-        {
-          "text": "Sieben Brauereien ab dem Bahnhof: Kamotsuru, Hakubotan, Kamoizumi, Fukubijin, Sanyotsuru, Kirei, Saijotsuru",
-          "maps": "Saijo Sake Brewery Street"
-        },
-        {
-          "text": "Brunnen mit Brauwasser zum Probieren",
-          "maps": "Saijo Sake Brewery Street"
-        }
-      ],
-      "essen": [
-        {
-          "text": "Bijin-nabe: Eintopf mit Sake gekocht",
-          "maps": "bijin nabe Saijo"
-        }
-      ],
-      "trinken": [
-        {
-          "text": "Kamotsuru Brewery Shop mit Tasting-Bar",
-          "maps": "Kamotsuru Brewery Shop"
-        },
-        {
-          "text": "Probiersets in mehreren Brauereien",
-          "maps": "Saijo Sake Brewery Street"
-        }
-      ]
-    },
     "MIY": {
       "jp": "宮島",
       "name": "Miyajima",
@@ -589,68 +743,6 @@
         }
       ]
     },
-    "IWA": {
-      "jp": "岩国",
-      "name": "Iwakuni",
-      "lat": 34.17,
-      "lon": 132.18,
-      "label": "l",
-      "kultur": [
-        {
-          "text": "Kintaikyo: fünfbogige Holzbrücke",
-          "maps": "Kintaikyo Bridge"
-        },
-        {
-          "text": "Burg Iwakuni per Seilbahn",
-          "maps": "Iwakuni Castle"
-        }
-      ],
-      "essen": [
-        {
-          "text": "Iwakuni-zushi: gepresstes Schicht-Sushi",
-          "maps": "Iwakuni sushi Kintaikyo"
-        }
-      ],
-      "trinken": [
-        {
-          "text": "Brauerei Sakai (Gokyo) nah an der Brücke",
-          "maps": "Sakai Shuzo Gokyo Iwakuni"
-        }
-      ]
-    },
-    "TOM": {
-      "jp": "鞆の浦",
-      "name": "Tomonoura",
-      "lat": 34.38,
-      "lon": 133.38,
-      "label": "b",
-      "kultur": [
-        {
-          "text": "Hafen aus der Edo-Zeit mit Steinleuchtturm Joyato",
-          "maps": "Joyato Tomonoura"
-        },
-        {
-          "text": "Taichoro im Fukuzenji: Fensterblick auf die Inseln",
-          "maps": "Taichoro Fukuzenji"
-        },
-        {
-          "text": "Iroha-maru-Museum zu Sakamoto Ryoma",
-          "maps": "Irohamaru Museum Tomonoura"
-        }
-      ],
-      "essen": [
-        {
-          "text": "Tai (Meerbrasse) als Sashimi oder Tai-meshi",
-          "maps": "Tomonoura sea bream restaurant"
-        }
-      ],
-      "trinken": [
-        {
-          "text": "Homeishu: Kräuterlikör, nur hier gebraut",
-          "maps": "Homeishu Tomonoura"
-        }
-      ]
-    },
     "ONO": {
       "jp": "尾道",
       "name": "Onomichi",
@@ -690,6 +782,39 @@
         {
           "text": "Zitronen-Drinks von den Shimanami-Inseln",
           "maps": "Setoda lemon"
+        }
+      ]
+    },
+    "TOM": {
+      "jp": "鞆の浦",
+      "name": "Tomonoura",
+      "lat": 34.38,
+      "lon": 133.38,
+      "label": "b",
+      "kultur": [
+        {
+          "text": "Hafen aus der Edo-Zeit mit Steinleuchtturm Joyato",
+          "maps": "Joyato Tomonoura"
+        },
+        {
+          "text": "Taichoro im Fukuzenji: Fensterblick auf die Inseln",
+          "maps": "Taichoro Fukuzenji"
+        },
+        {
+          "text": "Iroha-maru-Museum zu Sakamoto Ryoma",
+          "maps": "Irohamaru Museum Tomonoura"
+        }
+      ],
+      "essen": [
+        {
+          "text": "Tai (Meerbrasse) als Sashimi oder Tai-meshi",
+          "maps": "Tomonoura sea bream restaurant"
+        }
+      ],
+      "trinken": [
+        {
+          "text": "Homeishu: Kräuterlikör, nur hier gebraut",
+          "maps": "Homeishu Tomonoura"
         }
       ]
     },
@@ -994,106 +1119,164 @@
     {
       "tag": 9,
       "wochentag": "Di",
-      "region": "Kyushu",
-      "titel": "Fukuoka: Ramen, Schreine und Yatai",
+      "region": "Miyazaki",
+      "titel": "Flug nach Miyazaki und die Nichinan-Küste",
       "art": "fl",
       "stopps": [
         "HND",
-        "FUK"
+        "KMI",
+        "AOS",
+        "UDO",
+        "MYZ"
       ],
       "tags": [
         "Inlandsflug",
-        "Stadttag"
+        "Mietwagen",
+        "Auto ~90 km"
       ],
       "plan": [
-        "Vormittagsflug Haneda → Fukuoka (ca. 1:50 h). Der Flughafen liegt nur zwei U-Bahn-Stationen von Hakata entfernt.",
-        "Kushida-Schrein und Kawabata-Arkade, danach Ohori-Park und die Burgruine Maizuru.",
-        "Mittag: Tonkotsu-Ramen in Nagahama, dem Viertel, in dem die dünnen Hakata-Nudeln und das Nachbestellen (kaedama) erfunden wurden."
+        "Vormittagsflug Haneda → Miyazaki (ca. 1:50 h). Solaseed Air, ANA und JAL fliegen direkt.",
+        "Mietwagen am Flughafen übernehmen, ETC-Karte dazu buchen.",
+        "Aoshima (25 min): Palmeninsel mit Schrein, rundherum die gerippten Felsplatten „Waschbrett des Teufels“.",
+        "Die Küstenstraße weiter zum Udo-Jingu (40 min), einem Schrein in einer Meereshöhle. Danach rund eine Stunde zurück nach Miyazaki."
       ],
-      "essen": "Abends Yatai-Hopping: rund 100 lizenzierte Straßenstände in Nakasu, Tenjin und Nagahama, ab ca. 18 Uhr, nur Bargeld, ¥1.500–3.000 pro Person.",
-      "abseits": "Die Yatai in Nagahama sind schlichter und deutlich lokaler als die am Fluss in Nakasu.",
-      "uebernachtung": "Fukuoka, 1 Nacht",
+      "essen": "Chicken Nanban, das hier erfunden wurde, und abends Jidori vom Holzkohlegrill in Nishitachi.",
+      "abseits": "Am Horikiri-Pass zwischen Aoshima und Udo halten wenige, dabei ist dort der schönste Blick auf die Küste.",
+      "uebernachtung": "Miyazaki, 1 Nacht",
       "hotel": 1
     },
     {
       "tag": 10,
       "wochentag": "Mi",
-      "region": "Kyushu",
-      "titel": "Mietwagen holen und ab nach Beppu",
+      "region": "Miyazaki",
+      "titel": "Takachiho: Mythen und Götter-Tanz",
       "art": "car",
       "stopps": [
-        "FUK",
-        "DAZ",
-        "YUF",
-        "BEP"
+        "MYZ",
+        "TAK"
       ],
       "tags": [
-        "Auto ~170 km",
-        "~3 h Fahrzeit"
+        "Auto ~135 km",
+        "~2:30 h Fahrzeit"
       ],
       "plan": [
-        "9 Uhr Mietwagen in Hakata übernehmen, ETC-Karte dazu buchen.",
-        "Dazaifu Tenmangu früh am Morgen, bevor die Reisebusse kommen.",
-        "Kurzer Stopp in Yufuin am Kinrin-See, dann über den Pass nach Beppu."
+        "Nach Takachiho in die Berge (ca. 2:30 h über die Higashi-Kyushu-Autobahn und die R218).",
+        "Amano-Iwato-Schrein und die Höhle Amano Yasukawara, in der sich laut Mythos die Götter versammelten.",
+        "Nachmittags auf dem Uferweg oben an der Schlucht entlang (ca. 1 km), das Boot folgt morgen früh.",
+        "Um 20 Uhr Yokagura im Takachiho-Schrein: vier Szenen aus dem Mythos in einer Stunde, ¥1.000, nur bar. Früh da sein, Sitzkissen gibt es keine."
       ],
-      "essen": "Abends im Dampfviertel Kannawa essen, dort steigt aus jedem zweiten Gully Thermaldampf.",
-      "abseits": "Die Nebenstraßen von Kannawa mit den Dampfschloten sind spannender als die Hauptstraße.",
-      "uebernachtung": "Beppu, Nacht 1 von 2",
+      "essen": "Takachiho-Rind am Abend, mittags Nagashi-Somen an der Schlucht.",
+      "abseits": "Fast alle Tagesausflügler fahren abends zurück. Wer hier schläft, hat Kagura und Schlucht ohne Busgruppen.",
+      "uebernachtung": "Takachiho, 1 Nacht",
       "hotel": 2
     },
     {
       "tag": 11,
       "wochentag": "Do",
-      "region": "Kyushu",
-      "titel": "Beppu: Onsen-Tag ohne Auto",
-      "art": "loc",
+      "region": "Aso",
+      "titel": "Ruderboot, Vulkan und Kurokawa Onsen",
+      "art": "car",
       "stopps": [
-        "BEP"
+        "TAK",
+        "ASO",
+        "KRK"
       ],
       "tags": [
-        "Autofrei",
-        "Onsen-Tag"
+        "Auto ~100 km",
+        "Onsen-Abend"
       ],
       "plan": [
-        "Auto bleibt am Hotel stehen.",
-        "Die „Höllen“ von Kannawa (Umi-Jigoku, Chinoike-Jigoku), mittags Jigoku-mushi: Gemüse, Fisch und Eier im Quelldampf gegart.",
-        "Takegawara Onsen mit Sandbad im historischen Badehaus, danach Hyotan Onsen; beide gelten als tattoofreundlich."
+        "Um 8:30 Uhr mit dem Ruderboot unter den Manai-Wasserfall (30 min, ¥4.100–5.100 pro Boot), vorab online reservieren.",
+        "Über die Berge nach Aso (ca. 1:10 h): Grasebene Kusasenri und Vulkanmuseum. Der Krater Nakadake war im Herbst 2026 gesperrt, Stand am Tag prüfen.",
+        "Über die Milk Road und den Aussichtspunkt Daikanbo nach Kurokawa Onsen (ca. 1 h).",
+        "Nyuto Tegata kaufen (¥1.500 für drei Außenbäder), abends im Yukata durch das Dorf."
       ],
-      "essen": "Toriten (Hähnchen-Tempura), Beppu-Reimen und Kabosu-Highball oder Oita-Shochu in den Izakaya rund um Kitahama.",
-      "abseits": "Nachbarschaftsbäder wie Tanoyu oder Nageshi Onsen kosten wenig und stehen auf der offiziellen Tattoo-ok-Liste.",
-      "uebernachtung": "Beppu, Nacht 2 von 2",
-      "hotel": 2
+      "essen": "Mittags Akaushi-Don (rotes Aso-Rind auf Reis), abends Kaiseki im Ryokan.",
+      "abseits": "Mit Tattoos: Die meisten Gemeinschaftsbäder sagen nein. Ein Ryokan mit Privatbädern löst das, den Tegata dann nur für tattoofreundliche Häuser nutzen.",
+      "uebernachtung": "Kurokawa Onsen, 1 Nacht",
+      "hotel": 3
     },
     {
       "tag": 12,
       "wochentag": "Fr",
+      "region": "Oita",
+      "titel": "Yufuin und Beppus Höllen",
+      "art": "car",
+      "stopps": [
+        "KRK",
+        "YUF",
+        "BEP"
+      ],
+      "tags": [
+        "Auto ~70 km",
+        "Onsen-Tag"
+      ],
+      "plan": [
+        "Morgens noch ein Bad, dann nach Yufuin (ca. 1 h): Kinrin-See und die Yunotsubo-Straße.",
+        "Über den Pass nach Beppu (40 min), Auto ans Hotel.",
+        "Die „Höllen“ von Kannawa (Umi-Jigoku, Chinoike-Jigoku), dazu Jigoku-mushi: im Quelldampf gegart.",
+        "Abends Takegawara Onsen mit Sandbad im Badehaus von 1938; Takegawara und Hyotan gelten als tattoofreundlich."
+      ],
+      "essen": "Toriten (Hähnchen-Tempura), Beppu-Reimen und Kabosu-Highball in den Izakaya rund um Kitahama.",
+      "abseits": "Nachbarschaftsbäder wie Tanoyu oder Nageshi Onsen kosten wenig und stehen auf der offiziellen Tattoo-ok-Liste.",
+      "uebernachtung": "Beppu, 1 Nacht",
+      "hotel": 4
+    },
+    {
+      "tag": 13,
+      "wochentag": "Sa",
+      "region": "Fukuoka",
+      "titel": "Dazaifu und Fukuoka mit Yatai",
+      "art": "car",
+      "stopps": [
+        "BEP",
+        "DAZ",
+        "FUK"
+      ],
+      "tags": [
+        "Auto ~145 km",
+        "Stadtabend"
+      ],
+      "plan": [
+        "Beppu → Dazaifu (ca. 2 h): Tenmangu-Schrein und das Holzstab-Café von Kengo Kuma an der Schreinstraße.",
+        "Weiter nach Fukuoka (30 min), Auto ins Hotelparkhaus. Kushida-Schrein, Kawabata-Arkade und Ohori-Park.",
+        "Später Imbiss: Tonkotsu-Ramen in Nagahama, wo die dünnen Hakata-Nudeln und das Nachbestellen (kaedama) herkommen."
+      ],
+      "essen": "Abends Yatai-Hopping: rund 100 lizenzierte Straßenstände in Nakasu, Tenjin und Nagahama, ab ca. 18 Uhr, nur Bargeld, ¥1.500–3.000 pro Person.",
+      "abseits": "Die Yatai in Nagahama sind schlichter und lokaler als die am Fluss in Nakasu. Morgen wird gefahren, also mit Maß.",
+      "uebernachtung": "Fukuoka, 1 Nacht",
+      "hotel": 5
+    },
+    {
+      "tag": 14,
+      "wochentag": "So",
       "region": "Yamaguchi",
       "titel": "Kanmon-Straße, Fischmarkt und Torii an der Klippe",
       "art": "car",
       "stopps": [
-        "BEP",
+        "FUK",
         "KAN",
         "TSU",
         "MOT",
         "NAG"
       ],
       "tags": [
-        "Auto ~260 km",
+        "Auto ~200 km",
         "Langer Tag"
       ],
       "plan": [
-        "Beppu → Mojiko Retro (ca. 2 h): Bahnhof von 1914, Yaki-Curry als lokales Gericht.",
+        "Fukuoka → Mojiko Retro (ca. 1:30 h): Bahnhof von 1914, Yaki-Curry als lokales Gericht.",
         "Auto in Mojiko parken, zu Fuß durch den 780 m langen Kanmon-Tunnel unter dem Meer nach Shimonoseki (ca. 15 min), weiter zum Karato-Markt.",
-        "Mit der kleinen Fähre zurück nach Mojiko, dann über Tsunoshima-Brücke und Motonosumi-Schrein (123 rote Torii an der Klippe) nach Nagato Yumoto."
+        "Mit der kleinen Fähre zurück nach Mojiko, dann über die Tsunoshima-Brücke und den Motonosumi-Schrein (123 rote Torii an der Klippe) nach Nagato Yumoto."
       ],
-      "essen": "Karato-Markt: freitags 10–15 Uhr läuft „Iki-iki Bakangai“ mit Sushi- und Fugu-Ständen am Wasser. Dafür ist der Tag auf Freitag gelegt.",
+      "essen": "Karato-Markt: „Iki-iki Bakangai“ mit Sushi- und Fugu-Ständen am Wasser läuft sonntags schon ab 8 Uhr bis 15 Uhr.",
       "abseits": "Nagato Yumoto ist ein 600 Jahre altes Onsen-Städtchen mit Craft-Beer-Bar und Cafés am Fluss, kaum ausländische Gäste.",
       "uebernachtung": "Nagato Yumoto, 1 Nacht",
-      "hotel": 3
+      "hotel": 6
     },
     {
-      "tag": 13,
-      "wochentag": "Sa",
+      "tag": 15,
+      "wochentag": "Mo",
       "region": "Yamaguchi",
       "titel": "Samuraistadt Hagi und Karsthöhle",
       "art": "car",
@@ -1109,47 +1292,22 @@
       "plan": [
         "Hagi (40 min): Samurai-Viertel, Burgruine und Hagi-yaki-Töpfereien.",
         "Akiyoshido, eine der größten Tropfsteinhöhlen Japans, und die Karst-Hochebene Akiyoshidai darüber.",
-        "Über den Chugoku-Expressway nach Hiroshima (ca. 1:45 h), Auto für drei Nächte parken."
+        "Über den Chugoku-Expressway nach Hiroshima (ca. 1:45 h), Auto für zwei Nächte parken."
       ],
       "essen": "Okonomiyaki im Okonomimura: drei Etagen voller kleiner Theken-Grills.",
       "abseits": "Hagi ist eine der ruhigsten Burgstädte Japans und kaum auf Tourrouten.",
-      "uebernachtung": "Hiroshima, Nacht 1 von 3",
-      "hotel": 4
+      "uebernachtung": "Hiroshima, Nacht 1 von 2",
+      "hotel": 7
     },
     {
-      "tag": 14,
-      "wochentag": "So",
+      "tag": 16,
+      "wochentag": "Di",
       "region": "Hiroshima",
-      "titel": "Hiroshima und die Sake-Stadt Saijo",
-      "art": "tr",
-      "stopps": [
-        "HIR",
-        "SAI",
-        "HIR"
-      ],
-      "tags": [
-        "Autofrei",
-        "Sake"
-      ],
-      "plan": [
-        "Morgens Friedenspark, Atombombendom und Friedensmuseum, danach Shukkeien-Garten.",
-        "Mittags mit der JR in unter 40 Minuten nach Saijo: Sieben Sake-Brauereien liegen direkt am Bahnhof, viele mit Verkostung."
-      ],
-      "essen": "Kamotsuru Brewery Shop (Lagerhaus von 1872) mit Tasting-Bar, abends zurück in Hiroshima: Austern, Lemon-Sour.",
-      "abseits": "Saijo ist einer der drei großen Sake-Orte Japans, aber viel ruhiger als Kyoto-Fushimi.",
-      "uebernachtung": "Hiroshima, Nacht 2 von 3",
-      "hotel": 4
-    },
-    {
-      "tag": 15,
-      "wochentag": "Mo",
-      "region": "Hiroshima",
-      "titel": "Miyajima",
+      "titel": "Friedenspark und Miyajima",
       "art": "tr",
       "stopps": [
         "HIR",
         "MIY",
-        "IWA",
         "HIR"
       ],
       "tags": [
@@ -1157,59 +1315,39 @@
         "Insel"
       ],
       "plan": [
-        "Mit JR nach Miyajimaguchi, Fähre auf die Insel (¥200 + ¥100 Besuchersteuer).",
-        "Itsukushima-Schrein (Gezeiten prüfen, bei Flut schwimmt das Torii), Seilbahn oder Wanderung auf den Misen.",
-        "Optional: zurück über Iwakuni und die Holzbogenbrücke Kintaikyo."
+        "Morgens Friedenspark, Atombombendom und Friedensmuseum.",
+        "Mittags mit der JR nach Miyajimaguchi, Fähre auf die Insel (¥200 + ¥100 Besuchersteuer).",
+        "Itsukushima-Schrein (Gezeiten prüfen, bei Flut schwimmt das Torii), Seilbahn oder Wanderung auf den Misen."
       ],
-      "essen": "Gegrillte Austern und Anago-meshi (Meeraal auf Reis) an der Inselstraße.",
+      "essen": "Gegrillte Austern und Anago-meshi auf der Insel, abends Okonomiyaki im Okonomimura und Lemon-Sour in Nagarekawa.",
       "abseits": "Der Daisho-in-Tempel am Fuß des Misen ist ruhiger als der Hauptschrein.",
-      "uebernachtung": "Hiroshima, Nacht 3 von 3",
-      "hotel": 4
-    },
-    {
-      "tag": 16,
-      "wochentag": "Di",
-      "region": "Seto-Inlandsee",
-      "titel": "Tomonoura und Onomichi",
-      "art": "car",
-      "stopps": [
-        "HIR",
-        "TOM",
-        "ONO"
-      ],
-      "tags": [
-        "Auto ~140 km"
-      ],
-      "plan": [
-        "Hiroshima → Tomonoura (ca. 1:45 h): Edo-zeitlicher Hafen mit Steinleuchtturm Joyato, Vorbild für den Ghibli-Film Ponyo.",
-        "Weiter nach Onomichi (40 min): Tempelweg zum Senkoji, Literaturpfad, Katzengasse."
-      ],
-      "essen": "Onomichi-Ramen (Sojasuppe mit Schweinefett-Stückchen), abends Bar im ONOMICHI U2. Homeishu, Tomonouras Kräuterlikör, als Flasche für später kaufen.",
-      "abseits": "Tomonoura liegt abseits jeder Bahn und wird von den meisten Japan-Reisenden übersehen.",
-      "uebernachtung": "Onomichi, 1 Nacht",
-      "hotel": 5
+      "uebernachtung": "Hiroshima, Nacht 2 von 2",
+      "hotel": 7
     },
     {
       "tag": 17,
       "wochentag": "Mi",
       "region": "Seto-Inlandsee",
-      "titel": "Kurashiki",
+      "titel": "Onomichi, Tomonoura und Kurashiki",
       "art": "car",
       "stopps": [
+        "HIR",
         "ONO",
+        "TOM",
         "KUR"
       ],
       "tags": [
-        "Auto ~80 km"
+        "Auto ~175 km"
       ],
       "plan": [
-        "Früh optional: Leihrad im U2 und eine kurze Runde auf der Shimanami-Route.",
-        "Kurashiki (ca. 1 h): Bikan-Viertel mit Kanälen und Speicherhäusern, Ohara-Kunstmuseum, Ivy Square."
+        "Hiroshima → Onomichi (ca. 1:30 h): Tempelweg zum Senkoji und Katzengasse.",
+        "Weiter nach Tomonoura (40 min): Hafen aus der Edo-Zeit mit Steinleuchtturm Joyato, Vorbild für den Ghibli-Film Ponyo.",
+        "Kurashiki (ca. 1:10 h): abends durch das Bikan-Viertel mit Kanälen und Speicherhäusern."
       ],
-      "essen": "Okayama-Küche: Mamakari (marinierter Sardinenfisch), Barazushi; dazu Craft Beer oder lokaler Sake im Speicherviertel.",
-      "abseits": "Abends nach 18 Uhr gehört das Bikan-Viertel fast den Hotelgästen.",
+      "essen": "Mittags Onomichi-Ramen mit Schweinefett-Stückchen, abends Okayama-Küche wie Mamakari und Barazushi. Homeishu, Tomonouras Kräuterlikör, als Flasche für später kaufen.",
+      "abseits": "Tomonoura liegt abseits jeder Bahn, und nach 18 Uhr gehört das Bikan-Viertel fast den Hotelgästen.",
       "uebernachtung": "Kurashiki, 1 Nacht",
-      "hotel": 6
+      "hotel": 8
     },
     {
       "tag": 18,
@@ -1227,13 +1365,14 @@
         "Rückgabe"
       ],
       "plan": [
+        "Morgens Ohara-Kunstmuseum oder Ivy Square in Kurashiki.",
         "Kurashiki → Himeji-Burg (ca. 1:15 h), früh da sein; Eintritt seit März 2026 ¥2.500 für Auswärtige.",
         "Weiter nach Osaka und den Wagen bis ca. 17 Uhr zurückgeben."
       ],
       "essen": "Erster Abend in Ura-Namba: kleine Bars und Izakaya hinter dem Bahnhof Namba.",
       "abseits": "Ura-Namba statt Dotonbori-Hauptstraße.",
       "uebernachtung": "Osaka, Nacht 1 von 3",
-      "hotel": 7
+      "hotel": 9
     },
     {
       "tag": 19,
@@ -1255,7 +1394,7 @@
       "essen": "Mittags Stehbars in Tenma (Bier ab ca. ¥350), abends Kushikatsu und „Senbero“ in Shinsekai.",
       "abseits": "Tenma ist das Viertel, in dem Osaka selbst trinkt.",
       "uebernachtung": "Osaka, Nacht 2 von 3",
-      "hotel": 7
+      "hotel": 9
     },
     {
       "tag": 20,
@@ -1280,7 +1419,7 @@
       "essen": "Zurück in Osaka: Kyobashi mit seiner Stehbar-Reihe am Bahnhof (Izakaya Toyo, Tachinomi Shomin).",
       "abseits": "Fushimi zu Fuß statt Kyoto-Zentrum am Samstag.",
       "uebernachtung": "Osaka, Nacht 3 von 3",
-      "hotel": 7
+      "hotel": 9
     },
     {
       "tag": 21,
@@ -1304,7 +1443,7 @@
       "essen": "Shibuya Nonbei Yokocho oder Ebisu Yokocho für den ersten Tokyo-Abend.",
       "abseits": "Shimokitazawa für Secondhand und kleine Bars.",
       "uebernachtung": "Tokyo, Nacht 1 von 4",
-      "hotel": 8
+      "hotel": 10
     },
     {
       "tag": 22,
@@ -1326,7 +1465,7 @@
       "essen": "Ameyoko: Stehbars und Yakitori unter den Bahngleisen, schon ab Mittag voll.",
       "abseits": "Yanaka hat den Krieg fast unbeschadet überstanden und wirkt wie ein Dorf in der Stadt.",
       "uebernachtung": "Tokyo, Nacht 2 von 4",
-      "hotel": 8
+      "hotel": 10
     },
     {
       "tag": 23,
@@ -1351,7 +1490,7 @@
       "essen": "Noge in Yokohama (Bahnhof Sakuragicho): Dutzende Izakaya und Stehbars seit der Nachkriegszeit, Kneipentour am frühen Abend.",
       "abseits": "Noge ist Tokyos Golden Gai ohne Touristen.",
       "uebernachtung": "Tokyo, Nacht 3 von 4",
-      "hotel": 8
+      "hotel": 10
     },
     {
       "tag": 24,
@@ -1376,7 +1515,7 @@
       "essen": "Akabane: Motsuni, Pferdefleisch, Senbero-Preise; eine Bar am Bahnhof ist rund um die Uhr offen.",
       "abseits": "Akabane und Koenji sind Wohnviertel mit echter Kneipenkultur.",
       "uebernachtung": "Tokyo, Nacht 4 von 4",
-      "hotel": 8
+      "hotel": 10
     },
     {
       "tag": 25,
@@ -1406,35 +1545,88 @@
     {
       "tag": 9,
       "von": "HND",
-      "nach": "FUK",
-      "mittel": "Inlandsflug (Skymark, ANA, JAL, Starflyer)",
+      "nach": "KMI",
+      "mittel": "Inlandsflug (Solaseed Air, ANA, JAL)",
       "dauer": "ca. 1:50 h",
-      "strecke": "ca. 900 km Luftlinie",
-      "preis": "ab ca. ¥9.500 p. P.",
-      "hinweis": "Ab Narita mit Peach ab ca. ¥4.800 zzgl. Gepäck. Flughafen Fukuoka liegt zwei U-Bahn-Stationen von Hakata."
+      "strecke": "ca. 870 km Luftlinie",
+      "preis": "ab ca. ¥11.000 p. P.",
+      "hinweis": "JAL ab ¥13.540. Mietwagen-Schalter am Flughafen Miyazaki."
     },
     {
-      "tag": 10,
-      "von": "FUK",
-      "nach": "DAZ",
+      "tag": 9,
+      "von": "KMI",
+      "nach": "AOS",
       "mittel": "Mietwagen",
-      "dauer": "ca. 40 min",
-      "strecke": "ca. 20 km",
+      "dauer": "ca. 25 min",
+      "strecke": "ca. 15 km",
       "preis": "",
-      "hinweis": "9 Uhr Übernahme in Hakata, ETC-Karte dazu buchen."
+      "hinweis": "ETC-Karte dazu buchen.",
+      "art": "car"
+    },
+    {
+      "tag": 9,
+      "von": "AOS",
+      "nach": "UDO",
+      "mittel": "Mietwagen, Küstenstraße R220",
+      "dauer": "ca. 40 min",
+      "strecke": "ca. 25 km",
+      "preis": "",
+      "hinweis": "",
+      "art": "car"
+    },
+    {
+      "tag": 9,
+      "von": "UDO",
+      "nach": "MYZ",
+      "mittel": "Mietwagen",
+      "dauer": "ca. 1 h",
+      "strecke": "ca. 50 km",
+      "preis": "",
+      "hinweis": "",
+      "art": "car"
     },
     {
       "tag": 10,
-      "von": "DAZ",
-      "nach": "YUF",
-      "mittel": "Mietwagen, Oita-Expressway",
-      "dauer": "ca. 1:15 h",
-      "strecke": "ca. 90 km",
+      "von": "MYZ",
+      "nach": "TAK",
+      "mittel": "Mietwagen, Higashi-Kyushu-Autobahn und R218",
+      "dauer": "ca. 2:30 h",
+      "strecke": "ca. 135 km",
       "preis": "Maut über ETC",
+      "hinweis": "Parken an der Schlucht ca. ¥500–1.000."
+    },
+    {
+      "tag": 11,
+      "von": "TAK",
+      "nach": "ASO",
+      "mittel": "Mietwagen über die Berge",
+      "dauer": "ca. 1:10 h",
+      "strecke": "ca. 55 km",
+      "preis": "",
       "hinweis": ""
     },
     {
-      "tag": 10,
+      "tag": 11,
+      "von": "ASO",
+      "nach": "KRK",
+      "mittel": "Mietwagen über die Milk Road",
+      "dauer": "ca. 1 h",
+      "strecke": "ca. 50 km",
+      "preis": "",
+      "hinweis": "Mit Halt am Aussichtspunkt Daikanbo."
+    },
+    {
+      "tag": 12,
+      "von": "KRK",
+      "nach": "YUF",
+      "mittel": "Mietwagen",
+      "dauer": "ca. 1 h",
+      "strecke": "ca. 50 km",
+      "preis": "",
+      "hinweis": ""
+    },
+    {
+      "tag": 12,
       "von": "YUF",
       "nach": "BEP",
       "mittel": "Mietwagen über den Pass",
@@ -1444,17 +1636,37 @@
       "hinweis": "Schöne Passstraße mit Blick auf die Bucht von Beppu."
     },
     {
-      "tag": 12,
+      "tag": 13,
       "von": "BEP",
-      "nach": "KAN",
-      "mittel": "Mietwagen, Higashi-Kyushu-Expressway",
+      "nach": "DAZ",
+      "mittel": "Mietwagen, Oita- und Kyushu-Autobahn",
       "dauer": "ca. 2 h",
       "strecke": "ca. 130 km",
+      "preis": "Maut über ETC",
+      "hinweis": ""
+    },
+    {
+      "tag": 13,
+      "von": "DAZ",
+      "nach": "FUK",
+      "mittel": "Mietwagen",
+      "dauer": "ca. 30–40 min",
+      "strecke": "ca. 20 km",
+      "preis": "",
+      "hinweis": "Parkhaus beim Hotel vorab klären."
+    },
+    {
+      "tag": 14,
+      "von": "FUK",
+      "nach": "KAN",
+      "mittel": "Mietwagen, Kyushu-Autobahn",
+      "dauer": "ca. 1:30 h",
+      "strecke": "ca. 90 km",
       "preis": "Maut über ETC",
       "hinweis": "Auto in Mojiko parken, zu Fuß durch den Kanmon-Tunnel, mit der Fähre zurück."
     },
     {
-      "tag": 12,
+      "tag": 14,
       "von": "KAN",
       "nach": "TSU",
       "mittel": "Mietwagen über die Kanmon-Brücke",
@@ -1464,7 +1676,7 @@
       "hinweis": ""
     },
     {
-      "tag": 12,
+      "tag": 14,
       "von": "TSU",
       "nach": "MOT",
       "mittel": "Mietwagen an der Küste",
@@ -1474,7 +1686,7 @@
       "hinweis": ""
     },
     {
-      "tag": 12,
+      "tag": 14,
       "von": "MOT",
       "nach": "NAG",
       "mittel": "Mietwagen",
@@ -1484,7 +1696,7 @@
       "hinweis": "Ankunft im Ryokan, danach bleibt das Auto stehen und es darf getrunken werden."
     },
     {
-      "tag": 13,
+      "tag": 15,
       "von": "NAG",
       "nach": "HAG",
       "mittel": "Mietwagen",
@@ -1494,7 +1706,7 @@
       "hinweis": ""
     },
     {
-      "tag": 13,
+      "tag": 15,
       "von": "HAG",
       "nach": "AKI",
       "mittel": "Mietwagen",
@@ -1504,37 +1716,17 @@
       "hinweis": ""
     },
     {
-      "tag": 13,
+      "tag": 15,
       "von": "AKI",
       "nach": "HIR",
       "mittel": "Mietwagen, Chugoku-Expressway",
       "dauer": "ca. 1:45 h",
       "strecke": "ca. 150 km",
       "preis": "Maut über ETC",
-      "hinweis": "Auto in Hiroshima für drei Nächte parken, ca. ¥1.000–2.500 pro Nacht."
+      "hinweis": "Auto in Hiroshima für zwei Nächte parken, ca. ¥1.000–2.500 pro Nacht."
     },
     {
-      "tag": 14,
-      "von": "HIR",
-      "nach": "SAI",
-      "mittel": "JR Sanyo-Linie",
-      "dauer": "unter 40 min",
-      "strecke": "ca. 30 km",
-      "preis": "IC-Karte",
-      "hinweis": "Die Brauereien liegen direkt am Bahnhof Saijo."
-    },
-    {
-      "tag": 14,
-      "von": "SAI",
-      "nach": "HIR",
-      "mittel": "JR Sanyo-Linie",
-      "dauer": "unter 40 min",
-      "strecke": "ca. 30 km",
-      "preis": "IC-Karte",
-      "hinweis": ""
-    },
-    {
-      "tag": 15,
+      "tag": 16,
       "von": "HIR",
       "nach": "MIY",
       "mittel": "JR bis Miyajimaguchi + Fähre",
@@ -1544,39 +1736,29 @@
       "hinweis": "Direktboot ab Friedenspark ca. ¥2.400."
     },
     {
-      "tag": 15,
+      "tag": 16,
       "von": "MIY",
-      "nach": "IWA",
-      "mittel": "Fähre + JR bis Iwakuni + Bus",
-      "dauer": "ca. 45–60 min",
-      "strecke": "ca. 20 km",
-      "preis": "IC-Karte",
-      "hinweis": "Optional, Bus vom Bahnhof Iwakuni zur Kintaikyo-Brücke."
-    },
-    {
-      "tag": 15,
-      "von": "IWA",
       "nach": "HIR",
-      "mittel": "Bus + JR Sanyo-Linie",
-      "dauer": "ca. 50–60 min",
-      "strecke": "ca. 40 km",
+      "mittel": "Fähre + JR Sanyo-Linie",
+      "dauer": "45–95 min",
+      "strecke": "ca. 25 km",
       "preis": "IC-Karte",
       "hinweis": ""
     },
     {
-      "tag": 16,
+      "tag": 17,
       "von": "HIR",
-      "nach": "TOM",
-      "mittel": "Mietwagen, Sanyo-Expressway",
-      "dauer": "ca. 1:45 h",
-      "strecke": "ca. 110 km",
+      "nach": "ONO",
+      "mittel": "Mietwagen, Sanyo-Autobahn",
+      "dauer": "ca. 1:30 h",
+      "strecke": "ca. 85 km",
       "preis": "Maut über ETC",
       "hinweis": ""
     },
     {
-      "tag": 16,
-      "von": "TOM",
-      "nach": "ONO",
+      "tag": 17,
+      "von": "ONO",
+      "nach": "TOM",
       "mittel": "Mietwagen",
       "dauer": "ca. 40 min",
       "strecke": "ca. 25 km",
@@ -1585,13 +1767,13 @@
     },
     {
       "tag": 17,
-      "von": "ONO",
+      "von": "TOM",
       "nach": "KUR",
-      "mittel": "Mietwagen, Sanyo-Expressway",
-      "dauer": "ca. 1 h",
-      "strecke": "ca. 70 km",
+      "mittel": "Mietwagen, Sanyo-Autobahn",
+      "dauer": "ca. 1:10 h",
+      "strecke": "ca. 60 km",
       "preis": "Maut über ETC",
-      "hinweis": "Optional vorher eine kurze Radrunde auf der Shimanami-Route."
+      "hinweis": ""
     },
     {
       "tag": 18,
@@ -1611,7 +1793,7 @@
       "dauer": "ca. 1:30 h",
       "strecke": "ca. 100 km",
       "preis": "Maut über ETC",
-      "hinweis": "Rückgabe bis ca. 17 Uhr; Einweggebühr ca. ¥55.000."
+      "hinweis": "Rückgabe bis ca. 17 Uhr; Einweggebühr ab Miyazaki ca. ¥70.000–85.000."
     },
     {
       "tag": 20,
@@ -1718,20 +1900,44 @@
       "anzahlNaechte": 1
     },
     {
-      "ort": "FUK",
+      "ort": "MYZ",
       "naechte": "9.3.",
-      "stadt": "Fukuoka",
-      "empfehlung": "Hotel Il Palazzo (Nakasu, Design-Ikone)",
-      "alternativen": "Nishitetsu Hotel Croom Hakata Gion; Band Hotel Hakata",
-      "preis": "¥15–45k",
-      "hinweis": "Zu Fuß zu den Yatai, Auto erst am 10.3.",
+      "stadt": "Miyazaki",
+      "empfehlung": "Miyazaki Kanko Hotel (am Fluss Oyodo, mit Onsen-Bad)",
+      "alternativen": "Günstiger: Business-Hotels mit Onsen-Bad direkt an Nishitachi",
+      "preis": "¥15–30k",
+      "hinweis": "Parken ¥1.000 pro Aufenthalt, nur wenige Plätze",
       "preisMin": 15000,
-      "preisMax": 45000,
+      "preisMax": 30000,
+      "anzahlNaechte": 1
+    },
+    {
+      "ort": "TAK",
+      "naechte": "10.3.",
+      "stadt": "Takachiho",
+      "empfehlung": "Solest Takachiho Hotel (zu Fuß zum Kagura-Schrein)",
+      "alternativen": "Ryokan Shinsen (8 Zimmer, teurer)",
+      "preis": "¥20–60k",
+      "hinweis": "Eigener Parkplatz, Schlucht 0,8 km entfernt",
+      "preisMin": 20000,
+      "preisMax": 60000,
+      "anzahlNaechte": 1
+    },
+    {
+      "ort": "KRK",
+      "naechte": "11.3.",
+      "stadt": "Kurokawa Onsen",
+      "empfehlung": "Yamabiko Ryokan: 6–8 Privatbäder ohne Reservierung, dort sind Tattoos okay",
+      "alternativen": "Fumoto Ryokan; günstig: Yumerindo",
+      "preis": "¥36–60k",
+      "hinweis": "Für zwei mit Abendessen und Frühstück; Tattoos vorab per Mail ansprechen",
+      "preisMin": 36000,
+      "preisMax": 60000,
       "anzahlNaechte": 1
     },
     {
       "ort": "BEP",
-      "naechte": "10.–11.3.",
+      "naechte": "12.3.",
       "stadt": "Beppu",
       "empfehlung": "Terrace Midoubaru: jedes Zimmer mit halboffenem Onsen-Bad, Tattoos erlaubt",
       "alternativen": "Nagomitsuki (alle 12 Zimmer mit Open-Air-Bad); günstig: Yamada Bessou mit buchbarem Privatbad",
@@ -1739,11 +1945,23 @@
       "hinweis": "Privatbad löst die Tattoo-Frage, Parken meist dabei",
       "preisMin": 30000,
       "preisMax": 70000,
-      "anzahlNaechte": 2
+      "anzahlNaechte": 1
+    },
+    {
+      "ort": "FUK",
+      "naechte": "13.3.",
+      "stadt": "Fukuoka",
+      "empfehlung": "Hotel Il Palazzo (Nakasu, Design-Ikone)",
+      "alternativen": "Nishitetsu Hotel Croom Hakata Gion; Band Hotel Hakata",
+      "preis": "¥15–45k",
+      "hinweis": "Zu Fuß zu den Yatai; das Auto ist dabei, Parkhaus vorab klären",
+      "preisMin": 15000,
+      "preisMax": 45000,
+      "anzahlNaechte": 1
     },
     {
       "ort": "NAG",
-      "naechte": "12.3.",
+      "naechte": "14.3.",
       "stadt": "Nagato Yumoto",
       "empfehlung": "KAI Nagato (Hoshino Resorts, Ryokan mit Kaiseki)",
       "alternativen": "Otani Sanso; günstig: SOIL Nagatoyumoto",
@@ -1755,7 +1973,7 @@
     },
     {
       "ort": "HIR",
-      "naechte": "13.–15.3.",
+      "naechte": "15.–16.3.",
       "stadt": "Hiroshima",
       "empfehlung": "KIRO Hiroshima by The Share Hotels",
       "alternativen": "Sheraton Grand Hiroshima am Bahnhof, mit Parkhaus",
@@ -1763,19 +1981,7 @@
       "hinweis": "KIRO: Design und gutes Frühstück nahe Friedenspark; kein eigener Parkplatz",
       "preisMin": 13000,
       "preisMax": 30000,
-      "anzahlNaechte": 3
-    },
-    {
-      "ort": "ONO",
-      "naechte": "16.3.",
-      "stadt": "Onomichi",
-      "empfehlung": "Hotel Cycle im ONOMICHI U2",
-      "alternativen": "LOG, Design-Unterkunft am Tempelhang (teurer)",
-      "preis": "¥20–40k",
-      "hinweis": "Am Hafen, Bar und Restaurant im Haus; Parken ¥2.000, davon ¥1.000 Gutschein",
-      "preisMin": 20000,
-      "preisMax": 40000,
-      "anzahlNaechte": 1
+      "anzahlNaechte": 2
     },
     {
       "ort": "KUR",
@@ -1817,19 +2023,23 @@
   "checkliste": [
     {
       "wann": "Wichtig",
-      "was": "Alkohol am Steuer: In Japan ist ab 0,15 mg pro Liter Atemluft Schluss, oft reicht ein Bier. Auch Beifahrer, die wissentlich mitfahren, können bestraft werden. Trinktage liegen deshalb auf autofreien Tagen (11., 14., 15. März und ab Osaka)."
+      "was": "Alkohol am Steuer: In Japan ist ab 0,15 mg pro Liter Atemluft Schluss, oft reicht ein Bier. Auch Beifahrer, die wissentlich mitfahren, können bestraft werden. Getrunken wird abends, wenn das Auto steht; der Fahrer am nächsten Morgen hält sich zurück. Ganz autofrei sind der 16. März und die Tage ab Osaka."
     },
     {
       "wann": "Onsen klären",
-      "was": "Tattoos: In Beppu gibt es eine offizielle Liste mit rund 100 tattoofreundlichen Bädern, u. a. Takegawara, Hyotan, Tanoyu und Nageshi Onsen. Bei Ryokan vorab nach Privatbad (kashikiri) fragen; in Tokyo sind Sento wie Kosugiyu (Koenji) okay."
+      "was": "Tattoos: In Beppu gibt es eine offizielle Liste mit rund 100 tattoofreundlichen Bädern, u. a. Takegawara, Hyotan, Tanoyu und Nageshi Onsen. In Kurokawa sagen die meisten Gemeinschaftsbäder nein, deshalb ein Ryokan mit Privatbädern (kashikiri) buchen und vorab schreiben. In Tokyo sind Sento wie Kosugiyu (Koenji) okay."
     },
     {
       "wann": "Jetzt",
-      "was": "Mietwagen Fukuoka → Osaka als Einwegmiete buchen, ETC-Karte dazu."
+      "was": "Mietwagen Flughafen Miyazaki → Osaka als Einwegmiete buchen, ETC-Karte dazu, Einweggebühr schriftlich bestätigen lassen."
     },
     {
       "wann": "Dezember",
-      "was": "Inlandsflug Haneda → Fukuoka am 9.3. buchen."
+      "was": "Inlandsflug Haneda → Miyazaki am 9.3. buchen (Solaseed, ANA oder JAL)."
+    },
+    {
+      "wann": "Zwei Wochen vorher",
+      "was": "Ruderboot in Takachiho für Do 11.3., 8:30 Uhr, online reservieren. Bei Hochwasser fallen die Boote aus."
     },
     {
       "wann": "Bis Mitte Feb.",
@@ -1853,7 +2063,11 @@
     },
     {
       "wann": "Unterwegs",
-      "was": "Tage 12. und 13. nicht tauschen: Der Sushi-Markt in Shimonoseki läuft nur Fr bis So."
+      "was": "Tag 14 nicht verschieben: Der Fischmarkt in Shimonoseki läuft nur Fr bis So, sonntags ab 8 Uhr."
+    },
+    {
+      "wann": "Unterwegs",
+      "was": "Aso: Am 11.3. morgens den Kraterstatus prüfen, der Nakadake war im Herbst 2026 gesperrt."
     }
   ],
   "quellen": [
@@ -1890,10 +2104,6 @@
       "url": "https://smart-ex.jp/en/product/hayatoku21/pdf/hayatoku21_fares_from_260313.pdf"
     },
     {
-      "titel": "Expedia: Flüge Haneda–Fukuoka",
-      "url": "https://expedia.co.jp/en/lp/flights/hnd/fuk/tokyo-to-fukuoka"
-    },
-    {
       "titel": "Tokyo Cheapo: Günstige Inlandsflüge",
       "url": "https://tokyocheapo.com/travel/transport/cheap-domestic-flights-tokyo/"
     },
@@ -1920,10 +2130,6 @@
     {
       "titel": "Fukuoka Yatai Guide 2026",
       "url": "https://japanactivity.com/fukuoka-yatai-etiquette-a-guide-to-street-food-stalls"
-    },
-    {
-      "titel": "Regierung Japan: Saijo Sake-Straße",
-      "url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/202304/202304_06_en.html"
     },
     {
       "titel": "japan-guide: Nach Miyajima",
@@ -1972,6 +2178,42 @@
     {
       "titel": "Japan im März 2027: Kirschblüte",
       "url": "https://selfguidejapan.com/blog/japan-in-march-2027"
+    },
+    {
+      "titel": "JAL: Flüge Haneda–Miyazaki",
+      "url": "https://www.jal.co.jp/jp/ja/dom/route/haneda/miyazaki/"
+    },
+    {
+      "titel": "Skyscanner: Haneda–Miyazaki",
+      "url": "https://www.skyscanner.ie/routes/hnd/kmi/tokyo-haneda-to-miyazaki.html"
+    },
+    {
+      "titel": "Tokyo Weekender: Udo-Jingu",
+      "url": "https://www.tokyoweekender.com/location/udo-shrine/"
+    },
+    {
+      "titel": "Takachiho: Ruderboote",
+      "url": "https://takachiho-kanko.info/en/boat_kagura"
+    },
+    {
+      "titel": "Miyazaki: Takachiho Kagura",
+      "url": "https://www.kanko-miyazaki.jp/en/sightseeing/1172"
+    },
+    {
+      "titel": "Mount Aso: Kraterstatus",
+      "url": "https://hiddenjapan-gems.com/mount-aso-guide/"
+    },
+    {
+      "titel": "Japan Cheapo: Kurokawa Onsen",
+      "url": "https://japancheapo.com/travel/kurokawa-onsen/"
+    },
+    {
+      "titel": "Kurokawa Onsen mit Tattoos",
+      "url": "https://onedayawaytravel.com/kurokawa-onsen-tattoo-friendly/"
+    },
+    {
+      "titel": "Miyazaki Kanko Hotel",
+      "url": "https://www.expedia.com/go/hotel/info/16504109"
     }
   ],
   "kosten": {
@@ -1989,15 +2231,15 @@
         "notiz": "Noch nicht recherchiert, Ist eintragen sobald gebucht"
       },
       {
-        "id": "flug-fuk",
+        "id": "flug-kmi",
         "kategorie": "Transport",
-        "posten": "Inlandsflug Haneda → Fukuoka (9.3.)",
+        "posten": "Inlandsflug Haneda → Miyazaki (9.3.)",
         "einheit": "person",
         "waehrung": "JPY",
-        "schaetzungMin": 9500,
-        "schaetzungMax": 20000,
+        "schaetzungMin": 11000,
+        "schaetzungMax": 25000,
         "ist": null,
-        "notiz": "Skymark ab ca. ¥9.500"
+        "notiz": "Solaseed, ANA, JAL; JAL ab ¥13.540"
       },
       {
         "id": "shinkansen",
@@ -2024,24 +2266,24 @@
       {
         "id": "auto-miete",
         "kategorie": "Mietwagen",
-        "posten": "Grundmiete 9 Tage",
+        "posten": "Grundmiete 10 Tage",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 65000,
-        "schaetzungMax": 110000,
+        "schaetzungMin": 72000,
+        "schaetzungMax": 122000,
         "ist": null,
         "notiz": "Kompaktwagen, Richtwert"
       },
       {
         "id": "auto-einweg",
         "kategorie": "Mietwagen",
-        "posten": "Einweggebühr Fukuoka → Osaka",
+        "posten": "Einweggebühr Miyazaki → Osaka",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 50000,
-        "schaetzungMax": 60000,
+        "schaetzungMin": 70000,
+        "schaetzungMax": 85000,
         "ist": null,
-        "notiz": "Nippon: ¥880 je 10 km"
+        "notiz": "Nippon: ¥880 je 10 km; Kyushu-Tarife seit 15.7.2026 neu, Angebot einholen"
       },
       {
         "id": "auto-maut",
@@ -2049,19 +2291,19 @@
         "posten": "Maut (ETC)",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 18000,
-        "schaetzungMax": 25000,
+        "schaetzungMin": 22000,
+        "schaetzungMax": 32000,
         "ist": null,
-        "notiz": "Schätzung"
+        "notiz": "Schätzung; Kyushu Expressway Pass prüfen"
       },
       {
         "id": "auto-benzin",
         "kategorie": "Mietwagen",
-        "posten": "Benzin ~1.050 km",
+        "posten": "Benzin ~1.400 km",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 12000,
-        "schaetzungMax": 16000,
+        "schaetzungMin": 16000,
+        "schaetzungMax": 21000,
         "ist": null,
         "notiz": ""
       },
@@ -2100,64 +2342,88 @@
         "hotel": 0
       },
       {
+        "id": "hotel-myz",
+        "kategorie": "Hotels",
+        "posten": "Miyazaki, 9.3. (1 Nacht)",
+        "einheit": "gesamt",
+        "waehrung": "JPY",
+        "schaetzungMin": 15000,
+        "schaetzungMax": 30000,
+        "ist": null,
+        "notiz": "Ein Zimmer für alle, Miyazaki Kanko Hotel",
+        "hotel": 1
+      },
+      {
+        "id": "hotel-tak",
+        "kategorie": "Hotels",
+        "posten": "Takachiho, 10.3. (1 Nacht)",
+        "einheit": "gesamt",
+        "waehrung": "JPY",
+        "schaetzungMin": 20000,
+        "schaetzungMax": 60000,
+        "ist": null,
+        "notiz": "Ein Zimmer für alle, Solest Takachiho Hotel",
+        "hotel": 2
+      },
+      {
+        "id": "hotel-krk",
+        "kategorie": "Hotels",
+        "posten": "Kurokawa Onsen, 11.3. (1 Nacht, mit Essen)",
+        "einheit": "gesamt",
+        "waehrung": "JPY",
+        "schaetzungMin": 36000,
+        "schaetzungMax": 60000,
+        "ist": null,
+        "notiz": "Ein Zimmer für alle, Yamabiko Ryokan",
+        "hotel": 3
+      },
+      {
+        "id": "hotel-bep",
+        "kategorie": "Hotels",
+        "posten": "Beppu, 12.3. (1 Nacht)",
+        "einheit": "gesamt",
+        "waehrung": "JPY",
+        "schaetzungMin": 30000,
+        "schaetzungMax": 70000,
+        "ist": null,
+        "notiz": "Ein Zimmer für alle, Terrace Midoubaru",
+        "hotel": 4
+      },
+      {
         "id": "hotel-fuk",
         "kategorie": "Hotels",
-        "posten": "Fukuoka, 9.3. (1 Nacht)",
+        "posten": "Fukuoka, 13.3. (1 Nacht)",
         "einheit": "gesamt",
         "waehrung": "JPY",
         "schaetzungMin": 15000,
         "schaetzungMax": 45000,
         "ist": null,
         "notiz": "Ein Zimmer für alle, Hotel Il Palazzo",
-        "hotel": 1
-      },
-      {
-        "id": "hotel-bep",
-        "kategorie": "Hotels",
-        "posten": "Beppu, 10.–11.3. (2 Nächte)",
-        "einheit": "gesamt",
-        "waehrung": "JPY",
-        "schaetzungMin": 60000,
-        "schaetzungMax": 140000,
-        "ist": null,
-        "notiz": "Ein Zimmer für alle, Terrace Midoubaru",
-        "hotel": 2
+        "hotel": 5
       },
       {
         "id": "hotel-nag",
         "kategorie": "Hotels",
-        "posten": "Nagato Yumoto, 12.3. (1 Nacht)",
+        "posten": "Nagato Yumoto, 14.3. (1 Nacht)",
         "einheit": "gesamt",
         "waehrung": "JPY",
         "schaetzungMin": 25000,
         "schaetzungMax": 120000,
         "ist": null,
         "notiz": "Ein Zimmer für alle, KAI Nagato",
-        "hotel": 3
+        "hotel": 6
       },
       {
         "id": "hotel-hir",
         "kategorie": "Hotels",
-        "posten": "Hiroshima, 13.–15.3. (3 Nächte)",
+        "posten": "Hiroshima, 15.–16.3. (2 Nächte)",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 39000,
-        "schaetzungMax": 90000,
+        "schaetzungMin": 26000,
+        "schaetzungMax": 60000,
         "ist": null,
         "notiz": "Ein Zimmer für alle, KIRO Hiroshima by The Share Hotels",
-        "hotel": 4
-      },
-      {
-        "id": "hotel-ono",
-        "kategorie": "Hotels",
-        "posten": "Onomichi, 16.3. (1 Nacht)",
-        "einheit": "gesamt",
-        "waehrung": "JPY",
-        "schaetzungMin": 20000,
-        "schaetzungMax": 40000,
-        "ist": null,
-        "notiz": "Ein Zimmer für alle, Hotel Cycle im ONOMICHI U2",
-        "hotel": 5
+        "hotel": 7
       },
       {
         "id": "hotel-kur",
@@ -2169,7 +2435,7 @@
         "schaetzungMax": 95000,
         "ist": null,
         "notiz": "Ein Zimmer für alle, Ryori Ryokan Tsurugata im Bikan-Viertel",
-        "hotel": 6
+        "hotel": 8
       },
       {
         "id": "hotel-osa",
@@ -2181,7 +2447,7 @@
         "schaetzungMax": 135000,
         "ist": null,
         "notiz": "Ein Zimmer für alle, Cross Hotel Osaka",
-        "hotel": 7
+        "hotel": 9
       },
       {
         "id": "hotel-tyo",
@@ -2193,7 +2459,7 @@
         "schaetzungMax": 240000,
         "ist": null,
         "notiz": "Ein Zimmer für alle, sequence MIYASHITA PARK",
-        "hotel": 8
+        "hotel": 10
       },
       {
         "id": "sumo",
@@ -2209,13 +2475,13 @@
       {
         "id": "eintritte",
         "kategorie": "Erlebnisse",
-        "posten": "Eintritte: Himeji, Museen, Seilbahnen, Onsen",
+        "posten": "Eintritte: Himeji, Museen, Seilbahnen, Onsen, Kagura, Boot",
         "einheit": "person",
         "waehrung": "JPY",
-        "schaetzungMin": 11500,
-        "schaetzungMax": 17000,
+        "schaetzungMin": 14500,
+        "schaetzungMax": 21000,
         "ist": null,
-        "notiz": ""
+        "notiz": "Mit Ruderboot in Takachiho (pro Boot geteilt), Kagura ¥1.000 und Nyuto Tegata ¥1.500"
       },
       {
         "id": "essen",
