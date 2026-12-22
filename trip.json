@@ -1012,11 +1012,11 @@
         "Flugankunft"
       ],
       "plan": [
-        "Abendlandung: Bei Haneda direkt ins Hotel im Terminal 3, dann seid ihr morgens in Minuten am Inlandsterminal.",
-        "Bei Landung in Narita: Hotel in Narita und am 9.3. mit Peach oder Jetstar ab Narita nach Fukuoka fliegen."
+        "Abendlandung: Bei Haneda in die Unterkunft an der Keikyu-Linie (Tipp: plat hostel, zwei Stationen vom Terminal 3), morgens seid ihr schnell am Inlandsterminal.",
+        "Bei Landung in Narita: Übernachtung in Narita und am 9.3. mit Jetstar direkt nach Miyazaki (ein Flug am Tag, mittags), dann bleibt für Aoshima nur der späte Nachmittag."
       ],
       "essen": "Spätes Ramen oder ein erstes Highball im Flughafen-Bereich Haneda Airport Garden.",
-      "abseits": "Nicht zu spät schlafen, der Flug nach Fukuoka geht am Vormittag.",
+      "abseits": "Nicht zu spät schlafen, der Flug nach Miyazaki geht am Vormittag.",
       "uebernachtung": "Haneda, 1 Nacht",
       "hotel": 0
     },
@@ -1069,8 +1069,8 @@
         "Um 20 Uhr Yokagura im Takachiho-Schrein: vier Szenen aus dem Mythos in einer Stunde, ¥1.000, nur bar. Früh da sein, Sitzkissen gibt es keine."
       ],
       "essen": "Takachiho-Rind am Abend, mittags Nagashi-Somen an der Schlucht.",
-      "abseits": "Fast alle Tagesausflügler fahren abends zurück. Wer hier schläft, hat Kagura und Schlucht ohne Busgruppen.",
-      "uebernachtung": "Takachiho, 1 Nacht",
+      "abseits": "Fast alle Tagesausflügler fahren abends zurück. Im Ort selbst gibt es für drei nichts unter ¥17.000, nach dem Kagura sind es noch ca. 35 Min. bis zum omusubi house in Seiwa.",
+      "uebernachtung": "Umgebung von Takachiho, 1 Nacht",
       "hotel": 2
     },
     {
@@ -1089,14 +1089,14 @@
         "Onsen-Abend"
       ],
       "plan": [
-        "Um 8:30 Uhr mit dem Ruderboot unter den Manai-Wasserfall (30 min, ¥4.100–5.100 pro Boot), vorab online reservieren.",
+        "Zurück nach Takachiho (ca. 35 min) und um 8:30 Uhr mit dem Ruderboot unter den Manai-Wasserfall (30 min, ¥4.100–5.100 pro Boot), vorab online reservieren.",
         "Über die Berge nach Aso (ca. 1:10 h): Grasebene Kusasenri und Vulkanmuseum. Der Krater Nakadake war im Herbst 2026 gesperrt, Stand am Tag prüfen.",
         "Über die Milk Road und den Aussichtspunkt Daikanbo nach Kurokawa Onsen (ca. 1 h).",
-        "Nyuto Tegata kaufen (¥1.500 für drei Außenbäder), abends im Yukata durch das Dorf."
+        "Nyuto Tegata kaufen (¥1.500 für drei Außenbäder) und bis zum Abend durch die Bäder ziehen, danach ca. 20 min zur Lodge in Kokonoe."
       ],
-      "essen": "Mittags Akaushi-Don (rotes Aso-Rind auf Reis), abends Kaiseki im Ryokan.",
-      "abseits": "Mit Tattoos: Die meisten Gemeinschaftsbäder sagen nein. Ein Ryokan mit Privatbädern löst das, den Tegata dann nur für tattoofreundliche Häuser nutzen.",
-      "uebernachtung": "Kurokawa Onsen, 1 Nacht",
+      "essen": "Mittags Akaushi-Don (rotes Aso-Rind auf Reis), abends in einem der Lokale im Dorf, bevor ihr zur Lodge fahrt.",
+      "abseits": "Mit Tattoos: Die meisten Gemeinschaftsbäder sagen nein. Den Tegata nur für tattoofreundliche Häuser nutzen und bei der Lodge vorab fragen, ob Tattoos im eigenen Bad okay sind.",
+      "uebernachtung": "Umgebung von Kurokawa, 1 Nacht",
       "hotel": 3
     },
     {
@@ -1137,17 +1137,17 @@
         "FUK"
       ],
       "tags": [
-        "Auto ~145 km",
+        "Auto ~150 km",
         "Stadtabend"
       ],
       "plan": [
         "Beppu → Dazaifu (ca. 2 h): Tenmangu-Schrein und das Holzstab-Café von Kengo Kuma an der Schreinstraße.",
-        "Weiter nach Fukuoka (30 min), Auto ins Hotelparkhaus. Kushida-Schrein, Kawabata-Arkade und Ohori-Park.",
+        "Weiter zur Unterkunft: Fukuoka ist samstags zu teuer, Tipp ist Kurume (ca. 30 min). Auto abstellen und mit der Nishitetsu-Bahn nach Tenjin (ca. 35 min): Kushida-Schrein, Kawabata-Arkade und Ohori-Park.",
         "Später Imbiss: Tonkotsu-Ramen in Nagahama, wo die dünnen Hakata-Nudeln und das Nachbestellen (kaedama) herkommen."
       ],
       "essen": "Abends Yatai-Hopping: rund 100 lizenzierte Straßenstände in Nakasu, Tenjin und Nagahama, ab ca. 18 Uhr, nur Bargeld, ¥1.500–3.000 pro Person.",
-      "abseits": "Die Yatai in Nagahama sind schlichter und lokaler als die am Fluss in Nakasu. Morgen wird gefahren, also mit Maß.",
-      "uebernachtung": "Fukuoka, 1 Nacht",
+      "abseits": "Die Yatai in Nagahama sind schlichter und lokaler als die am Fluss in Nakasu. Die letzte Bahn zurück nach Kurume vorher nachschauen, und morgen wird gefahren, also mit Maß.",
+      "uebernachtung": "Umgebung von Fukuoka, 1 Nacht",
       "hotel": 5
     },
     {
@@ -1163,16 +1163,16 @@
         "NAG"
       ],
       "tags": [
-        "Auto ~185 km"
+        "Auto ~210 km"
       ],
       "plan": [
-        "Fukuoka → Mojiko Retro (ca. 1:30 h): Bahnhof von 1914, Yaki-Curry als lokales Gericht.",
+        "Kurume → Mojiko Retro (ca. 1:30 h): Bahnhof von 1914, Yaki-Curry als lokales Gericht.",
         "Auto in Mojiko parken, zu Fuß durch den 780 m langen Kanmon-Tunnel unter dem Meer nach Shimonoseki (ca. 15 min), weiter zum Karato-Markt.",
         "Mit der kleinen Fähre zurück nach Mojiko, dann zum Motonosumi-Schrein mit 123 roten Torii an der Klippe (ca. 1:15 h) und weiter nach Nagato Yumoto."
       ],
       "essen": "Karato-Markt: „Iki-iki Bakangai“ mit Sushi- und Fugu-Ständen am Wasser läuft sonntags schon ab 8 Uhr bis 15 Uhr.",
       "abseits": "Nagato Yumoto ist ein 600 Jahre altes Onsen-Städtchen mit Craft-Beer-Bar und Cafés am Fluss, kaum ausländische Gäste.",
-      "uebernachtung": "Nagato Yumoto, 1 Nacht",
+      "uebernachtung": "Nagato, 1 Nacht",
       "hotel": 6
     },
     {
@@ -1190,7 +1190,7 @@
         "Auto ~195 km"
       ],
       "plan": [
-        "Morgens noch ein Bad, dann nach Hagi (40 min).",
+        "Morgens noch ein Bad in einem der öffentlichen Bäder in Nagato Yumoto, dann nach Hagi (40 min).",
         "Hagi: Samurai-Viertel mit Lehmmauern, Burgruine im Shizuki-Park und Hagi-yaki-Töpfereien.",
         "Über den Chugoku-Expressway nach Hiroshima (ca. 2 h), Auto für zwei Nächte parken."
       ],
@@ -1429,12 +1429,12 @@
         "Abreise"
       ],
       "plan": [
-        "Lange ausschlafen, Spät-Check-out nutzen.",
+        "Lange ausschlafen, beim Buchen nach spätem Check-out fragen.",
         "Kappabashi für Messer und Küchenzeug, Nakameguro am Meguro-Fluss.",
         "Rechtzeitig zum Flughafen, ca. 3 h vor Abflug dort sein."
       ],
       "essen": "Letztes Sushi im Flughafen oder Depachika-Bento für den Flug.",
-      "abseits": "Gepäck morgens im Hotel lassen oder per Takkyubin vorab zum Flughafen schicken.",
+      "abseits": "Gepäck in ein Schließfach am Bahnhof oder per Takkyubin vorab zum Flughafen schicken.",
       "uebernachtung": "Nachtflug",
       "hotel": null
     }
@@ -1807,14 +1807,28 @@
       "ort": "MYZ",
       "naechte": "9.3.",
       "stadt": "Miyazaki",
-      "empfehlung": "Sea-Dweller",
-      "alternativen": "Guest House & Beach Cafe fuego; Comfort CUBE Phoenix Miyazaki; Aoshima Guesthouse Hooju",
+      "empfehlung": "Comfort CUBE Phoenix Miyazaki",
+      "alternativen": "Sea-Dweller; Guest House & Beach Cafe fuego; Aoshima Guesthouse Hooju",
       "preis": "¥9–14k",
-      "hinweis": "Sea-Dweller und Hooju liegen in Aoshima direkt an der Insel vom Nachmittag, knapp 30 Min. südlich der Stadt. Comfort Cube ist in der Stadt, näher am Jidori-Abend in Nishitachi. fuego in Hyuga spart am 10.3. gut eine Stunde Fahrt nach Takachiho, dafür fällt der Abend in Miyazaki weg",
+      "hinweis": "Comfort Cube liegt in der Stadt, ca. 15 Min. zu Fuß zum Jidori-Abend in Nishitachi. Sea-Dweller und Hooju in Aoshima sind günstiger, dann geht es abends aber mit Taxi oder Zug in die Stadt (knapp 30 Min.). fuego in Hyuga spart am 10.3. gut eine Stunde Fahrt nach Takachiho, dafür fällt der Abend in Miyazaki weg",
       "preisMin": 8650,
       "preisMax": 14124,
       "anzahlNaechte": 1,
       "optionen": [
+        {
+          "name": "Comfort CUBE Phoenix Miyazaki",
+          "preis": 14000,
+          "preisGesamt": 14000,
+          "bewertung": 7.1,
+          "bewertungen": 302,
+          "typ": "Ferienwohnung",
+          "lage": "Miyazaki-Stadt, ca. 15 Min. zu Fuß nach Nishitachi",
+          "extras": [
+            "Parken gratis"
+          ],
+          "url": "https://www.booking.com/hotel/jp/comfort-cube-phoenix-miyazaki.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-6ffcdcd146394d80",
+          "tipp": true
+        },
         {
           "name": "Sea-Dweller",
           "preis": 8650,
@@ -1827,8 +1841,7 @@
             "Sauna",
             "Parken gratis"
           ],
-          "url": "https://www.booking.com/hotel/jp/osu-hai-noju-zhu-zhe.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-6ffcdcd146394d80",
-          "tipp": true
+          "url": "https://www.booking.com/hotel/jp/osu-hai-noju-zhu-zhe.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-6ffcdcd146394d80"
         },
         {
           "name": "Guest House & Beach Cafe fuego",
@@ -1842,19 +1855,6 @@
             "Parken gratis"
           ],
           "url": "https://www.booking.com/hotel/jp/guesthouse-beach-cafe-fuego.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-b902e7406911bf50"
-        },
-        {
-          "name": "Comfort CUBE Phoenix Miyazaki",
-          "preis": 14000,
-          "preisGesamt": 14000,
-          "bewertung": 7.1,
-          "bewertungen": 302,
-          "typ": "Ferienwohnung",
-          "lage": "Miyazaki-Stadt, ca. 15 Min. zu Fuß nach Nishitachi",
-          "extras": [
-            "Parken gratis"
-          ],
-          "url": "https://www.booking.com/hotel/jp/comfort-cube-phoenix-miyazaki.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-6ffcdcd146394d80"
         },
         {
           "name": "Aoshima Guesthouse Hooju",
@@ -2446,7 +2446,7 @@
     },
     {
       "wann": "Onsen klären",
-      "was": "Tattoos: In Beppu gibt es eine offizielle Liste mit rund 100 tattoofreundlichen Bädern, u. a. Takegawara, Hyotan, Tanoyu und Nageshi Onsen. In Kurokawa sagen die meisten Gemeinschaftsbäder nein, deshalb ein Ryokan mit Privatbädern (kashikiri) buchen und vorab schreiben. In Tokyo sind Sento wie Kosugiyu (Koenji) okay."
+      "was": "Tattoos: In Beppu gibt es eine offizielle Liste mit rund 100 tattoofreundlichen Bädern, u. a. Takegawara, Hyotan, Tanoyu und Nageshi Onsen. In Kurokawa sagen die meisten Gemeinschaftsbäder nein, also vorab nachfragen und die Lodge anschreiben, ob Tattoos im eigenen Bad okay sind. In Tokyo sind Sento wie Kosugiyu (Koenji) okay."
     },
     {
       "wann": "Jetzt",
@@ -2458,7 +2458,7 @@
     },
     {
       "wann": "Zwei Wochen vorher",
-      "was": "Ruderboot in Takachiho für Do 11.3., 8:30 Uhr, online reservieren. Bei Hochwasser fallen die Boote aus."
+      "was": "Ruderboot in Takachiho für Do 11.3., 8:30 Uhr, online reservieren. Wer weiter weg als Seiwa schläft, nimmt besser Mi 10.3. nachmittags. Bei Hochwasser fallen die Boote aus."
     },
     {
       "wann": "Bis Mitte Feb.",
@@ -2769,7 +2769,7 @@
         "schaetzungMin": 8650,
         "schaetzungMax": 14124,
         "ist": null,
-        "notiz": "Ein Zimmer für alle drei, Tipp: Sea-Dweller",
+        "notiz": "Ein Zimmer für alle drei, Tipp: Comfort CUBE Phoenix Miyazaki",
         "hotel": 1
       },
       {
