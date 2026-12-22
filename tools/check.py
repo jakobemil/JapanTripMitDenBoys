@@ -67,6 +67,13 @@ for i, h in enumerate(hotels):
             fehler.append(f"Hotel {i} ({h.get('stadt')}), Option {j}: bewertung muss zwischen 0 und 10 liegen")
         if not isinstance(o.get("extras", []), list):
             fehler.append(f"Hotel {i} ({h.get('stadt')}), Option {j}: extras muss eine Liste sein")
+        R = T.get("reise", {})
+        if R.get("hotelMaxProNacht") and isinstance(o.get("preis"), (int, float)) and o["preis"] > R["hotelMaxProNacht"]:
+            fehler.append(f"Hotel {i} ({h.get('stadt')}), {o.get('name')}: ¥{o['preis']} pro Nacht liegt über dem Rahmen von ¥{R['hotelMaxProNacht']}")
+        if R.get("hotelMinBewertung") is not None and not (o.get("bewertung") or 0) > R["hotelMinBewertung"]:
+            fehler.append(f"Hotel {i} ({h.get('stadt')}), {o.get('name')}: Bewertung {o.get('bewertung')} ist nicht über {R['hotelMinBewertung']}")
+        if R.get("hotelMinAnzahlBewertungen") and (o.get("bewertungen") or 0) < R["hotelMinAnzahlBewertungen"]:
+            fehler.append(f"Hotel {i} ({h.get('stadt')}), {o.get('name')}: nur {o.get('bewertungen') or 0} Bewertungen (mindestens {R['hotelMinAnzahlBewertungen']})")
     n = sum(1 for t in tage if t.get("hotel") == i)
     if n != h.get("anzahlNaechte"):
         warn.append(f"Hotel {i} ({h.get('stadt')}): anzahlNaechte={h.get('anzahlNaechte')}, aber {n} Tage verweisen darauf")

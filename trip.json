@@ -6,7 +6,10 @@
     "monat": 3,
     "monatName": "März",
     "personen": 3,
-    "wechselkurs": 180
+    "wechselkurs": 180,
+    "hotelMaxProNacht": 17000,
+    "hotelMinBewertung": 6,
+    "hotelMinAnzahlBewertungen": 20
   },
   "orte": {
     "HND": {
@@ -1745,60 +1748,58 @@
       "ort": "HND",
       "naechte": "8.3.",
       "stadt": "Tokyo Haneda",
-      "empfehlung": "HISAYO'S INN",
-      "alternativen": "Hearton Hotel Higashi-Shinagawa; Tosei Hotel Cocone Kamata; Hotel JAL City Haneda Tokyo West Wing",
-      "preis": "¥17–20k",
-      "hinweis": "Kamata, Kojiya und Haneda-Asahicho liegen wenige Stationen vom Flughafen, JAL City hat einen Gratis-Shuttle zum Terminal; Hearton in Shinagawa ist etwas weiter weg",
-      "preisMin": 17345,
-      "preisMax": 20220,
+      "empfehlung": "plat hostel keikyu haneda home",
+      "alternativen": "Kc-III; Theatel Haneda II; Nesthotel alt Kawasaki Station",
+      "preis": "¥13–16k",
+      "hinweis": "Alle vier liegen an der Keikyu-Linie, die direkt zum Flughafen fährt. Das plat hostel ist zwei Stationen vom Terminal 3 und hat über 2.600 Bewertungen, Kawasaki ist mit ca. 20 Min. am weitesten weg",
+      "preisMin": 13380,
+      "preisMax": 16073,
       "anzahlNaechte": 1,
       "optionen": [
         {
-          "name": "Hearton Hotel Higashi-Shinagawa",
-          "preis": 17345,
-          "preisGesamt": 17345,
+          "name": "plat hostel keikyu haneda home",
+          "preis": 14400,
+          "preisGesamt": 14400,
           "bewertung": 8.3,
-          "bewertungen": 2344,
-          "typ": "Hotel",
-          "lage": "Higashi-Shinagawa, etwas weiter vom Flughafen",
+          "bewertungen": 2631,
+          "typ": "Hostel",
+          "lage": "Haneda, zwei Stationen vom Terminal 3",
           "extras": [],
-          "url": "https://www.booking.com/hotel/jp/hatonhoterudong-pin-chuan.html?aid=8132308&checkin=2027-03-08&checkout=2027-03-09&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-9ee388b88b496989"
-        },
-        {
-          "name": "HISAYO'S INN",
-          "preis": 18000,
-          "preisGesamt": 18000,
-          "bewertung": 9.6,
-          "bewertungen": 615,
-          "typ": "Pension",
-          "lage": "kleine Pension in Kojiya, nahe Haneda",
-          "extras": [],
-          "url": "https://www.booking.com/hotel/jp/hisayo-39-s-inn.html?aid=8132308&checkin=2027-03-08&checkout=2027-03-09&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-9ee388b88b496989",
+          "url": "https://www.booking.com/hotel/jp/plat-hostel-keikyu-haneda-home.html?aid=8132308&checkin=2027-03-08&checkout=2027-03-09&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-002ecdaa1513991d",
           "tipp": true
         },
         {
-          "name": "Tosei Hotel Cocone Kamata",
-          "preis": 19440,
-          "preisGesamt": 19440,
-          "bewertung": 8.9,
-          "bewertungen": 459,
-          "typ": "Hotel",
-          "lage": "Kamata, wenige Stationen bis Haneda",
+          "name": "Kc-III",
+          "preis": 13380,
+          "preisGesamt": 13380,
+          "bewertung": 8.5,
+          "bewertungen": 145,
+          "typ": "Ferienwohnung",
+          "lage": "Higashi-Kojiya, nahe Haneda",
           "extras": [],
-          "url": "https://www.booking.com/hotel/jp/toseihoterukokonepu-tian.html?aid=8132308&checkin=2027-03-08&checkout=2027-03-09&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-9ee388b88b496989"
+          "url": "https://www.booking.com/hotel/jp/kc-iii.html?aid=8132308&checkin=2027-03-08&checkout=2027-03-09&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-002ecdaa1513991d"
         },
         {
-          "name": "Hotel JAL City Haneda Tokyo West Wing",
-          "preis": 20220,
-          "preisGesamt": 20220,
-          "bewertung": 8.6,
-          "bewertungen": 3479,
+          "name": "Theatel Haneda II",
+          "preis": 15930,
+          "preisGesamt": 15930,
+          "bewertung": 7.6,
+          "bewertungen": 807,
           "typ": "Hotel",
-          "lage": "Haneda-Asahicho, nah am Flughafen",
-          "extras": [
-            "Flughafen-Shuttle gratis"
-          ],
-          "url": "https://www.booking.com/hotel/jp/jal-city-haneda-tokyo-west-wing.html?aid=8132308&checkin=2027-03-08&checkout=2027-03-09&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-9ee388b88b496989"
+          "lage": "Haneda, an der Keikyu-Flughafenlinie",
+          "extras": [],
+          "url": "https://www.booking.com/hotel/jp/theatel-haneda-ii.html?aid=8132308&checkin=2027-03-08&checkout=2027-03-09&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-002ecdaa1513991d"
+        },
+        {
+          "name": "Nesthotel alt Kawasaki Station",
+          "preis": 16073,
+          "preisGesamt": 16073,
+          "bewertung": 8.1,
+          "bewertungen": 457,
+          "typ": "Hotel",
+          "lage": "Kawasaki, ca. 20 Min. bis Haneda",
+          "extras": [],
+          "url": "https://www.booking.com/hotel/jp/hotel-mid-in-kawasaki-ekimae.html?aid=8132308&checkin=2027-03-08&checkout=2027-03-09&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-002ecdaa1513991d"
         }
       ]
     },
@@ -1806,68 +1807,67 @@
       "ort": "MYZ",
       "naechte": "9.3.",
       "stadt": "Miyazaki",
-      "empfehlung": "Route Inn Grantia Aoshima Taiyokaku",
-      "alternativen": "ANA Holiday Inn Resort Miyazaki; Prince Smart Inn Miyazaki; Comfort Hotel Miyazaki",
-      "preis": "¥21–22k",
-      "hinweis": "Unter ¥20.000 gibt es für drei in Miyazaki nichts gut Bewertetes. Die beiden Hotels in Aoshima haben Onsen und Gratis-Parkplatz, liegen aber knapp 30 Min. südlich der Stadt, dafür direkt an der Insel vom Nachmittag",
-      "preisMin": 20595,
-      "preisMax": 21500,
+      "empfehlung": "Sea-Dweller",
+      "alternativen": "Guest House & Beach Cafe fuego; Comfort CUBE Phoenix Miyazaki; Aoshima Guesthouse Hooju",
+      "preis": "¥9–14k",
+      "hinweis": "Sea-Dweller und Hooju liegen in Aoshima direkt an der Insel vom Nachmittag, knapp 30 Min. südlich der Stadt. Comfort Cube ist in der Stadt, näher am Jidori-Abend in Nishitachi. fuego in Hyuga spart am 10.3. gut eine Stunde Fahrt nach Takachiho, dafür fällt der Abend in Miyazaki weg",
+      "preisMin": 8650,
+      "preisMax": 14124,
       "anzahlNaechte": 1,
       "optionen": [
         {
-          "name": "ANA Holiday Inn Resort Miyazaki",
-          "preis": 20595,
-          "preisGesamt": 20595,
-          "bewertung": 8.1,
-          "bewertungen": 822,
-          "typ": "Hotel",
+          "name": "Sea-Dweller",
+          "preis": 8650,
+          "preisGesamt": 8650,
+          "bewertung": 7.5,
+          "bewertungen": 321,
+          "typ": "Gasthaus",
           "lage": "Aoshima, am Strand",
           "extras": [
-            "Onsen",
+            "Sauna",
             "Parken gratis"
           ],
-          "url": "https://www.booking.com/hotel/jp/ana-holiday-inn-resort-miyazaki.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-a6cdcda0e8431b56"
-        },
-        {
-          "name": "Prince Smart Inn Miyazaki",
-          "preis": 20640,
-          "preisGesamt": 20640,
-          "bewertung": 8.3,
-          "bewertungen": 1748,
-          "typ": "Hotel",
-          "lage": "Zentrum, Tachibana-dori",
-          "extras": [
-            "Parkplatz"
-          ],
-          "url": "https://www.booking.com/hotel/jp/prince-smart-inn-miyazaki.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-a6cdcda0e8431b56"
-        },
-        {
-          "name": "Route Inn Grantia Aoshima Taiyokaku",
-          "preis": 20700,
-          "preisGesamt": 20700,
-          "bewertung": 8.4,
-          "bewertungen": 299,
-          "typ": "Hotel",
-          "lage": "Aoshima, neben der Insel",
-          "extras": [
-            "Onsen",
-            "Parken gratis"
-          ],
-          "url": "https://www.booking.com/hotel/jp/grantia-aoshima-taiyokaku.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-a6cdcda0e8431b56",
+          "url": "https://www.booking.com/hotel/jp/osu-hai-noju-zhu-zhe.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-6ffcdcd146394d80",
           "tipp": true
         },
         {
-          "name": "Comfort Hotel Miyazaki",
-          "preis": 21500,
-          "preisGesamt": 21500,
-          "bewertung": 8.3,
-          "bewertungen": 679,
-          "typ": "Hotel",
-          "lage": "Zentrum, Chuo-dori",
+          "name": "Guest House & Beach Cafe fuego",
+          "preis": 10500,
+          "preisGesamt": 10500,
+          "bewertung": 9.1,
+          "bewertungen": 188,
+          "typ": "Pension",
+          "lage": "Hyuga, ca. 1 Std. nördlich, auf dem Weg nach Takachiho",
           "extras": [
-            "Parkplatz"
+            "Parken gratis"
           ],
-          "url": "https://www.booking.com/hotel/jp/comfort-miyazaki.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-a6cdcda0e8431b56"
+          "url": "https://www.booking.com/hotel/jp/guesthouse-beach-cafe-fuego.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-b902e7406911bf50"
+        },
+        {
+          "name": "Comfort CUBE Phoenix Miyazaki",
+          "preis": 14000,
+          "preisGesamt": 14000,
+          "bewertung": 7.1,
+          "bewertungen": 302,
+          "typ": "Ferienwohnung",
+          "lage": "Miyazaki-Stadt, ca. 15 Min. zu Fuß nach Nishitachi",
+          "extras": [
+            "Parken gratis"
+          ],
+          "url": "https://www.booking.com/hotel/jp/comfort-cube-phoenix-miyazaki.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-6ffcdcd146394d80"
+        },
+        {
+          "name": "Aoshima Guesthouse Hooju",
+          "preis": 14124,
+          "preisGesamt": 14124,
+          "bewertung": 7.8,
+          "bewertungen": 273,
+          "typ": "Hostel",
+          "lage": "Aoshima, nahe der Insel",
+          "extras": [
+            "Parken gratis"
+          ],
+          "url": "https://www.booking.com/hotel/jp/aoshima-guesthouse-hooju.html?aid=8132308&checkin=2027-03-09&checkout=2027-03-10&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-6ffcdcd146394d80"
         }
       ]
     },
@@ -1875,66 +1875,66 @@
       "ort": "TAK",
       "naechte": "10.3.",
       "stadt": "Takachiho",
-      "empfehlung": "Guest House Shizuho",
-      "alternativen": "omusubi guest house (Japanese Style); Guesthouse EL CAMPO; Takachiho Sanso Amaterasu Kagura",
-      "preis": "¥16–43k",
-      "hinweis": "Für drei gibt es in Takachiho auf Booking.com kaum Zimmer. Für Yokagura um 20 Uhr und das Boot um 8:30 Uhr ist Shizuho am praktischsten (zu Fuß zum Schrein), hat aber noch keine Bewertung. Am besten bewertet ist EL CAMPO in Gokase, ca. 30 Min. entfernt. Japanische Portale wie Rakuten Travel oder Jalan haben mehr Minshuku",
-      "preisMin": 16366,
-      "preisMax": 43200,
+      "empfehlung": "omusubi house Seiwa",
+      "alternativen": "Guesthouse Minami Aso Little Asia; Kenrokuen Inn; Hotel Nobeoka Hills",
+      "preis": "¥9–16k",
+      "hinweis": "In Takachiho selbst gibt es für drei unter ¥17.000 nichts mit genug Bewertungen. omusubi house ist am nächsten (ca. 35 Min.) und nach dem Yokagura (bis 21 Uhr) gut zu erreichen. Von den anderen drei ist es ca. 1 Std. zurück, dann das Ruderboot besser schon am 10.3. nachmittags fahren statt am 11.3. um 8:30 Uhr",
+      "preisMin": 8800,
+      "preisMax": 16365,
       "anzahlNaechte": 1,
       "optionen": [
         {
-          "name": "omusubi guest house (Japanese Style)",
-          "preis": 16366,
-          "preisGesamt": 16366,
-          "bewertung": null,
-          "bewertungen": 0,
-          "typ": "Pension",
-          "lage": "Mamihara, ca. 30 Min. westlich",
+          "name": "omusubi house Seiwa",
+          "preis": 16365,
+          "preisGesamt": 16365,
+          "bewertung": 8.4,
+          "bewertungen": 38,
+          "typ": "Ferienwohnung",
+          "lage": "Yamato (Seiwa), ca. 35 Min. westlich",
           "extras": [
             "Parken gratis"
           ],
-          "url": "https://www.booking.com/hotel/jp/omusubi-guest-house-japanese-style-shan-du-ting1.html?aid=8132308&checkin=2027-03-10&checkout=2027-03-11&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-b602149705740018"
-        },
-        {
-          "name": "Guest House Shizuho",
-          "preis": 18600,
-          "preisGesamt": 18600,
-          "bewertung": null,
-          "bewertungen": 0,
-          "typ": "Pension",
-          "lage": "mitten in Takachiho, zu Fuß zum Schrein",
-          "extras": [
-            "Parken gratis"
-          ],
-          "url": "https://www.booking.com/hotel/jp/guest-house-shizuho.html?aid=8132308&checkin=2027-03-10&checkout=2027-03-11&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-15d2ab916df2bcc9",
+          "url": "https://www.booking.com/hotel/jp/omusubi-house-cafe-style.html?aid=8132308&checkin=2027-03-10&checkout=2027-03-11&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-64ad9f55098f3ba7",
           "tipp": true
         },
         {
-          "name": "Guesthouse EL CAMPO",
-          "preis": 22000,
-          "preisGesamt": 22000,
-          "bewertung": 9.4,
-          "bewertungen": 354,
-          "typ": "Pension",
-          "lage": "Gokase, ca. 30 Min. südwestlich",
+          "name": "Guesthouse Minami Aso Little Asia",
+          "preis": 8800,
+          "preisGesamt": 8800,
+          "bewertung": 7.7,
+          "bewertungen": 217,
+          "typ": "Hostel",
+          "lage": "Minami-Aso, ca. 1 Std., Richtung Aso",
           "extras": [
             "Parken gratis"
           ],
-          "url": "https://www.booking.com/hotel/jp/guesthouse-el-campo.html?aid=8132308&checkin=2027-03-10&checkout=2027-03-11&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-b602149705740018"
+          "url": "https://www.booking.com/hotel/jp/minami-aso-kumamoto-little-asia.html?aid=8132308&checkin=2027-03-10&checkout=2027-03-11&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-64ad9f55098f3ba7"
         },
         {
-          "name": "Takachiho Sanso Amaterasu Kagura",
-          "preis": 43200,
-          "preisGesamt": 43200,
+          "name": "Kenrokuen Inn",
+          "preis": 15600,
+          "preisGesamt": 15600,
           "bewertung": 8.0,
-          "bewertungen": 66,
-          "typ": "Ferienhaus",
-          "lage": "ganzes Haus in Takachiho, deutlich teurer",
+          "bewertungen": 48,
+          "typ": "Aparthotel",
+          "lage": "Nobeoka, ca. 1 Std. östlich",
           "extras": [
             "Parken gratis"
           ],
-          "url": "https://www.booking.com/hotel/jp/takachiho-sanso-amaterasu-kagetsu.html?aid=8132308&checkin=2027-03-10&checkout=2027-03-11&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-15d2ab916df2bcc9"
+          "url": "https://www.booking.com/hotel/jp/kenroku-en-inn.html?aid=8132308&checkin=2027-03-10&checkout=2027-03-11&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-64ad9f55098f3ba7"
+        },
+        {
+          "name": "Hotel Nobeoka Hills",
+          "preis": 16230,
+          "preisGesamt": 16230,
+          "bewertung": 7.0,
+          "bewertungen": 74,
+          "typ": "Hotel",
+          "lage": "Nobeoka, ca. 1 Std. östlich",
+          "extras": [
+            "Parkplatz"
+          ],
+          "url": "https://www.booking.com/hotel/jp/business-fukuhara.html?aid=8132308&checkin=2027-03-10&checkout=2027-03-11&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-64ad9f55098f3ba7"
         }
       ]
     },
@@ -1942,69 +1942,67 @@
       "ort": "KRK",
       "naechte": "11.3.",
       "stadt": "Kurokawa Onsen",
-      "empfehlung": "Container House Villa Kurokawa",
-      "alternativen": "Stardust Village Hossyo; Kominka (altes Bauernhaus); Kurokawa Mori no Cottage",
-      "preis": "¥21–24k",
-      "hinweis": "Für den Badepass am Abend am besten im Ort schlafen: Container-Villa und Mori no Cottage liegen in Kurokawa, die anderen beiden ca. 20 Min. entfernt. Ryokans im Ort kosten für drei mit Essen ab ca. ¥65.000. Tattoo-Regeln der einzelnen Bäder vorab prüfen",
-      "preisMin": 21000,
-      "preisMax": 24000,
+      "empfehlung": "Lodge Toranoyu",
+      "alternativen": "Kuju Minna no Mori Lodge (Zimmer 101); Kuju Minna no Mori Lodge (Zimmer 202); Taketa Ekimae Hostel cue",
+      "preis": "¥13–17k",
+      "hinweis": "In Kurokawa selbst gibt es unter ¥17.000 nichts. Toranoyu hat eine eigene heiße Quelle und liegt ca. 20 Min. entfernt, also nachmittags mit dem Badepass in Kurokawa baden und abends rüberfahren. Tattoo-Regeln der einzelnen Bäder vorab prüfen",
+      "preisMin": 13000,
+      "preisMax": 16800,
       "anzahlNaechte": 1,
       "optionen": [
         {
-          "name": "Stardust Village Hossyo",
-          "preis": 21000,
-          "preisGesamt": 21000,
-          "bewertung": 8.5,
-          "bewertungen": 415,
-          "typ": "Lodge",
-          "lage": "Kokonoe, ca. 20 Min., auf dem Weg nach Yufuin",
+          "name": "Lodge Toranoyu",
+          "preis": 16800,
+          "preisGesamt": 16800,
+          "bewertung": 7.7,
+          "bewertungen": 112,
+          "typ": "Ryokan",
+          "lage": "Kokonoe, ca. 20 Min. von Kurokawa",
           "extras": [
             "Onsen",
             "Parken gratis"
           ],
-          "url": "https://www.booking.com/hotel/jp/stardust-village-hossyo.html?aid=8132308&checkin=2027-03-11&checkout=2027-03-12&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-50d2634a5de509e9"
-        },
-        {
-          "name": "Kominka (altes Bauernhaus)",
-          "preis": 22000,
-          "preisGesamt": 22000,
-          "bewertung": 9.6,
-          "bewertungen": 53,
-          "typ": "Landhaus",
-          "lage": "Oguni, ca. 20 Min. nördlich",
-          "extras": [
-            "Onsen",
-            "Parken gratis"
-          ],
-          "url": "https://www.booking.com/hotel/jp/kominka-xiong-ben-xian-a-su-jun-xiao-guo-ting-bei-li.html?aid=8132308&checkin=2027-03-11&checkout=2027-03-12&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-50d2634a5de509e9"
-        },
-        {
-          "name": "Container House Villa Kurokawa",
-          "preis": 24000,
-          "preisGesamt": 24000,
-          "bewertung": 8.7,
-          "bewertungen": 227,
-          "typ": "Villa",
-          "lage": "in Kurokawa, zu Fuß ins Dorf",
-          "extras": [
-            "Onsen",
-            "Parken gratis"
-          ],
-          "url": "https://www.booking.com/hotel/jp/kontenahausuvuirakurokawa.html?aid=8132308&checkin=2027-03-11&checkout=2027-03-12&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-222014f981aac21b",
+          "url": "https://www.booking.com/hotel/jp/da-fen-hu-nai-tang.html?aid=8132308&checkin=2027-03-11&checkout=2027-03-12&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-f14304ae2e30c7ae",
           "tipp": true
         },
         {
-          "name": "Kurokawa Mori no Cottage",
-          "preis": 24000,
-          "preisGesamt": 24000,
-          "bewertung": 8.8,
-          "bewertungen": 274,
-          "typ": "Lodge",
-          "lage": "Hütte am Ortsrand von Kurokawa",
+          "name": "Kuju Minna no Mori Lodge (Zimmer 101)",
+          "preis": 13000,
+          "preisGesamt": 13000,
+          "bewertung": 8.0,
+          "bewertungen": 43,
+          "typ": "Ferienhaus",
+          "lage": "Kokonoe im Wald, ca. 25 Min.",
           "extras": [
             "Parken gratis"
           ],
-          "url": "https://www.booking.com/hotel/jp/hei-chuan-sen-nokotezi.html?aid=8132308&checkin=2027-03-11&checkout=2027-03-12&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-222014f981aac21b"
+          "url": "https://www.booking.com/hotel/jp/jiu-zhong-minnanosen-rotuzi-huamirikotezi.html?aid=8132308&checkin=2027-03-11&checkout=2027-03-12&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-f14304ae2e30c7ae"
+        },
+        {
+          "name": "Kuju Minna no Mori Lodge (Zimmer 202)",
+          "preis": 14500,
+          "preisGesamt": 14500,
+          "bewertung": 7.4,
+          "bewertungen": 20,
+          "typ": "Ferienwohnung",
+          "lage": "Kokonoe im Wald, ca. 25 Min.",
+          "extras": [
+            "Parken gratis"
+          ],
+          "url": "https://www.booking.com/hotel/jp/minnanosen-rotuzi-couples-forest-lodge.html?aid=8132308&checkin=2027-03-11&checkout=2027-03-12&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-f14304ae2e30c7ae"
+        },
+        {
+          "name": "Taketa Ekimae Hostel cue",
+          "preis": 15640,
+          "preisGesamt": 15640,
+          "bewertung": 9.3,
+          "bewertungen": 413,
+          "typ": "Hostel",
+          "lage": "Taketa am Bahnhof, ca. 45 Min.",
+          "extras": [
+            "Parkplatz"
+          ],
+          "url": "https://www.booking.com/hotel/jp/taketayi-qian-hosuterucue-taketa.html?aid=8132308&checkin=2027-03-11&checkout=2027-03-12&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-6864d0292671ae8d"
         }
       ]
     },
@@ -2081,58 +2079,60 @@
       "ort": "FUK",
       "naechte": "13.3.",
       "stadt": "Fukuoka",
-      "empfehlung": "Fuku no Sō Minoshima",
-      "alternativen": "FukuStay CCB1-201 (Wohnung mit Loft); Plusone Fujisaki; Fukuoka Guesthouse HIVE",
-      "preis": "¥24–31k",
-      "hinweis": "Samstagnacht: Für drei gibt es in Fukuoka nichts gut Bewertetes unter ¥24.000. Die Wohnungen haben keinen eigenen Parkplatz, also Coin-Parking in der Nähe einplanen",
-      "preisMin": 24281,
-      "preisMax": 30780,
+      "empfehlung": "Hostel ilfaro Kurume",
+      "alternativen": "Fukuoka Guesthouse Little Asia Kokura; Guest House Ro Takezaki; Highness Hotel Kurume",
+      "preis": "¥8–17k",
+      "hinweis": "Samstagnacht gibt es in Fukuoka selbst für drei unter ¥17.000 nichts. Kurume liegt ca. 30 Min. von Dazaifu, die Nishitetsu-Bahn fährt in ca. 35 Min. nach Tenjin zu den Yatai und bis spät abends zurück; Kurume hat auch eigene Yatai und gilt als Geburtsort des Tonkotsu-Ramen. Kokura und Shimonoseki liegen schon auf der Strecke vom 14.3., Kokura ist 15 Min. Shinkansen von Hakata. Bei den Unterkünften ohne Parkplatz Coin-Parking einplanen",
+      "preisMin": 7500,
+      "preisMax": 16950,
       "anzahlNaechte": 1,
       "optionen": [
         {
-          "name": "FukuStay CCB1-201 (Wohnung mit Loft)",
-          "preis": 24281,
-          "preisGesamt": 24281,
-          "bewertung": 8.4,
-          "bewertungen": 33,
-          "typ": "Ferienwohnung",
-          "lage": "Befu im Westen, 2 Min. zur U-Bahn",
+          "name": "Hostel ilfaro Kurume",
+          "preis": 16933,
+          "preisGesamt": 16933,
+          "bewertung": 7.9,
+          "bewertungen": 778,
+          "typ": "Hostel",
+          "lage": "Kurume, nahe Bahnhof Nishitetsu-Kurume",
           "extras": [],
-          "url": "https://www.booking.com/hotel/jp/fuku-stay-ccb1-201.html?aid=8132308&checkin=2027-03-13&checkout=2027-03-14&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-0de5ded23b7daf8e"
-        },
-        {
-          "name": "Fuku no Sō Minoshima",
-          "preis": 24306,
-          "preisGesamt": 24306,
-          "bewertung": 8.3,
-          "bewertungen": 33,
-          "typ": "Ferienwohnung",
-          "lage": "Hakata, ca. 15 Min. zu Fuß zum Bahnhof",
-          "extras": [],
-          "url": "https://www.booking.com/hotel/jp/fu-nozhuang-mei-ye-dao-802.html?aid=8132308&checkin=2027-03-13&checkout=2027-03-14&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-9565b5074e5fc8bb",
+          "url": "https://www.booking.com/hotel/jp/zahosuteru-iruhuarojiu-liu-mi.html?aid=8132308&checkin=2027-03-13&checkout=2027-03-14&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-4bd9533513e82bce",
           "tipp": true
         },
         {
-          "name": "Plusone Fujisaki",
-          "preis": 26061,
-          "preisGesamt": 26061,
-          "bewertung": 8.1,
-          "bewertungen": 562,
-          "typ": "Ferienwohnung",
-          "lage": "Fujisaki im Westen, an der U-Bahn",
+          "name": "Fukuoka Guesthouse Little Asia Kokura",
+          "preis": 7500,
+          "preisGesamt": 7500,
+          "bewertung": 7.5,
+          "bewertungen": 420,
+          "typ": "Pension",
+          "lage": "Kokura, nahe Bahnhof",
           "extras": [],
-          "url": "https://www.booking.com/hotel/jp/purasuwanteng-qi.html?aid=8132308&checkin=2027-03-13&checkout=2027-03-14&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-9565b5074e5fc8bb"
+          "url": "https://www.booking.com/hotel/jp/fukuoka-guesthouse-littleasia-kokura.html?aid=8132308&checkin=2027-03-13&checkout=2027-03-14&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-34e25768f8d4e8b0"
         },
         {
-          "name": "Fukuoka Guesthouse HIVE",
-          "preis": 30780,
-          "preisGesamt": 30780,
-          "bewertung": 8.2,
-          "bewertungen": 964,
-          "typ": "Hostel",
-          "lage": "Hakata, zu Fuß nach Nakasu",
+          "name": "Guest House Ro Takezaki",
+          "preis": 15905,
+          "preisGesamt": 15905,
+          "bewertung": 8.3,
+          "bewertungen": 32,
+          "typ": "Ferienwohnung",
+          "lage": "Shimonoseki, nahe Bahnhof und Karato-Markt",
           "extras": [],
-          "url": "https://www.booking.com/hotel/jp/b-amp-c-gakubuchi.html?aid=8132308&checkin=2027-03-13&checkout=2027-03-14&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-9565b5074e5fc8bb"
+          "url": "https://www.booking.com/hotel/jp/gesutohausulu-xia-guan-zhu-qi.html?aid=8132308&checkin=2027-03-13&checkout=2027-03-14&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-34e25768f8d4e8b0"
+        },
+        {
+          "name": "Highness Hotel Kurume",
+          "preis": 16950,
+          "preisGesamt": 16950,
+          "bewertung": 7.1,
+          "bewertungen": 544,
+          "typ": "Hotel",
+          "lage": "Kurume, nahe Bahnhof Nishitetsu-Kurume",
+          "extras": [
+            "Parkplatz"
+          ],
+          "url": "https://www.booking.com/hotel/jp/highness-kurume.html?aid=8132308&checkin=2027-03-13&checkout=2027-03-14&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-4bd9533513e82bce"
         }
       ]
     },
@@ -2140,12 +2140,12 @@
       "ort": "NAG",
       "naechte": "14.3.",
       "stadt": "Nagato Yumoto",
-      "empfehlung": "SOIL Nagatoyumoto",
-      "alternativen": "Minpaku Nakamura-tei (ganzes Haus); Sea Breeze 1987; Tsukihigai (ganzes Haus)",
-      "preis": "¥13–24k",
-      "hinweis": "SOIL liegt mitten in Nagato Yumoto am Fluss. Sea Breeze ist ein Hostel in Yuya nahe dem Motonosumi-Schrein, ca. 40 Min. vom Onsen-Ort",
+      "empfehlung": "Minpaku Nakamura-tei (ganzes Haus)",
+      "alternativen": "Ruco; Sea Breeze 1987",
+      "preis": "¥13–15k",
+      "hinweis": "Hier erfüllen nur drei Unterkünfte alle Bedingungen. Nakamura-tei ist ein ganzes Haus ca. 10 Min. vom Onsen-Ort, in die öffentlichen Bäder in Nagato Yumoto kommt ihr auch ohne Übernachtung. Sea Breeze liegt nahe dem Motonosumi-Schrein, Ruco in Hagi, dem ersten Stopp am nächsten Morgen",
       "preisMin": 13024,
-      "preisMax": 24000,
+      "preisMax": 14900,
       "anzahlNaechte": 1,
       "optionen": [
         {
@@ -2159,7 +2159,21 @@
           "extras": [
             "Parken gratis"
           ],
-          "url": "https://www.booking.com/hotel/jp/min-bo-zhong-cun-di.html?aid=8132308&checkin=2027-03-14&checkout=2027-03-15&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-9c3e49b190ad2ffb"
+          "url": "https://www.booking.com/hotel/jp/min-bo-zhong-cun-di.html?aid=8132308&checkin=2027-03-14&checkout=2027-03-15&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-0d487f4d30f2b204",
+          "tipp": true
+        },
+        {
+          "name": "Ruco",
+          "preis": 14000,
+          "preisGesamt": 14000,
+          "bewertung": 9.1,
+          "bewertungen": 430,
+          "typ": "Hostel",
+          "lage": "Hagi, Altstadt",
+          "extras": [
+            "Parkplatz"
+          ],
+          "url": "https://www.booking.com/hotel/jp/guesthouse-ruco.html?aid=8132308&checkin=2027-03-14&checkout=2027-03-15&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-0e448c943088773c"
         },
         {
           "name": "Sea Breeze 1987",
@@ -2172,35 +2186,7 @@
           "extras": [
             "Parken gratis"
           ],
-          "url": "https://www.booking.com/hotel/jp/sea-breeze-1987.html?aid=8132308&checkin=2027-03-14&checkout=2027-03-15&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-9c3e49b190ad2ffb"
-        },
-        {
-          "name": "Tsukihigai (ganzes Haus)",
-          "preis": 23760,
-          "preisGesamt": 23760,
-          "bewertung": 9.1,
-          "bewertungen": 12,
-          "typ": "Ferienhaus",
-          "lage": "Senzaki am Hafen",
-          "extras": [
-            "Parken gratis"
-          ],
-          "url": "https://www.booking.com/hotel/jp/yi-dong-dai-su-yue-ri-bei.html?aid=8132308&checkin=2027-03-14&checkout=2027-03-15&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-9c3e49b190ad2ffb"
-        },
-        {
-          "name": "SOIL Nagatoyumoto",
-          "preis": 24000,
-          "preisGesamt": 24000,
-          "bewertung": 8.7,
-          "bewertungen": 234,
-          "typ": "Hotel",
-          "lage": "mitten in Nagato Yumoto",
-          "extras": [
-            "Onsen",
-            "Parken gratis"
-          ],
-          "url": "https://www.booking.com/hotel/jp/soil-nagatoyumoto.html?aid=8132308&checkin=2027-03-14&checkout=2027-03-15&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-9c3e49b190ad2ffb",
-          "tipp": true
+          "url": "https://www.booking.com/hotel/jp/sea-breeze-1987.html?aid=8132308&checkin=2027-03-14&checkout=2027-03-15&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-0d487f4d30f2b204"
         }
       ]
     },
@@ -2274,13 +2260,38 @@
       "naechte": "17.3.",
       "stadt": "Kurashiki",
       "empfehlung": "Guesthouse Life Field",
-      "alternativen": "Vessel Hotel Kurashiki; Kurashiki Base Inarimachi; Kurashiki Royal Art Hotel",
-      "preis": "¥15–21k",
-      "hinweis": "Vessel hat Gratis-Parkplätze, liegt aber am Stadtrand; von den anderen drei ist das Bikan-Viertel zu Fuß erreichbar",
-      "preisMin": 14820,
-      "preisMax": 21105,
+      "alternativen": "Centurion Hotel & Spa Kurashiki Station; Vessel Hotel Kurashiki; Kurashiki Base Inarimachi",
+      "preis": "¥10–16k",
+      "hinweis": "Vessel hat Gratis-Parkplätze, liegt aber am Stadtrand. Von den anderen drei ist das Bikan-Viertel zu Fuß erreichbar, Parkplatz beim Buchen klären",
+      "preisMin": 10500,
+      "preisMax": 16200,
       "anzahlNaechte": 1,
       "optionen": [
+        {
+          "name": "Guesthouse Life Field",
+          "preis": 15309,
+          "preisGesamt": 15309,
+          "bewertung": 8.8,
+          "bewertungen": 772,
+          "typ": "Ferienwohnung",
+          "lage": "ca. 10 Min. zu Fuß zum Bahnhof",
+          "extras": [],
+          "url": "https://www.booking.com/hotel/jp/autumn-hill-iiic.html?aid=8132308&checkin=2027-03-17&checkout=2027-03-18&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-8e1fca0aa55780ac",
+          "tipp": true
+        },
+        {
+          "name": "Centurion Hotel & Spa Kurashiki Station",
+          "preis": 10500,
+          "preisGesamt": 10500,
+          "bewertung": 7.9,
+          "bewertungen": 1177,
+          "typ": "Hotel",
+          "lage": "am Bahnhof",
+          "extras": [
+            "Bad und Sauna"
+          ],
+          "url": "https://www.booking.com/hotel/jp/centurionhotel-and-spakurashiki.html?aid=8132308&checkin=2027-03-17&checkout=2027-03-18&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-8e1fca0aa55780ac"
+        },
         {
           "name": "Vessel Hotel Kurashiki",
           "preis": 14820,
@@ -2292,43 +2303,20 @@
           "extras": [
             "Parken gratis"
           ],
-          "url": "https://www.booking.com/hotel/jp/vessel-hotel-kurashiki.html?aid=8132308&checkin=2027-03-17&checkout=2027-03-18&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-d9a54e6be1cf5595"
-        },
-        {
-          "name": "Guesthouse Life Field",
-          "preis": 17010,
-          "preisGesamt": 17010,
-          "bewertung": 8.8,
-          "bewertungen": 772,
-          "typ": "Ferienwohnung",
-          "lage": "ca. 10 Min. zu Fuß zum Bahnhof",
-          "extras": [],
-          "url": "https://www.booking.com/hotel/jp/autumn-hill-iiic.html?aid=8132308&checkin=2027-03-17&checkout=2027-03-18&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-d9a54e6be1cf5595",
-          "tipp": true
+          "url": "https://www.booking.com/hotel/jp/vessel-hotel-kurashiki.html?aid=8132308&checkin=2027-03-17&checkout=2027-03-18&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-8e1fca0aa55780ac"
         },
         {
           "name": "Kurashiki Base Inarimachi",
-          "preis": 18000,
-          "preisGesamt": 18000,
+          "preis": 16200,
+          "preisGesamt": 16200,
           "bewertung": 8.5,
           "bewertungen": 136,
           "typ": "Ferienwohnung",
           "lage": "zwischen Bahnhof und Bikan-Viertel",
-          "extras": [],
-          "url": "https://www.booking.com/hotel/jp/kurashiki-base-inarimachi.html?aid=8132308&checkin=2027-03-17&checkout=2027-03-18&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-d9a54e6be1cf5595"
-        },
-        {
-          "name": "Kurashiki Royal Art Hotel",
-          "preis": 21105,
-          "preisGesamt": 21105,
-          "bewertung": 8.8,
-          "bewertungen": 749,
-          "typ": "Hotel",
-          "lage": "am Rand des Bikan-Viertels",
           "extras": [
             "Parkplatz"
           ],
-          "url": "https://www.booking.com/hotel/jp/kurashiki-royal-art-hotel.html?aid=8132308&checkin=2027-03-17&checkout=2027-03-18&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-d9a54e6be1cf5595"
+          "url": "https://www.booking.com/hotel/jp/kurashiki-base-inarimachi.html?aid=8132308&checkin=2027-03-17&checkout=2027-03-18&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-8e1fca0aa55780ac"
         }
       ]
     },
@@ -2337,57 +2325,57 @@
       "naechte": "18.–20.3.",
       "stadt": "Osaka",
       "empfehlung": "Hotel Story Namba by Tabist",
-      "alternativen": "ChaYa; Apartment Hotel 11 Kuromon 4; MEANDER Osaka",
-      "preis": "¥12–19k",
+      "alternativen": "@RLiS_house Namba; Lucky NAMBA MINAMI; Apartment Hotel 11 Kuromon 4",
+      "preis": "¥10–15k",
       "hinweis": "Das Auto ist am 18.3. schon zurückgegeben. Alle vier liegen zu Fuß bei Namba und Nipponbashi",
-      "preisMin": 12234,
-      "preisMax": 19008,
+      "preisMin": 9767,
+      "preisMax": 15326,
       "anzahlNaechte": 3,
       "optionen": [
         {
           "name": "Hotel Story Namba by Tabist",
-          "preis": 12234,
-          "preisGesamt": 36702,
+          "preis": 10270,
+          "preisGesamt": 30810,
           "bewertung": 8.7,
           "bewertungen": 1002,
           "typ": "Aparthotel",
           "lage": "Nipponbashi, zu Fuß nach Namba",
           "extras": [],
-          "url": "https://www.booking.com/hotel/jp/story-namba.html?aid=8132308&checkin=2027-03-18&checkout=2027-03-21&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-23250f7b0f299de9",
+          "url": "https://www.booking.com/hotel/jp/story-namba.html?aid=8132308&checkin=2027-03-18&checkout=2027-03-21&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-bc8ea18a7aba8e87",
           "tipp": true
         },
         {
-          "name": "ChaYa",
-          "preis": 15776,
-          "preisGesamt": 47328,
-          "bewertung": 9.0,
-          "bewertungen": 191,
-          "typ": "Aparthotel",
-          "lage": "Nipponbashi, nahe Den Den Town",
+          "name": "@RLiS_house Namba",
+          "preis": 9767,
+          "preisGesamt": 29300,
+          "bewertung": 8.2,
+          "bewertungen": 437,
+          "typ": "Ferienwohnung",
+          "lage": "Namba West, ca. 12 Min. zu Fuß nach Namba",
           "extras": [],
-          "url": "https://www.booking.com/hotel/jp/chaya.html?aid=8132308&checkin=2027-03-18&checkout=2027-03-21&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-23250f7b0f299de9"
+          "url": "https://www.booking.com/hotel/jp/rlis-house-nan-bo.html?aid=8132308&checkin=2027-03-18&checkout=2027-03-21&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-bc8ea18a7aba8e87"
+        },
+        {
+          "name": "Lucky NAMBA MINAMI",
+          "preis": 10667,
+          "preisGesamt": 32000,
+          "bewertung": 8.2,
+          "bewertungen": 474,
+          "typ": "Ferienwohnung",
+          "lage": "Shikitsu, ca. 10 Min. zu Fuß nach Namba",
+          "extras": [],
+          "url": "https://www.booking.com/hotel/jp/lucky-namba-da-ban-nan-bo-nanba-nan.html?aid=8132308&checkin=2027-03-18&checkout=2027-03-21&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-bc8ea18a7aba8e87"
         },
         {
           "name": "Apartment Hotel 11 Kuromon 4",
-          "preis": 17029,
-          "preisGesamt": 51087,
+          "preis": 15326,
+          "preisGesamt": 45978,
           "bewertung": 8.9,
           "bewertungen": 325,
           "typ": "Ferienwohnung",
           "lage": "am Kuromon-Markt",
           "extras": [],
-          "url": "https://www.booking.com/hotel/jp/hei-men-4hao-dian.html?aid=8132308&checkin=2027-03-18&checkout=2027-03-21&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-23250f7b0f299de9"
-        },
-        {
-          "name": "MEANDER Osaka",
-          "preis": 19008,
-          "preisGesamt": 57024,
-          "bewertung": 8.8,
-          "bewertungen": 1310,
-          "typ": "Hotel",
-          "lage": "Namba West, ca. 10 Min. zu Fuß nach Namba",
-          "extras": [],
-          "url": "https://www.booking.com/hotel/jp/meander-osaka.html?aid=8132308&checkin=2027-03-18&checkout=2027-03-21&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-23250f7b0f299de9"
+          "url": "https://www.booking.com/hotel/jp/hei-men-4hao-dian.html?aid=8132308&checkin=2027-03-18&checkout=2027-03-21&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-bc8ea18a7aba8e87"
         }
       ]
     },
@@ -2395,24 +2383,36 @@
       "ort": "TYO",
       "naechte": "21.–24.3.",
       "stadt": "Tokyo",
-      "empfehlung": "Asakusa-Wohnung nahe Senso-ji (DqcEoY)",
-      "alternativen": "Shinjuku Mio LA Luce; Toden Hotel; Oyado Kien Ryogoku",
-      "preis": "¥15–21k",
-      "hinweis": "Hotels für drei in einem Zimmer kosten in Tokyo meist über ¥20.000, günstiger sind Wohnungen. Am Abreisetag Gepäck für den Nachtflug: beim Buchen nach Gepäckaufbewahrung fragen",
-      "preisMin": 14600,
-      "preisMax": 20700,
+      "empfehlung": "Wohnung 301 am Bahnhof Oshiage",
+      "alternativen": "Sakura Hostel Asakusa; Asakusa-Wohnung nahe Senso-ji (DqcEoY); Wise Owl Hostels River Tokyo",
+      "preis": "¥11–16k",
+      "hinweis": "Hotels für drei in einem Zimmer kosten in Tokyo meist über ¥20.000, günstiger sind Wohnungen und Privatzimmer in Hostels. Von Oshiage fährt die Asakusa-Linie teils ohne Umsteigen nach Haneda, praktisch für den Abflug. Am Abreisetag beim Buchen nach Gepäckaufbewahrung fragen",
+      "preisMin": 10550,
+      "preisMax": 16388,
       "anzahlNaechte": 4,
       "optionen": [
         {
-          "name": "Shinjuku Mio LA Luce",
-          "preis": 14600,
-          "preisGesamt": 58400,
-          "bewertung": 8.2,
-          "bewertungen": 23,
+          "name": "Wohnung 301 am Bahnhof Oshiage",
+          "preis": 10550,
+          "preisGesamt": 42200,
+          "bewertung": 8.5,
+          "bewertungen": 69,
           "typ": "Ferienwohnung",
-          "lage": "Takadanobaba an der Yamanote-Linie",
+          "lage": "Oshiage am Skytree, 3 Min. zum Bahnhof",
           "extras": [],
-          "url": "https://www.booking.com/hotel/jp/shinjuku-mio-la-luce.html?aid=8132308&checkin=2027-03-21&checkout=2027-03-25&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-68afd44d7796886a"
+          "url": "https://www.booking.com/hotel/jp/301-oshiage-sta-3mins-walk-wi-fi-elevator.html?aid=8132308&checkin=2027-03-21&checkout=2027-03-25&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-def0af134316be4d",
+          "tipp": true
+        },
+        {
+          "name": "Sakura Hostel Asakusa",
+          "preis": 12425,
+          "preisGesamt": 49701,
+          "bewertung": 8.1,
+          "bewertungen": 1790,
+          "typ": "Hostel",
+          "lage": "Asakusa, nahe Senso-ji",
+          "extras": [],
+          "url": "https://www.booking.com/hotel/jp/sakurahostel-asakusa.html?aid=8132308&checkin=2027-03-21&checkout=2027-03-25&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-def0af134316be4d"
         },
         {
           "name": "Asakusa-Wohnung nahe Senso-ji (DqcEoY)",
@@ -2423,30 +2423,18 @@
           "typ": "Ferienwohnung",
           "lage": "Asakusa, 8 Min. zu Fuß zum Bahnhof",
           "extras": [],
-          "url": "https://www.booking.com/hotel/jp/qian-cao-yi-tu-bu-8fen-qian-cao-si-sugusobanozhong-jian-shi-san-ce-sutei-dqceoy.html?aid=8132308&checkin=2027-03-21&checkout=2027-03-25&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-68afd44d7796886a",
-          "tipp": true
+          "url": "https://www.booking.com/hotel/jp/qian-cao-yi-tu-bu-8fen-qian-cao-si-sugusobanozhong-jian-shi-san-ce-sutei-dqceoy.html?aid=8132308&checkin=2027-03-21&checkout=2027-03-25&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-def0af134316be4d"
         },
         {
-          "name": "Toden Hotel",
-          "preis": 19749,
-          "preisGesamt": 78996,
-          "bewertung": 8.4,
-          "bewertungen": 394,
-          "typ": "Hotel",
-          "lage": "Minami-Senju, ruhig",
+          "name": "Wise Owl Hostels River Tokyo",
+          "preis": 16388,
+          "preisGesamt": 65550,
+          "bewertung": 8.7,
+          "bewertungen": 3260,
+          "typ": "Hostel",
+          "lage": "am Sumida-Fluss gegenüber Asakusa",
           "extras": [],
-          "url": "https://www.booking.com/hotel/jp/du-dian-wu-todenhotel.html?aid=8132308&checkin=2027-03-21&checkout=2027-03-25&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-68afd44d7796886a"
-        },
-        {
-          "name": "Oyado Kien Ryogoku",
-          "preis": 20700,
-          "preisGesamt": 82800,
-          "bewertung": 9.8,
-          "bewertungen": 302,
-          "typ": "Pension",
-          "lage": "Ryogoku, kleine Pension",
-          "extras": [],
-          "url": "https://www.booking.com/hotel/jp/oyado-kien.html?aid=8132308&checkin=2027-03-21&checkout=2027-03-25&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-68afd44d7796886a"
+          "url": "https://www.booking.com/hotel/jp/wise-owl-hostels-river-tokyo.html?aid=8132308&checkin=2027-03-21&checkout=2027-03-25&no_rooms=1&group_adults=3&selected_currency=JPY&label=mcp_rid-def0af134316be4d"
         }
       ]
     }
@@ -2766,10 +2754,10 @@
         "posten": "Tokyo Haneda, 8.3. (1 Nacht)",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 17345,
-        "schaetzungMax": 20220,
+        "schaetzungMin": 13380,
+        "schaetzungMax": 16073,
         "ist": null,
-        "notiz": "Ein Zimmer für alle drei, Tipp: HISAYO'S INN",
+        "notiz": "Ein Zimmer für alle drei, Tipp: plat hostel keikyu haneda home",
         "hotel": 0
       },
       {
@@ -2778,10 +2766,10 @@
         "posten": "Miyazaki, 9.3. (1 Nacht)",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 20595,
-        "schaetzungMax": 21500,
+        "schaetzungMin": 8650,
+        "schaetzungMax": 14124,
         "ist": null,
-        "notiz": "Ein Zimmer für alle drei, Tipp: Route Inn Grantia Aoshima Taiyokaku",
+        "notiz": "Ein Zimmer für alle drei, Tipp: Sea-Dweller",
         "hotel": 1
       },
       {
@@ -2790,10 +2778,10 @@
         "posten": "Takachiho, 10.3. (1 Nacht)",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 16366,
-        "schaetzungMax": 43200,
+        "schaetzungMin": 8800,
+        "schaetzungMax": 16365,
         "ist": null,
-        "notiz": "Ein Zimmer für alle drei, Tipp: Guest House Shizuho",
+        "notiz": "Ein Zimmer für alle drei, Tipp: omusubi house Seiwa",
         "hotel": 2
       },
       {
@@ -2802,10 +2790,10 @@
         "posten": "Kurokawa Onsen, 11.3. (1 Nacht)",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 21000,
-        "schaetzungMax": 24000,
+        "schaetzungMin": 13000,
+        "schaetzungMax": 16800,
         "ist": null,
-        "notiz": "Ein Zimmer für alle drei, Tipp: Container House Villa Kurokawa",
+        "notiz": "Ein Zimmer für alle drei, Tipp: Lodge Toranoyu",
         "hotel": 3
       },
       {
@@ -2826,10 +2814,10 @@
         "posten": "Fukuoka, 13.3. (1 Nacht)",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 24281,
-        "schaetzungMax": 30780,
+        "schaetzungMin": 7500,
+        "schaetzungMax": 16950,
         "ist": null,
-        "notiz": "Ein Zimmer für alle drei, Tipp: Fuku no Sō Minoshima",
+        "notiz": "Ein Zimmer für alle drei, Tipp: Hostel ilfaro Kurume",
         "hotel": 5
       },
       {
@@ -2839,9 +2827,9 @@
         "einheit": "gesamt",
         "waehrung": "JPY",
         "schaetzungMin": 13024,
-        "schaetzungMax": 24000,
+        "schaetzungMax": 14900,
         "ist": null,
-        "notiz": "Ein Zimmer für alle drei, Tipp: SOIL Nagatoyumoto",
+        "notiz": "Ein Zimmer für alle drei, Tipp: Minpaku Nakamura-tei (ganzes Haus)",
         "hotel": 6
       },
       {
@@ -2862,8 +2850,8 @@
         "posten": "Kurashiki, 17.3. (1 Nacht)",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 14820,
-        "schaetzungMax": 21105,
+        "schaetzungMin": 10500,
+        "schaetzungMax": 16200,
         "ist": null,
         "notiz": "Ein Zimmer für alle drei, Tipp: Guesthouse Life Field",
         "hotel": 8
@@ -2874,8 +2862,8 @@
         "posten": "Osaka, 18.–20.3. (3 Nächte)",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 36702,
-        "schaetzungMax": 57024,
+        "schaetzungMin": 29300,
+        "schaetzungMax": 45978,
         "ist": null,
         "notiz": "Ein Zimmer für alle drei, Tipp: Hotel Story Namba by Tabist",
         "hotel": 9
@@ -2886,10 +2874,10 @@
         "posten": "Tokyo, 21.–24.3. (4 Nächte)",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 58400,
-        "schaetzungMax": 82800,
+        "schaetzungMin": 42200,
+        "schaetzungMax": 65550,
         "ist": null,
-        "notiz": "Ein Zimmer für alle drei, Tipp: Asakusa-Wohnung nahe Senso-ji (DqcEoY)",
+        "notiz": "Ein Zimmer für alle drei, Tipp: Wohnung 301 am Bahnhof Oshiage",
         "hotel": 10
       },
       {
