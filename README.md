@@ -10,7 +10,7 @@ Interaktive Reiseübersicht: Karte mit Zeitstrahl, Tagespläne, Orts-Highlights 
 | `index.html` | Übersichtsseite mit den drei Karten. Wird mit Mini-Karten aus den Routen erzeugt, Texte direkt in der Datei. |
 | `japan/index.html` | Japan-Seite: liest `../trip.json` und zeigt Karte, Zeitstrahl und Tabellen. Muss bei Routenänderungen nicht angefasst werden. |
 | `tools/check.py` | Prüft `trip.json` auf Tippfehler und kaputte Verweise. |
-| `griechenland/index.html` | Roadtrip Griechenland: interaktive Karte, Tagesplan, Kosten. Eine Datei, Fotos sind eingebettet. |
+| `griechenland/index.html` | Roadtrip Griechenland: Karte mit Tagesansicht, kleineren Zielen und Abstechern pro Tag, Kosten. Eine Datei, Fotos sind eingebettet. Direkt zu einem Tag mit `#tag-5`. |
 | `tuerkei/index.html` | Roadtrip Türkei, gleich aufgebaut. |
 
 Es gibt keinen Build-Schritt. Karte: Leaflet mit Kacheln von Esri und OpenStreetMap.
