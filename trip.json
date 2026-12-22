@@ -130,29 +130,6 @@
       "essen": [],
       "trinken": []
     },
-    "UDO": {
-      "jp": "鵜戸神宮",
-      "name": "Udo-Jingu",
-      "lat": 31.65,
-      "lon": 131.47,
-      "label": "r",
-      "kultur": [
-        {
-          "text": "Schrein in einer Meereshöhle an der Steilküste, Eintritt frei",
-          "maps": "Udo Jingu"
-        },
-        {
-          "text": "Undama: Glückskugeln aus Ton auf den Felsen in der Brandung werfen",
-          "maps": "Udo Jingu undama"
-        },
-        {
-          "text": "Aussichtspunkt Horikiri-Pass an der Küstenstraße R220",
-          "maps": "Horikiri Pass Nichinan"
-        }
-      ],
-      "essen": [],
-      "trinken": []
-    },
     "MYZ": {
       "jp": "宮崎",
       "name": "Miyazaki",
@@ -495,30 +472,6 @@
         }
       ]
     },
-    "TSU": {
-      "jp": "角島",
-      "name": "Tsunoshima",
-      "lat": 34.35,
-      "lon": 130.88,
-      "label": "l",
-      "kultur": [
-        {
-          "text": "Tsunoshima-Brücke über türkises Wasser",
-          "maps": "Tsunoshima Bridge"
-        },
-        {
-          "text": "Leuchtturm von 1876 zum Hochsteigen",
-          "maps": "Tsunoshima Lighthouse"
-        }
-      ],
-      "essen": [
-        {
-          "text": "Meeresfrüchte-Imbisse an der Brücke",
-          "maps": "Tsunoshima Ohashi restaurant"
-        }
-      ],
-      "trinken": []
-    },
     "MOT": {
       "jp": "元乃隅",
       "name": "Motonosumi",
@@ -586,47 +539,6 @@
         {
           "text": "„Craft Onsen Beverage“ aus Quellwasser",
           "maps": "Nagato Yumoto Onsen"
-        }
-      ]
-    },
-    "HAG": {
-      "jp": "萩",
-      "name": "Hagi",
-      "lat": 34.41,
-      "lon": 131.4,
-      "label": "t",
-      "kultur": [
-        {
-          "text": "Samurai-Viertel Horiuchi mit Lehmmauern",
-          "maps": "Horiuchi Samurai District Hagi"
-        },
-        {
-          "text": "Burgruine im Shizuki-Park",
-          "maps": "Hagi Castle Ruins Shizuki Park"
-        },
-        {
-          "text": "Shokasonjuku: Schule von Yoshida Shoin, UNESCO-Welterbe",
-          "maps": "Shokasonjuku Academy"
-        },
-        {
-          "text": "Hagi-yaki-Töpfereien, viele mit Verkauf",
-          "maps": "Hagi ware pottery Hagi"
-        }
-      ],
-      "essen": [
-        {
-          "text": "Natsumikan, Hagis Sommerzitrusfrucht, als Saft oder Süßes",
-          "maps": "Hagi natsumikan"
-        },
-        {
-          "text": "Kensaki-Tintenfisch",
-          "maps": "Hagi Sea Mart"
-        }
-      ],
-      "trinken": [
-        {
-          "text": "Sake aus Hagi, z. B. Toyo Bijin",
-          "maps": "Sumikawa Shuzo Toyo Bijin"
         }
       ]
     },
@@ -782,39 +694,6 @@
         {
           "text": "Zitronen-Drinks von den Shimanami-Inseln",
           "maps": "Setoda lemon"
-        }
-      ]
-    },
-    "TOM": {
-      "jp": "鞆の浦",
-      "name": "Tomonoura",
-      "lat": 34.38,
-      "lon": 133.38,
-      "label": "b",
-      "kultur": [
-        {
-          "text": "Hafen aus der Edo-Zeit mit Steinleuchtturm Joyato",
-          "maps": "Joyato Tomonoura"
-        },
-        {
-          "text": "Taichoro im Fukuzenji: Fensterblick auf die Inseln",
-          "maps": "Taichoro Fukuzenji"
-        },
-        {
-          "text": "Iroha-maru-Museum zu Sakamoto Ryoma",
-          "maps": "Irohamaru Museum Tomonoura"
-        }
-      ],
-      "essen": [
-        {
-          "text": "Tai (Meerbrasse) als Sashimi oder Tai-meshi",
-          "maps": "Tomonoura sea bream restaurant"
-        }
-      ],
-      "trinken": [
-        {
-          "text": "Homeishu: Kräuterlikör, nur hier gebraut",
-          "maps": "Homeishu Tomonoura"
         }
       ]
     },
@@ -1126,22 +1005,21 @@
         "HND",
         "KMI",
         "AOS",
-        "UDO",
         "MYZ"
       ],
       "tags": [
         "Inlandsflug",
         "Mietwagen",
-        "Auto ~90 km"
+        "Auto ~30 km"
       ],
       "plan": [
         "Vormittagsflug Haneda → Miyazaki (ca. 1:50 h). Solaseed Air, ANA und JAL fliegen direkt.",
         "Mietwagen am Flughafen übernehmen, ETC-Karte dazu buchen.",
         "Aoshima (25 min): Palmeninsel mit Schrein, rundherum die gerippten Felsplatten „Waschbrett des Teufels“.",
-        "Die Küstenstraße weiter zum Udo-Jingu (40 min), einem Schrein in einer Meereshöhle. Danach rund eine Stunde zurück nach Miyazaki."
+        "Danach in Ruhe nach Miyazaki (30 min) und ankommen."
       ],
       "essen": "Chicken Nanban, das hier erfunden wurde, und abends Jidori vom Holzkohlegrill in Nishitachi.",
-      "abseits": "Am Horikiri-Pass zwischen Aoshima und Udo halten wenige, dabei ist dort der schönste Blick auf die Küste.",
+      "abseits": "Nur wenn ihr noch Lust habt: Der Udo-Jingu, ein Schrein in einer Meereshöhle, liegt 40 Minuten weiter südlich an der Küste.",
       "uebernachtung": "Miyazaki, 1 Nacht",
       "hotel": 1
     },
@@ -1256,18 +1134,16 @@
       "stopps": [
         "FUK",
         "KAN",
-        "TSU",
         "MOT",
         "NAG"
       ],
       "tags": [
-        "Auto ~200 km",
-        "Langer Tag"
+        "Auto ~185 km"
       ],
       "plan": [
         "Fukuoka → Mojiko Retro (ca. 1:30 h): Bahnhof von 1914, Yaki-Curry als lokales Gericht.",
         "Auto in Mojiko parken, zu Fuß durch den 780 m langen Kanmon-Tunnel unter dem Meer nach Shimonoseki (ca. 15 min), weiter zum Karato-Markt.",
-        "Mit der kleinen Fähre zurück nach Mojiko, dann über die Tsunoshima-Brücke und den Motonosumi-Schrein (123 rote Torii an der Klippe) nach Nagato Yumoto."
+        "Mit der kleinen Fähre zurück nach Mojiko, dann zum Motonosumi-Schrein mit 123 roten Torii an der Klippe (ca. 1:15 h) und weiter nach Nagato Yumoto."
       ],
       "essen": "Karato-Markt: „Iki-iki Bakangai“ mit Sushi- und Fugu-Ständen am Wasser läuft sonntags schon ab 8 Uhr bis 15 Uhr.",
       "abseits": "Nagato Yumoto ist ein 600 Jahre altes Onsen-Städtchen mit Craft-Beer-Bar und Cafés am Fluss, kaum ausländische Gäste.",
@@ -1278,24 +1154,23 @@
       "tag": 15,
       "wochentag": "Mo",
       "region": "Yamaguchi",
-      "titel": "Samuraistadt Hagi und Karsthöhle",
+      "titel": "Tropfsteinhöhle und weiter nach Hiroshima",
       "art": "car",
       "stopps": [
         "NAG",
-        "HAG",
         "AKI",
         "HIR"
       ],
       "tags": [
-        "Auto ~230 km"
+        "Auto ~175 km"
       ],
       "plan": [
-        "Hagi (40 min): Samurai-Viertel, Burgruine und Hagi-yaki-Töpfereien.",
-        "Akiyoshido, eine der größten Tropfsteinhöhlen Japans, und die Karst-Hochebene Akiyoshidai darüber.",
+        "Ausschlafen und morgens noch ein Bad, heute ist wenig zu fahren.",
+        "Akiyoshido (30 min), eine der größten Tropfsteinhöhlen Japans, und die Karst-Hochebene Akiyoshidai darüber.",
         "Über den Chugoku-Expressway nach Hiroshima (ca. 1:45 h), Auto für zwei Nächte parken."
       ],
       "essen": "Okonomiyaki im Okonomimura: drei Etagen voller kleiner Theken-Grills.",
-      "abseits": "Hagi ist eine der ruhigsten Burgstädte Japans und kaum auf Tourrouten.",
+      "abseits": "Am Nachmittag in Hiroshima sein und den Abend ohne Programm in Nagarekawa verbringen.",
       "uebernachtung": "Hiroshima, Nacht 1 von 2",
       "hotel": 7
     },
@@ -1328,24 +1203,22 @@
       "tag": 17,
       "wochentag": "Mi",
       "region": "Seto-Inlandsee",
-      "titel": "Onomichi, Tomonoura und Kurashiki",
+      "titel": "Onomichi und Kurashiki",
       "art": "car",
       "stopps": [
         "HIR",
         "ONO",
-        "TOM",
         "KUR"
       ],
       "tags": [
-        "Auto ~175 km"
+        "Auto ~155 km"
       ],
       "plan": [
-        "Hiroshima → Onomichi (ca. 1:30 h): Tempelweg zum Senkoji und Katzengasse.",
-        "Weiter nach Tomonoura (40 min): Hafen aus der Edo-Zeit mit Steinleuchtturm Joyato, Vorbild für den Ghibli-Film Ponyo.",
-        "Kurashiki (ca. 1:10 h): abends durch das Bikan-Viertel mit Kanälen und Speicherhäusern."
+        "Hiroshima → Onomichi (ca. 1:30 h): Tempelweg zum Senkoji und Katzengasse, ohne Eile.",
+        "Nach Kurashiki (ca. 1:10 h), am Nachmittag ankommen und abends durch das Bikan-Viertel mit Kanälen und Speicherhäusern."
       ],
-      "essen": "Mittags Onomichi-Ramen mit Schweinefett-Stückchen, abends Okayama-Küche wie Mamakari und Barazushi. Homeishu, Tomonouras Kräuterlikör, als Flasche für später kaufen.",
-      "abseits": "Tomonoura liegt abseits jeder Bahn, und nach 18 Uhr gehört das Bikan-Viertel fast den Hotelgästen.",
+      "essen": "Mittags Onomichi-Ramen mit Schweinefett-Stückchen, abends Okayama-Küche wie Mamakari und Barazushi.",
+      "abseits": "Nach 18 Uhr gehört das Bikan-Viertel fast den Hotelgästen.",
       "uebernachtung": "Kurashiki, 1 Nacht",
       "hotel": 8
     },
@@ -1566,21 +1439,10 @@
     {
       "tag": 9,
       "von": "AOS",
-      "nach": "UDO",
-      "mittel": "Mietwagen, Küstenstraße R220",
-      "dauer": "ca. 40 min",
-      "strecke": "ca. 25 km",
-      "preis": "",
-      "hinweis": "",
-      "art": "car"
-    },
-    {
-      "tag": 9,
-      "von": "UDO",
       "nach": "MYZ",
       "mittel": "Mietwagen",
-      "dauer": "ca. 1 h",
-      "strecke": "ca. 50 km",
+      "dauer": "ca. 30 min",
+      "strecke": "ca. 17 km",
       "preis": "",
       "hinweis": "",
       "art": "car"
@@ -1668,20 +1530,10 @@
     {
       "tag": 14,
       "von": "KAN",
-      "nach": "TSU",
-      "mittel": "Mietwagen über die Kanmon-Brücke",
+      "nach": "MOT",
+      "mittel": "Mietwagen über Land an die Nordküste",
       "dauer": "ca. 1:15 h",
       "strecke": "ca. 75 km",
-      "preis": "",
-      "hinweis": ""
-    },
-    {
-      "tag": 14,
-      "von": "TSU",
-      "nach": "MOT",
-      "mittel": "Mietwagen an der Küste",
-      "dauer": "ca. 40 min",
-      "strecke": "ca. 30 km",
       "preis": "",
       "hinweis": ""
     },
@@ -1698,20 +1550,10 @@
     {
       "tag": 15,
       "von": "NAG",
-      "nach": "HAG",
-      "mittel": "Mietwagen",
-      "dauer": "ca. 40 min",
-      "strecke": "ca. 35 km",
-      "preis": "",
-      "hinweis": ""
-    },
-    {
-      "tag": 15,
-      "von": "HAG",
       "nach": "AKI",
       "mittel": "Mietwagen",
-      "dauer": "ca. 45 min",
-      "strecke": "ca. 35 km",
+      "dauer": "ca. 30 min",
+      "strecke": "ca. 25 km",
       "preis": "",
       "hinweis": ""
     },
@@ -1758,20 +1600,10 @@
     {
       "tag": 17,
       "von": "ONO",
-      "nach": "TOM",
-      "mittel": "Mietwagen",
-      "dauer": "ca. 40 min",
-      "strecke": "ca. 25 km",
-      "preis": "",
-      "hinweis": ""
-    },
-    {
-      "tag": 17,
-      "von": "TOM",
       "nach": "KUR",
       "mittel": "Mietwagen, Sanyo-Autobahn",
       "dauer": "ca. 1:10 h",
-      "strecke": "ca. 60 km",
+      "strecke": "ca. 70 km",
       "preis": "Maut über ETC",
       "hinweis": ""
     },
@@ -2136,10 +1968,6 @@
       "url": "https://www.japan-guide.com/e/e3454.html"
     },
     {
-      "titel": "japan-guide: Tomonoura",
-      "url": "https://japan-guide.com/e/e3432.html"
-    },
-    {
       "titel": "Nagato: Yumoto Onsen",
       "url": "https://nanavi.jp/en/sightseeing/nagatoyumoto/"
     },
@@ -2299,11 +2127,11 @@
       {
         "id": "auto-benzin",
         "kategorie": "Mietwagen",
-        "posten": "Benzin ~1.400 km",
+        "posten": "Benzin ~1.300 km",
         "einheit": "gesamt",
         "waehrung": "JPY",
-        "schaetzungMin": 16000,
-        "schaetzungMax": 21000,
+        "schaetzungMin": 15000,
+        "schaetzungMax": 20000,
         "ist": null,
         "notiz": ""
       },
