@@ -9,8 +9,20 @@ Interaktive Reiseübersicht: Karte mit Zeitstrahl, Tagespläne, Orts-Highlights 
 | `trip.json` | **Alle Reisedaten.** Hier wird geändert. |
 | `index.html` | Darstellung: liest `trip.json` und zeigt Karte, Zeitstrahl und Tabellen. Muss bei Routenänderungen nicht angefasst werden. |
 | `tools/check.py` | Prüft `trip.json` auf Tippfehler und kaputte Verweise. |
+| `griechenland/index.html` | Roadtrip Griechenland: interaktive Karte, Tagesplan, Kosten. Eine Datei, Fotos sind eingebettet. |
+| `tuerkei/index.html` | Roadtrip Türkei, gleich aufgebaut. |
 
 Es gibt keinen Build-Schritt. Karte: Leaflet mit Kacheln von Esri und OpenStreetMap.
+
+## Drei Karten, eine Adresse
+
+| Adresse | Karte |
+|---|---|
+| `/` (oder `/japan`) | Japan-Trip |
+| `/griechenland/` (oder `/gr`) | Roadtrip Griechenland |
+| `/tuerkei/` (oder `/tr`) | Roadtrip Türkei |
+
+Griechenland und Türkei verlinken sich gegenseitig und auf Japan. Die Kurzadressen stehen in `netlify.toml`. Die beiden Roadtrip-Seiten brauchen kein `trip.json`, man kann sie auch lokal per Doppelklick öffnen.
 
 ## Daten ändern
 

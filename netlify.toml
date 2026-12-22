@@ -7,3 +7,28 @@
   for = "/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+
+# Drei Karten auf einer Seite:
+#   /               Japan (index.html + trip.json)
+#   /griechenland/  Roadtrip Griechenland (griechenland/index.html)
+#   /tuerkei/       Roadtrip Türkei (tuerkei/index.html)
+# Die Ordner liefert Netlify von selbst aus, hier nur Kurzadressen.
+[[redirects]]
+  from = "/japan"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/gr"
+  to = "/griechenland/"
+  status = 301
+
+[[redirects]]
+  from = "/tr"
+  to = "/tuerkei/"
+  status = 301
+
+[[redirects]]
+  from = "/turkei"
+  to = "/tuerkei/"
+  status = 301
