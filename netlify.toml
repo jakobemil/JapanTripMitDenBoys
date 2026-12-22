@@ -8,14 +8,15 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
-# Drei Karten auf einer Seite:
-#   /               Japan (index.html + trip.json)
+# Übersicht und drei Karten:
+#   /               Übersicht (index.html)
+#   /japan/         Japan (japan/index.html, Daten aus /trip.json)
 #   /griechenland/  Roadtrip Griechenland (griechenland/index.html)
 #   /tuerkei/       Roadtrip Türkei (tuerkei/index.html)
 # Die Ordner liefert Netlify von selbst aus, hier nur Kurzadressen.
 [[redirects]]
-  from = "/japan"
-  to = "/"
+  from = "/jp"
+  to = "/japan/"
   status = 301
 
 [[redirects]]

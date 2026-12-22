@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan März 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday travel tool: one screen to see where you are on which day
+   IDEA a JR line map on a timetable board: places on the map, days on a strip, both linked
+   PICTURE drawn map of western Japan, the day's route flown into view, timeline below
+   COLOUR indigo sea, pale land, vermilion car route, white panels
+   TYPE Zen Kaku Gothic New for titles, dates and place names, Noto Sans JP for text
+   LAYOUT map left with day panel right, timeline strip full width under both; phone: title, map, strip, panel */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1120);--ink:light-dark(#14182b,#e9ecf6);--mut:light-dark(#555b72,#a7adc4);--rule:light-dark(#dfe2ea,#262c44);--ai:light-dark(#1f2f6b,#141c3f);--ai2:light-dark(#2c3f86,#1d2853);--ver:light-dark(#d93a1f,#ff6a4d);--tint:light-dark(#f3f4f9,#151a2e);--sak:light-dark(#fbe8eb,#2a1a22);--sea:light-dark(#1f2f6b,#0f1636);--land:light-dark(#eef0f6,#29336a);--coast:light-dark(#c6cde4,#3d4a8c);--lab:light-dark(#14182b,#f2f4ff);--halo:light-dark(#eef0f6,#29336a);--sk:light-dark(#1f2f6b,#b9c6ff);--tr:#e6a100}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
+a{color:inherit;text-underline-offset:3px}
+button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.hero{background:var(--ai);color:#fff;padding-bottom:28px}
+.hero h1{font-size:clamp(30px,4vw,44px);font-weight:900}
+.hero .back{display:inline-block;color:#dfe4ff;font-size:14px;font-weight:700;text-decoration:none;margin-bottom:12px}.hero .back:hover{text-decoration:underline}
+.hero .wrap>p{max-width:75ch;color:#dfe4ff;margin:10px 0 22px}
+.app{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:0;background:var(--bg);color:var(--ink)}
+.map{position:relative;height:min(64vh,600px);min-height:420px;background:var(--sea);overflow:hidden}
+.map>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
+.mk{cursor:pointer}
+.mk:focus{outline:none}
+.mk:focus-visible circle{stroke:var(--ver);stroke-width:4}
+.ctlbar{position:absolute;top:12px;left:12px;display:flex;flex-wrap:wrap;gap:8px}
+.btn{min-height:44px;padding:8px 14px;border:0;border-radius:999px;background:#fff;color:#14182b;font-weight:700;font-size:15px;cursor:pointer;box-shadow:0 1px 0 #0002}
+.btn:hover{background:#f0f2fa}
+.btn:focus-visible{outline:3px solid var(--ver);outline-offset:2px}
+.btn.on{background:var(--ver);color:#fff}
+.leg{position:absolute;left:12px;bottom:10px;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:#fff;background:#0b1233cc;padding:6px 10px;border-radius:8px;max-width:calc(100% - 24px)}
+.leg i{display:inline-block;width:22px;height:0;border-top:4px solid;vertical-align:middle;margin-right:6px}
+.note{position:absolute;right:12px;bottom:10px;font-size:13px;color:#fff;background:#0b1233cc;padding:4px 10px;border-radius:8px}
+.pan{padding:22px 24px;overflow:auto;height:min(64vh,600px);min-height:420px;border-left:1px solid var(--rule)}
+.dhead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:end;margin-bottom:10px}
+.dhead b{font:900 56px/0.9 "Zen Kaku Gothic New",sans-serif;color:var(--ver)}
+.dhead span{display:block;font-size:14px;color:var(--mut)}
+.dhead h2{font-size:clamp(22px,2.2vw,28px)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+.chips li{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--tint);white-space:nowrap}
+.chips li.car{background:var(--ver);color:#fff}
+.chips li.free{background:var(--sak)}
+.stops{list-style:none;padding:0;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:4px 6px;font-weight:700;font-size:15px}
+.stops li{display:flex;align-items:center;gap:6px}
+.stops li+li::before{content:"→";color:var(--mut);font-weight:400}
+.stops em{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ai);color:#fff;font-size:12px}
+.pan ul.pl{margin:0 0 10px;padding-left:1.2em}
+.pan ul.pl li{margin:4px 0}
+.pan p{margin:8px 0}
+.tip{border-left:4px solid var(--ver);padding-left:12px}
+.stay{background:var(--tint);padding:12px 14px;margin-top:12px}
+.stay b{display:block}
+.lnk{border:0;background:none;padding:0;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:var(--ink)}
+.lnk:focus-visible{outline:2px solid var(--ver)}
+.ph3{font-size:18px;margin:16px 0 6px;display:flex;align-items:center;gap:8px}
+.ph3 i{width:12px;height:12px;border-radius:3px;flex:none}
+.dhead b.jp{font-size:clamp(34px,4vw,46px);letter-spacing:0}
+.chips li .lnk{font-size:13px}
+.stops .lnk{font-size:15px}
+.atts{list-style:none;padding:0;margin:0 0 6px;display:grid;gap:2px}
+.att{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--rule);padding:9px 2px;min-height:44px;cursor:pointer;font-size:15px;line-height:1.45}
+.att b{font-size:13px;font-weight:700;color:var(--ver);white-space:nowrap}
+.att:hover span{text-decoration:underline;text-underline-offset:3px}
+.att:focus-visible{outline:3px solid var(--ver);outline-offset:1px}
+#pop{position:fixed;inset:0;z-index:10000;background:#0b1233b3;display:grid;place-items:center;padding:16px}
+#pop[hidden]{display:none}
+.pbox{position:relative;background:var(--bg);color:var(--ink);width:min(460px,100%);padding:26px 24px 20px;border-top:6px solid var(--ver);border-radius:4px}
+.pbox h3{font-size:24px;margin:6px 40px 8px 0}
+.pbox p{margin:6px 0}
+.pcat{font-size:13px;color:var(--mut)}
+.pact{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.pact .btn{text-decoration:none;display:inline-flex;align-items:center;background:var(--tint);color:var(--ink);box-shadow:none}
+.pact .btn.on{background:var(--ver);color:#fff}
+.pclose{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:var(--tint);border-radius:50%;font-size:24px;line-height:1;cursor:pointer}
+.pclose:focus-visible{outline:3px solid var(--ver)}
+.map{isolation:isolate;z-index:0}
+#lmap{position:absolute;inset:0;background:#dfe6ee}
+.ctlbar,.leg,.note{z-index:1000}
+.pinw{background:none;border:0}
+.pin{border-radius:50%;background:#fff;border:3px solid #1f2f6b;box-sizing:border-box;display:grid;place-items:center;font:700 12px "Noto Sans JP",sans-serif;color:#fff;box-shadow:0 1px 3px #0005;cursor:pointer}
+.pin.on{background:#1f2f6b;border-color:#fff}
+.pin.ps{outline:4px solid #d93a1f;outline-offset:2px}
+.leaflet-tooltip.lab{background:#fffffff0;border:0;box-shadow:0 1px 3px #0003;color:#14182b;font:500 13px "Noto Sans JP",sans-serif;padding:2px 7px}
+.leaflet-tooltip.lab.strong{font-weight:700;font-size:14px}
+.leaflet-tooltip.lab::before{display:none}
+.leaflet-container a{color:#1f2f6b}
+.mapfail{position:absolute;inset:0;display:grid;place-content:center;gap:8px;padding:24px;text-align:center;background:#1f2f6b;color:#fff;z-index:900}
+.mapfail span{max-width:42ch;color:#dfe4ff;font-size:15px}
+.kctl{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:end;margin-bottom:18px}
+.kctl label{display:grid;gap:4px;font-weight:500}
+.kctl input,.kin{font:16px "Noto Sans JP",sans-serif;padding:8px 10px;border:1px solid var(--mut);background:var(--bg);color:var(--ink);min-height:44px;border-radius:4px}
+.kctl input{width:8em}
+.kin{width:7.5em}
+.kinw{display:flex;gap:4px}
+.kcur{font:16px "Noto Sans JP",sans-serif;min-height:44px;padding:0 6px;border:1px solid var(--mut);background:var(--bg);color:var(--ink);border-radius:4px}
+.kcur:focus-visible{outline:3px solid var(--ver)}
+.kin:focus-visible,.kctl input:focus-visible{outline:3px solid var(--ver)}
+.kb{background:var(--bg);color:var(--ink);border:1px solid var(--rule);box-shadow:none}
+.ksum{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin-bottom:22px}
+.ksum div{background:var(--bg);padding:14px 16px;display:grid;gap:2px}
+.ksum span{font-size:14px;color:var(--mut)}
+.ksum b{font:900 clamp(22px,2.6vw,30px)/1.15 "Zen Kaku Gothic New",sans-serif;white-space:nowrap}
+.ksum .hl b{color:var(--ver)}
+.ksum small{font-size:13px;color:var(--mut)}
+.kbar{display:block;height:6px;background:var(--rule);margin-top:6px}
+.kbar em{display:block;height:100%;background:var(--ai)}
+.ktab td{vertical-align:middle}
+.ktab .kn{display:block;font-size:13px}
+.kcat td{font:700 17px "Zen Kaku Gothic New",sans-serif;padding-top:18px;border-bottom:2px solid var(--ink);background:none}
+.ksub td{font-weight:700;color:var(--mut);font-size:14px}
+.ktab tr.paid td:first-child b::after{content:" ✓";color:var(--ver)}
+#kjson{width:100%;font:13px ui-monospace,monospace;margin-top:8px;background:var(--bg);color:var(--ink);border:1px solid var(--rule)}
+@media(max-width:600px){.ktab .kcat td,.ktab .ksub td{display:block;padding-left:0}.ktab .kcat td::before,.ktab .ksub td::before{content:none}.kinw{width:100%}.kin{flex:1;width:auto}}
+.conns{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:4px}
+.conn{width:100%;text-align:left;display:grid;gap:0;background:var(--tint);border:0;border-left:4px solid var(--ver);padding:8px 12px;min-height:44px;cursor:pointer;font-size:15px}
+.conn small{font-size:13px;color:var(--mut)}
+.conn:hover span{text-decoration:underline}
+.conn:focus-visible{outline:3px solid var(--ver)}
+.ctab{width:100%;border-collapse:collapse;margin:6px 0 4px;font-size:15px}
+.ctab th{width:8.5em;font-weight:700;color:var(--mut);font-size:14px;border-bottom:1px solid var(--rule);padding:8px 8px 8px 0;vertical-align:top}
+.ctab td{border-bottom:1px solid var(--rule);padding:8px 0}
+.nav2{display:flex;gap:8px;margin-top:16px}
+.nav2 .btn{background:var(--tint);color:var(--ink);box-shadow:none}
+.tl{grid-column:1/-1;background:var(--ai);padding:12px 0 4px;border-top:1px solid #ffffff22}
+.tlg{display:grid;grid-template-columns:repeat(18,minmax(64px,1fr));min-width:1152px;padding:0 12px}
+.phs{grid-row:1;font:700 13px "Zen Kaku Gothic New",sans-serif;color:#c9d1ff;padding:0 4px 6px;border-bottom:2px solid #ffffff44;margin:0 3px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dbtn{grid-row:2;margin:0 3px;min-height:64px;border:0;border-radius:6px;background:#ffffff14;color:#fff;cursor:pointer;padding:0 0 6px;display:grid;justify-items:center;align-content:start;gap:0;overflow:hidden}
+.dbtn::before{content:"";width:100%;height:5px;background:var(--m,#ffffff55);margin-bottom:6px}
+.dbtn small{font-size:12px;color:#c9d1ff;line-height:1.2}
+.dbtn strong{font:900 22px/1.1 "Zen Kaku Gothic New",sans-serif}
+.dbtn span{font-size:12px;color:#dfe4ff;line-height:1.2;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;padding:0 4px}
+.dbtn:hover{background:#ffffff26}
+.dbtn:focus-visible{outline:3px solid #fff;outline-offset:1px}
+.dbtn.sel{background:#fff;color:var(--ai)}
+.dbtn.sel small,.dbtn.sel span{color:#1f2f6b}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.scroll a{flex:none;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:500;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--tint);outline:2px solid var(--ver)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2000}}
+section h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
+.lede{color:var(--mut);max-width:70ch;margin:0 0 24px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:700;border-bottom:2px solid var(--ink);padding:10px 8px;vertical-align:bottom}
+td{border-bottom:1px solid var(--rule);padding:10px 8px;vertical-align:top}
+td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.panel{background:var(--tint);padding:20px 22px}
+.panel h3{font-size:20px;margin-bottom:10px}
+.panel ul{padding-left:1.2em;margin:0}
+.panel li{margin:6px 0}
+.warn{background:var(--ver);color:#fff;padding:20px 22px;margin:24px 0}
+.warn h3{font-size:22px;margin-bottom:6px}
+.warn p{margin:0;max-width:80ch}
+.alt{background:var(--tint)}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,48px);align-items:start}
+.ctl{display:grid;gap:14px}
+.ctl label{display:grid;gap:4px;font-weight:500}
+.ctl input{font:16px "Noto Sans JP",sans-serif;padding:10px 12px;border:1px solid var(--mut);background:var(--bg);color:var(--ink);width:10em;min-height:44px}
+.ctl input:focus-visible{outline:3px solid var(--ver)}
+.total{font:900 clamp(34px,5vw,56px)/1.05 "Zen Kaku Gothic New",sans-serif;color:var(--ver);white-space:nowrap}
+.bar{height:10px;background:var(--rule);margin-top:4px;position:relative}
+.bar i{position:absolute;top:0;bottom:0;background:var(--ai)}
+.bar i.hi{background:color-mix(in srgb,var(--ai) 35%,transparent)}
+.chk{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.chk label{display:grid;grid-template-columns:28px auto minmax(0,1fr);gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--rule);cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--ver);margin-top:2px}
+.chk b{white-space:nowrap;min-width:7.5em}
+.chk input:checked~span{text-decoration:line-through;color:var(--mut)}
+.src{columns:2 22em;font-size:14px;color:var(--mut);padding-left:1.2em}
+.src li{margin:4px 0;break-inside:avoid}
+.small{font-size:14px;color:var(--mut)}
+footer{background:var(--ai);color:#dfe4ff;font-size:14px}
+@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.map{height:420px;min-height:0}.pan{height:auto;min-height:0;border-left:0}.tl{grid-row:2}.two,.calc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.map{height:380px}.note{display:none}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;border:0;padding:3px 0;text-align:left}.stack td::before{content:attr(data-l);font-weight:700;color:var(--mut);font-size:13px}.stack td.n{white-space:normal}.chk b{min-width:0}.chk label{grid-template-columns:28px minmax(0,1fr)}.chk span{grid-column:2}.pan{padding:18px 16px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+<header class="hero band" id="karte">
+<div class="wrap">
+<a class="back" href="/">← Alle Karten</a>
+<h1>Japan im März 2027: Karte und Zeitstrahl</h1>
+<p>Tag anklicken, und die Karte springt zur Strecke dieses Tages. Orte auf der Karte zeigen Highlights für Kultur, Essen und Trinken. Mit den Pfeiltasten oder „Abspielen“ geht ihr die Reise vom 8. bis 25. März durch.</p>
+<div class="app">
+<div class="map" id="mapBox"><div id="lmap" aria-label="Interaktive Karte mit der Reiseroute"></div>
+<div class="ctlbar"><button class="btn" id="all" type="button">Ganze Route</button><button class="btn" id="play" type="button">Abspielen</button></div>
+<div class="leg"><span><i style="border-color:#ff6a4d"></i>Mietwagen</span><span><i style="border-color:#b9c6ff"></i>Shinkansen</span><span><i style="border-color:#fff;border-top-style:dashed"></i>Flug</span><span><i style="border-color:#e6a100;border-top-style:dotted"></i>Zug, Fähre</span></div>
+<div class="note">Ziehen und zoomen möglich · Linien schematisch</div>
+</div>
+<div class="pan" id="pan" aria-live="polite"></div>
+<div class="tl scroll" id="tlBox"><div class="tlg" id="tl" role="tablist" aria-label="Reisetage"></div></div>
+</div>
+</div>
+</header>
+<nav class="scroll" aria-label="Abschnitte">
+<a href="#karte">Karte</a><a href="#budget">Kosten</a><a href="#vorab">Vor der Reise</a><a href="#quellen">Quellen</a>
+</nav>
+
+<section class="band alt" id="budget"><div class="wrap">
+<h2>Kosten: geschätzt und tatsächlich</h2>
+<p class="lede">Jeder Posten hat eine Schätzung. Sobald etwas bezahlt ist, tragt den echten Betrag ein und wählt € oder ¥. Der Kurs des Eintragstags wird mitgespeichert, damit sich bezahlte Beträge später nicht mehr verschieben. Die Prognose nimmt echte Beträge, wo es sie gibt, sonst die Mitte der Schätzung. Hotels mit einem Zimmer für alle, ein Auto für alle.</p>
+<div class="kctl">
+<label for="pp">Personen<input id="pp" type="number" min="1" max="12" value="2"></label>
+<label for="fx">Kurs: 1 € = … ¥<input id="fx" type="number" min="50" max="300" step="0.01" value="180"></label>
+<button class="btn kb" type="button" id="kexp">Als JSON kopieren</button>
+<button class="btn kb" type="button" id="kres">Eigene Einträge löschen</button>
+</div>
+<p class="small" id="fxinfo">Tageskurs wird geladen …</p>
+<div class="ksum" id="ksum"></div>
+<div class="scroll"><table class="stack ktab"><thead><tr><th>Posten</th><th>Gilt für</th><th>Schätzung</th><th>Tatsächlich</th><th>Pro Person</th></tr></thead><tbody id="ktb"></tbody></table></div>
+<p class="small" id="kmsg">Eingaben im Feld „Tatsächlich“ werden nur in diesem Browser gespeichert. Damit alle sie sehen, mit „Als JSON kopieren“ den Block kopieren und in trip.json unter kosten.posten einfügen.</p>
+<details id="kdet"><summary>JSON zum manuellen Kopieren</summary><textarea id="kjson" rows="10" readonly></textarea></details>
+</div></section>
+
+<section class="band" id="vorab"><div class="wrap">
+<h2>Vor der Reise erledigen</h2>
+<p class="lede">Abhaken wird in diesem Browser gespeichert.</p>
+<ul class="chk" id="chk"></ul>
+</div></section>
+
+<section class="band alt" id="quellen"><div class="wrap">
+<h2>Quellen</h2>
+<ol class="src" id="srcl"></ol>
+</div></section>
+<footer class="band"><div class="wrap">Stand der Recherche: 21. November 2026. Öffnungszeiten, Preise und Tattoo-Regeln vor Ort kurz prüfen.</div></footer>
+<script>
+function APP(TRIP){
+const $=id=>document.getElementById(id);
+const T=TRIP,MN=T.reise.monatName;
+const D=T.tage.map(t=>[t.region,String(t.tag),t.wochentag,t.tags,t.plan,t.essen,t.abseits,t.uebernachtung]);
+const TT=Object.fromEntries(T.tage.map(t=>[t.tag,t.titel]));
+const P=Object.fromEntries(Object.entries(T.orte).map(([k,o])=>[k,[o.jp,o.name,o.lon,o.lat,o.label||"r"]]));
+const S=Object.fromEntries(T.tage.map(t=>[t.tag,[t.art,t.stopps]]));
+const NIGHT=T.hotels.map(h=>h.ort),MINOR=Object.fromEntries(Object.entries(T.orte).filter(e=>e[1].klein).map(e=>[e[0],1]));
+const STAY={};T.tage.forEach(t=>{if(t.hotel!=null)STAY[t.tag]=t.hotel});
+const NL=T.hotels.map((h,i)=>{const ds=T.tage.filter(t=>t.hotel===i).map(t=>t.tag);return[P[h.ort][1],ds.length>1?ds[0]+".–"+ds[ds.length-1]+". "+MN:ds[0]+". "+MN,ds.length+(ds.length>1?" Nächte":" Nacht"),ds[0],h.ort]}).filter(n=>n[3]!==undefined);
+const PL=Object.fromEntries(Object.entries(T.orte).map(([k,o])=>[k,{k:(o.kultur||[]).map(x=>x.text),e:(o.essen||[]).map(x=>x.text),t:(o.trinken||[]).map(x=>x.text)}]));
+const HT=T.hotels.map(h=>[h.naechte,h.stadt,h.empfehlung,h.alternativen,h.preis,h.hinweis,h.preisMin,h.preisMax,h.anzahlNaechte]);
+const CK=T.checkliste.map(r=>[r.wann,r.was]),SR=T.quellen.map(r=>[r.titel,r.url]);
+const VB={};(T.verbindungen||[]).forEach(v=>VB[v.tag+"|"+v.von+"|"+v.nach]=v);
+$("pp").value=T.reise.personen;$("fx").value=T.reise.wechselkurs;
+
+
+
+
+const MC={car:"var(--ver)",sk:"var(--sk)",fl:"#ffffff",tr:"var(--tr)",loc:"#ffffff55",arr:"#ffffff55",dep:"#ffffff55"};
+
+
+
+const mb=$("mapBox");
+let sel=null,selP=null,selC=null;
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const map=L.map("lmap",{zoomControl:false,scrollWheelZoom:true,worldCopyJump:false}).setView([34.6,134.5],6);
+L.control.zoom({position:"topright"}).addTo(map);
+const ESRI="https://server.arcgisonline.com/ArcGIS/rest/services/";
+const BL={"Straßenkarte":L.tileLayer(ESRI+"World_Street_Map/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,attribution:"Tiles &copy; Esri"}),
+"Gelände":L.tileLayer(ESRI+"World_Topo_Map/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,attribution:"Tiles &copy; Esri"}),
+"Satellit":L.tileLayer(ESRI+"World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,attribution:"Tiles &copy; Esri, Maxar"}),
+"OpenStreetMap":L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'})};
+BL["Straßenkarte"].addTo(map);if(L.control.layers)L.control.layers(BL,null,{position:"topright",collapsed:true}).addTo(map);
+const LY=L.layerGroup().addTo(map);
+const ll=k=>[P[k][3],P[k][2]];
+const fit=(keys,mx=.3,my=.2)=>{const la=keys.map(k=>P[k][3]),lo=keys.map(k=>P[k][2]);let a=Math.min(...la),b=Math.max(...la),c=Math.min(...lo),d=Math.max(...lo);if(b-a<my){const m=(a+b)/2;a=m-my/2;b=m+my/2}if(d-c<mx){const m=(c+d)/2;c=m-mx/2;d=m+mx/2}return L.latLngBounds([a,c],[b,d])};
+const overview=()=>fit(["FUK","BEP","TSU","TYO","KAM","AKA","HIM"]);
+const flyTo=v=>{draw();const pad=mb.clientWidth<600?[24,24]:[50,50];RM?map.fitBounds(v,{padding:pad}):map.flyToBounds(v,{padding:pad,duration:.9,maxZoom:13})};
+const COL={car:"#d93a1f",sk:"#1f2f6b",fl:"#1f2f6b",tr:"#c98a00",loc:"#1f2f6b",arr:"#1f2f6b",dep:"#1f2f6b"};
+const curve=(a,b,o)=>{const p=ll(a),q=ll(b),mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,dy=q[0]-p[0],dx=q[1]-p[1],c=[mx+dx*o,my-dy*o],r=[];for(let i=0;i<=32;i++){const t=i/32,u=1-t;r.push([u*u*p[0]+2*u*t*c[0]+t*t*q[0],u*u*p[1]+2*u*t*c[1]+t*t*q[1]])}return r};
+const seg=(a,b,md,w,op,day)=>{const pts=md==="fl"?curve(a,b,.18):md==="sk"?curve(a,b,-.06):[ll(a),ll(b)],key=day+"|"+a+"|"+b,on=key===selC;
+if(on)L.polyline(pts,{color:"#d93a1f",weight:w+12,opacity:.35,interactive:false}).addTo(LY);
+L.polyline(pts,{color:"#fff",weight:w+4,opacity:op*.9,interactive:false}).addTo(LY);
+L.polyline(pts,{color:COL[md],weight:on?w+2:w,opacity:on?1:op,dashArray:md==="fl"?"8 8":md==="tr"?"2 9":md==="sk"?"14 6":null,lineCap:"round",interactive:false}).addTo(LY);
+if(day&&VB[key])L.polyline(pts,{color:"#000",opacity:.01,weight:22,interactive:true,bubblingMouseEvents:false}).addTo(LY).on("click",()=>{stop();showConn(+day,a,b)}).bindTooltip(`${P[a][1]} → ${P[b][1]}: ${VB[key].dauer}`,{sticky:true,className:"lab"})};
+const trunk=[];Object.keys(S).forEach(d=>{const [md,st]=S[d];if(md==="car"||md==="fl"||md==="sk")for(let i=0;i<st.length-1;i++)trunk.push([st[i],st[i+1],md,d])});
+const DIR={l:"left",r:"right",t:"top",b:"bottom"};
+const draw=()=>{LY.clearLayers();const small=mb.clientWidth<600,day=sel?S[sel]:null,ds=day?day[1]:[];
+trunk.forEach(t=>seg(t[0],t[1],t[2],sel?3:4,sel?.35:.95,t[3]));
+if(day)for(let i=0;i<ds.length-1;i++)seg(ds[i],ds[i+1],day[0],6,1,sel);
+if(selC){const [cd,ca,cb]=selC.split("|");if(!(sel&&cd===sel))seg(ca,cb,S[cd][0],6,1,cd)}
+const num={};ds.forEach(k=>{if(!(k in num))num[k]=Object.keys(num).length+1});
+Object.keys(P).forEach(k=>{const on=k in num,nt=NIGHT.includes(k),ps=k===selP;if(!on&&k==="HND")return;
+const r=on?24:nt?16:12;
+const html=`<div class="pin${on?" on":""}${nt?" nt":""}${ps?" ps":""}" style="width:${r}px;height:${r}px">${on&&ds.length>1?num[k]:""}</div>`;
+const mk=L.marker(ll(k),{icon:L.divIcon({className:"pinw",html,iconSize:[r,r],iconAnchor:[r/2,r/2]}),title:P[k][1],keyboard:true,riseOnHover:true,zIndexOffset:on?1000:nt?500:0}).addTo(LY);
+mk.on("click",()=>byPlace(k));
+const showLab=on||ps||(!sel&&!selP&&nt&&!(small&&MINOR[k]))||(selP&&!sel)||(sel&&nt&&!small&&!(k==="TYO"&&"HND" in num));
+const d=DIR[P[k][4]];mk.bindTooltip(on?`${P[k][0]} ${P[k][1]}`:P[k][1],{permanent:showLab,direction:d,offset:d==="left"?[-r/2,0]:d==="right"?[r/2,0]:d==="top"?[0,-r/2]:[0,r/2],className:"lab"+(on||ps?" strong":"")})})};
+new ResizeObserver(()=>map.invalidateSize()).observe(mb);
+const PHN={Tokyo:"Tokyo",Kyushu:"Kyushu",Yamaguchi:"Yamaguchi",Hiroshima:"Hiroshima","Seto-Inlandsee":"Seto-Inlandsee",Kansai:"Kansai"};
+let tl="",col=1,lastPh="",spans=[];
+D.forEach((d,i)=>{const p=d[0]==="Tokyo: Ankunft"?"Tokyo":d[0];if(p!==lastPh){spans.push([p,i+1,1]);lastPh=p}else spans[spans.length-1][2]++});
+tl+=spans.map(s=>`<div class="phs" style="grid-column:${s[1]}/span ${s[2]}" title="${PHN[s[0]]}">${PHN[s[0]]}</div>`).join("");
+tl+=D.map((d,i)=>{const st=S[d[1]][1],last=P[st[st.length-1]][1].split(" ")[0];return`<button class="dbtn" type="button" role="tab" id="t${d[1]}" style="grid-column:${i+1};--m:${MC[S[d[1]][0]]}" aria-label="${d[2]} ${d[1]}. März: ${TT[d[1]]}"><small>${d[2]}</small><strong>${d[1]}</strong><span>${d[1]==="25"?"Abflug":last}</span></button>`}).join("");
+$("tl").innerHTML=tl;
+const pan=$("pan");
+const showAll=()=>{sel=null;selP=null;selC=null;document.querySelectorAll(".dbtn").forEach(b=>{b.classList.remove("sel");b.setAttribute("aria-selected","false")});
+pan.innerHTML=`<div class="dhead"><b>17</b><div><span>Nächte, 8.–25. März</span><h2>Die ganze Route</h2></div></div><ul class="chips"><li class="car">Mietwagen 10.–18.3.</li><li>Shinkansen 21.3.</li><li>Flug 9.3.</li></ul><ul class="pl">${NL.map(n=>`<li><button class="lnk" type="button" data-p="${n[4]}">${n[0]}</button>: ${n[1]}, ${n[2]}</li>`).join("")}</ul><p class="small">Einen Ort antippen für Kultur, Essen und Trinken, oder einen Tag im Zeitstrahl wählen.</p>`;
+flyTo(overview())};
+pan.addEventListener("click",e=>{const b=e.target.closest("[data-p],[data-d],[data-c]");if(!b)return;stop();if(b.dataset.c){const c=b.dataset.c.split("|");showConn(+c[0],c[1],c[2])}else b.dataset.p?showPlace(b.dataset.p):pick(b.dataset.d,true)});
+const visits=k=>Object.keys(S).map(Number).filter(d=>S[d][1].includes(k));
+
+;
+const GQ={};Object.values(T.orte).forEach(o=>["kultur","essen","trinken"].forEach(c=>(o[c]||[]).forEach(x=>{if(x.maps)GQ[x.text]=x.maps})));
+const esc=t=>String(t).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;");
+const qOf=(t,k)=>{const key=Object.keys(GQ).find(g=>t.startsWith(g));return key?GQ[key]:t.split(":")[0]+" "+P[k][1]+" Japan"};
+let curK=null;
+const sec=(t,c,a)=>a.length?`<h3 class="ph3"><i style="background:${c}"></i>${t}</h3><ul class="atts">${a.map(x=>`<li><button class="att" type="button" data-t="${esc(x)}" data-c="${esc(t)}"><span>${x}</span><b aria-hidden="true">Karte ↗</b></button></li>`).join("")}</ul>`:"";
+const pop=document.createElement("div");pop.id="pop";pop.hidden=true;pop.innerHTML='<div class="pbox" role="dialog" aria-modal="true" aria-labelledby="popT"><button class="pclose" type="button" id="popX" aria-label="Schließen">×</button><span class="pcat" id="popC"></span><h3 id="popT"></h3><p id="popD"></p><p class="small" id="popQ"></p><div class="pact"><a class="btn on" id="popM" target="_blank" rel="noopener">In Google Maps öffnen</a><a class="btn" id="popR" target="_blank" rel="noopener">Route dorthin</a></div><p class="small">Öffnet Google Maps in einem neuen Fenster oder in der App.</p></div>';document.body.appendChild(pop);
+let lastF=null;
+const openPop=(t,c)=>{const k=curK,q=qOf(t,k);let i=t.indexOf(":");if(i<0)i=t.indexOf(", ");lastF=document.activeElement;
+$("popC").textContent=c+" · "+P[k][0]+" "+P[k][1];$("popT").textContent=i>0?t.slice(0,i):t;$("popD").textContent=i>0?t.slice(i+1).trim().replace(/^./,c=>c.toUpperCase()):"";$("popD").hidden=i<0;
+$("popQ").textContent="Suche: "+q;$("popM").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);$("popR").href="https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(q);
+pop.hidden=false;$("popX").focus()};
+const closePop=()=>{pop.hidden=true;lastF&&lastF.focus&&lastF.focus()};
+pop.addEventListener("click",e=>{if(e.target===pop||e.target.id==="popX")closePop()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!pop.hidden)closePop()});
+pan.addEventListener("click",e=>{const b=e.target.closest(".att");if(b)openPop(b.dataset.t,b.dataset.c)});
+const showPlace=k=>{curK=k;selC=null;const p=P[k],q=PL[k]||{k:[],e:[],t:[]},vs=visits(k),from=sel;selP=k;
+pan.innerHTML=`<div class="dhead"><b class="jp">${p[0]}</b><div><span>${vs.length?"Auf der Route am "+vs.map(d=>d+".").join(", ")+" März":"Ort auf der Route"}</span><h2>${p[1]}</h2></div></div><ul class="chips">${vs.map(d=>`<li><button class="lnk" type="button" data-d="${d}">${D.find(x=>x[1]===String(d))[2]} ${d}. März ansehen</button></li>`).join("")}</ul>${sec("Kultur und Sehenswertes","var(--ai)",q.k)}${sec("Essen","var(--ver)",q.e)}${sec("Trinken","var(--tr)",q.t)}${from?`<div class="nav2"><button class="btn" type="button" data-d="${from}">← Zurück zum ${from}. März</button></div>`:""}`;
+pan.scrollTop=0;
+const near=Object.keys(P).filter(j=>j!==k&&Math.abs(P[j][2]-p[2])<.35&&Math.abs(P[j][3]-p[3])<.25&&j!=="HND");
+flyTo(fit([k,...near],.6,.4));try{history.replaceState(null,"","#ort-"+k.toLowerCase())}catch(e){}};
+const TM={car:"driving",tr:"transit",sk:"transit",loc:"transit",arr:"transit",dep:"transit"};
+const showConn=(day,a,b)=>{const key=day+"|"+a+"|"+b,v=VB[key];if(!v)return;selC=key;selP=null;const md=S[day][0],D0=D.find(x=>x[1]===String(day));
+const gm=TM[md]?`https://www.google.com/maps/dir/?api=1&origin=${P[a][3]},${P[a][2]}&destination=${P[b][3]},${P[b][2]}&travelmode=${TM[md]}`:"";
+const rowC=(l,x)=>x?`<tr><th scope="row">${l}</th><td>${x}</td></tr>`:"";
+pan.innerHTML=`<div class="dhead"><b>${day}</b><div><span>Verbindung am ${D0[2]}, ${day}. März</span><h2>${P[a][1]} → ${P[b][1]}</h2></div></div><ul class="chips"><li class="${md==="car"?"car":""}">${{car:"Mietwagen",tr:"Zug, Fähre",sk:"Shinkansen",fl:"Flug",loc:"Vor Ort",arr:"Ankunft",dep:"Abreise"}[md]}</li><li>${v.dauer}</li></ul><table class="ctab">${rowC("Verkehrsmittel",v.mittel)}${rowC("Dauer",v.dauer)}${rowC("Strecke",v.strecke)}${rowC("Preis",v.preis)}${rowC("Hinweis",v.hinweis)}</table><p class="small">Zeiten und Entfernungen sind Richtwerte.</p><div class="pact">${gm?`<a class="btn on" href="${gm}" target="_blank" rel="noopener">Route in Google Maps</a>`:""}<button class="btn" type="button" data-d="${day}">Ganzer Tag ${day}. März</button></div><p>Start: <button class="lnk" type="button" data-p="${a}">${P[a][1]}</button>, Ziel: <button class="lnk" type="button" data-p="${b}">${P[b][1]}</button></p>`;
+pan.scrollTop=0;flyTo(fit([a,b],.3,.2))};
+const pick=(d,scroll)=>{const D0=D.find(x=>x[1]===String(d));if(!D0)return showAll();sel=String(d);selP=null;selC=null;
+document.querySelectorAll(".dbtn").forEach(b=>{const on=b.id==="t"+sel;b.classList.toggle("sel",on);b.setAttribute("aria-selected",on)});
+if(scroll){const b=$("t"+sel);b&&b.scrollIntoView({block:"nearest",inline:"center",behavior:RM?"auto":"smooth"})}
+const st=S[sel][1],seen=[];st.forEach(k=>{if(!seen.includes(k))seen.push(k)});const hi=STAY[sel];
+pan.innerHTML=`<div class="dhead"><b>${sel}</b><div><span>${D0[2]}, ${sel}. März 2027</span><h2>${TT[sel]}</h2></div></div><ul class="chips">${D0[3].map(c=>`<li class="${/Auto |Rückgabe/.test(c)?"car":/Autofrei/.test(c)?"free":""}">${c}</li>`).join("")}</ul><p class="small" style="margin:0 0 4px">Ort antippen für Highlights:</p><ol class="stops">${seen.map((k,i)=>`<li>${seen.length>1?`<em>${i+1}</em>`:""}<button class="lnk" type="button" data-p="${k}">${P[k][1]}</button></li>`).join("")}</ol>${st.length>1?`<ul class="conns">${st.slice(0,-1).map((k,i)=>{const v=VB[sel+"|"+k+"|"+st[i+1]];return v?`<li><button class="conn" type="button" data-c="${sel}|${k}|${st[i+1]}"><span>${P[k][1]} → ${P[st[i+1]][1]}</span><small>${v.mittel}, ${v.dauer}</small></button></li>`:""}).join("")}</ul>`:""}<ul class="pl">${D0[4].map(x=>`<li>${x}</li>`).join("")}</ul><p><strong>Essen & Trinken:</strong> ${D0[5]}</p><p class="tip"><strong>Abseits:</strong> ${D0[6]}</p>${hi!==undefined?`<div class="stay"><b>Übernachtung: ${D0[7]}</b><a href="#vorab">Hotel buchen: ToDo in der Checkliste</a></div>`:`<div class="stay"><b>Nachtflug ab Tokyo</b>Gepäck im Hotel lassen, ca. 3 h vor Abflug am Terminal.</div>`}<div class="nav2"><button class="btn" type="button" id="prev" ${sel==="8"?"disabled":""}>← Vortag</button><button class="btn" type="button" id="next" ${sel==="25"?"disabled":""}>Nächster Tag →</button></div>`;
+pan.scrollTop=0;$("prev").onclick=()=>go(-1);$("next").onclick=()=>go(1);
+flyTo(fit(st));try{history.replaceState(null,"","#tag-"+sel)}catch(e){}};
+const go=n=>{const i=D.findIndex(x=>x[1]===sel);const j=Math.max(0,Math.min(D.length-1,(i<0?-1:i)+n));pick(D[j][1],true)};
+$("tl").addEventListener("click",e=>{const b=e.target.closest(".dbtn");if(b){stop();pick(b.id.slice(1),true)}});
+$("tl").addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();stop();go(e.key==="ArrowRight"?1:-1);$("t"+sel).focus()}});
+const byPlace=k=>{stop();showPlace(k)};
+let timer=0;const stop=()=>{clearInterval(timer);timer=0;$("play").classList.remove("on");$("play").textContent="Abspielen"};
+$("play").onclick=()=>{if(timer)return stop();$("play").classList.add("on");$("play").textContent="Stopp";if(!sel||sel==="25")pick("8",true);else go(1);timer=setInterval(()=>{if(sel==="25")return stop();go(1)},4200)};
+$("all").onclick=()=>{stop();showAll();try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}};
+const h0=(location.hash.match(/^#tag-(\d+)$/)||[])[1];const o0=((location.hash.match(/^#ort-([a-z]+)$/)||[])[1]||"").toUpperCase();
+map.fitBounds(overview(),{padding:[40,40]});if(h0&&S[h0])pick(h0,true);else if(P[o0]){showAll();showPlace(o0)}else showAll();
+const row=(a,cls)=>`<tr>${a.map((c,i)=>`<td${cls&&cls[i]?` class="${cls[i]}"`:""}>${c}</td>`).join("")}</tr>`;
+
+
+
+const KP=T.kosten.posten;
+const today=()=>new Date().toISOString().slice(0,10),dfmt=d=>d?d.slice(8,10)+"."+d.slice(5,7)+"."+d.slice(0,4):"";
+let KO={};try{KO=JSON.parse(localStorage.getItem("jp27kosten2")||"{}")}catch(e){}
+try{if(!Object.keys(KO).length){const o=JSON.parse(localStorage.getItem("jp27kosten")||"{}");Object.entries(o).forEach(([id,raw])=>{const p=KP.find(x=>x.id===id);if(!p||!String(raw).trim())return;const c=/€|eur/i.test(raw)?"EUR":/¥|yen/i.test(raw)?"JPY":p.waehrung;const v=parseFloat(String(raw).replace(/[^\d.,]/g,"").replace(/[.](?=\d{3})/g,"").replace(",","."));if(!isNaN(v))KO[id]={v,c,k:null,d:null}})}}catch(e){}
+const saveKO=()=>{try{localStorage.setItem("jp27kosten2",JSON.stringify(KO))}catch(e){}};
+const fx=()=>Math.max(50,+$("fx").value||T.reise.wechselkurs||180);
+const fmtE=v=>Math.round(v).toLocaleString("de-DE")+" €",fmtY=v=>"¥"+Math.round(v).toLocaleString("de-DE");
+const num=s=>{s=String(s||"").trim().replace(/[^\d.,-]/g,"");if(!s)return null;if(/,\d{1,2}$/.test(s))s=s.replace(/\./g,"").replace(",",".");else if(/\.\d{1,2}$/.test(s)&&!/\.\d{3}/.test(s)){}else s=s.replace(/[.,]/g,"");const v=parseFloat(s);return isNaN(v)?null:v};
+const fromFile=p=>p.ist==null?null:{v:p.ist,c:p.istWaehrung||p.waehrung,k:p.istKurs||null,d:p.istDatum||null,src:"file"};
+const actual=p=>p.id in KO?(KO[p.id]&&KO[p.id].v!=null?{...KO[p.id],src:"own"}:null):fromFile(p);
+const toE=a=>a.c==="EUR"?a.v:a.v/(a.k||fx()),toYa=a=>a.c==="JPY"?a.v:a.v*(a.k||fx());
+const kcalc=()=>{const pp=Math.max(1,+$("pp").value||1),r=fx(),f=p=>p.einheit==="person"?1:1/pp;
+let eMin=0,eMax=0,prog=0,paid=0,openN=0,html="",cat="",sub=0;
+KP.forEach(p=>{const hasE=p.schaetzungMin!=null&&p.schaetzungMax!=null,cE=v=>p.waehrung==="EUR"?v:v/r,lo=hasE?cE(p.schaetzungMin):0,hi=hasE?cE(p.schaetzungMax):0,a=actual(p),ist=a?toE(a):null,use=ist!=null?ist:hasE?(lo+hi)/2:null;
+if(hasE){eMin+=lo*f(p);eMax+=hi*f(p)}if(use!=null)prog+=use*f(p);else openN++;if(ist!=null)paid+=ist*(p.einheit==="person"?pp:1);
+if(p.kategorie!==cat){if(cat)html+=`<tr class="ksub"><td colspan="4">Summe ${cat}</td><td class="n">${fmtE(sub)}</td></tr>`;cat=p.kategorie;sub=0;html+=`<tr class="kcat"><td colspan="5">${cat}</td></tr>`}
+if(use!=null)sub+=use*f(p);
+const sv=v=>p.waehrung==="EUR"?fmtE(v):fmtY(v),est=hasE?(p.schaetzungMin===p.schaetzungMax?sv(p.schaetzungMin):sv(p.schaetzungMin)+"–"+sv(p.schaetzungMax))+`<span class="small kn">≈ ${p.waehrung==="EUR"?fmtY(p.schaetzungMin*r)+(p.schaetzungMin!==p.schaetzungMax?"–"+fmtY(p.schaetzungMax*r):""):fmtE(lo)+(lo!==hi?"–"+fmtE(hi):"")} heute</span>`:"offen";
+const cur=a?a.c:(KO[p.id]&&KO[p.id].c)||p.waehrung,val=a?String(a.v).replace(".",","):"";
+const conv=a?`<span class="small kn">= ${a.c==="EUR"?fmtY(toYa(a)):fmtE(toE(a))}${a.k?`, Kurs ${String(a.k).replace(".",",")}`:""}${a.d?` vom ${dfmt(a.d)}`:""}${a.src==="own"?", nur in diesem Browser":", aus trip.json"}</span>`:"";
+html+=`<tr class="${a?"paid":""}"><td><b>${p.posten}</b>${p.notiz?`<span class="small kn">${p.notiz}</span>`:""}</td><td>${p.einheit==="person"?"pro Person":"Gruppe gesamt"}</td><td class="n">${est}</td><td><div class="kinw"><input class="kin" id="ist-${p.id}" data-id="${p.id}" inputmode="decimal" value="${val}" placeholder="Betrag" aria-label="Tatsächlicher Betrag ${p.posten}"><select class="kcur" data-id="${p.id}" aria-label="Währung ${p.posten}"><option value="EUR"${cur==="EUR"?" selected":""}>€</option><option value="JPY"${cur==="JPY"?" selected":""}>¥</option></select></div>${conv}</td><td class="n">${use==null?"–":fmtE(use*f(p))}<span class="small kn">${ist!=null?"bezahlt":use!=null?"geschätzt":""}</span></td></tr>`});
+if(cat)html+=`<tr class="ksub"><td colspan="4">Summe ${cat}</td><td class="n">${fmtE(sub)}</td></tr>`;
+const ae=document.activeElement,act=ae&&ae.classList&&ae.classList.contains("kin")?ae.id:null,pos=act?ae.selectionStart:0;
+$("ktb").innerHTML=html;if(act){const el=$(act);if(el){el.focus();try{el.setSelectionRange(pos,pos)}catch(e){}}}
+const share=prog>0?Math.min(100,paid/(prog*pp)*100):0;
+$("ksum").innerHTML=`<div><span>Geschätzt pro Person</span><b>${fmtE(eMin)}–${fmtE(eMax)}</b><small>${fmtY(eMin*r)}–${fmtY(eMax*r)}</small></div><div class="hl"><span>Prognose pro Person</span><b>${fmtE(prog)}</b><small>Ist-Beträge + Mitte der Schätzung</small></div><div><span>Schon bezahlt, Gruppe</span><b>${fmtE(paid)}</b><small>${share.toFixed(0)} % der Prognose</small><i class="kbar"><em style="width:${share}%"></em></i></div><div><span>Prognose Gruppe (${pp} Pers.)</span><b>${fmtE(prog*pp)}</b><small>${openN?openN+" Posten ohne Betrag":"alle Posten haben einen Betrag"}</small></div>`};
+const setOwn=(id,v,c)=>{const old=KO[id]||fromFile(KP.find(p=>p.id===id))||{};const changed=old.v!==v||old.c!==c;KO[id]=v==null?{v:null}:{v,c,k:changed||!old.k?+fx().toFixed(2):old.k,d:changed||!old.d?today():old.d};saveKO()};
+$("ktb").addEventListener("input",e=>{const el=e.target.closest(".kin");if(!el)return;const id=el.dataset.id,sel=$("ktb").querySelector(`.kcur[data-id="${id}"]`);let c=sel.value;if(/€|eur/i.test(el.value))c="EUR";else if(/¥|yen|jpy/i.test(el.value))c="JPY";setOwn(id,num(el.value),c);clearTimeout(kcalc.t);kcalc.t=setTimeout(kcalc,500)});
+$("ktb").addEventListener("change",e=>{const el=e.target.closest(".kcur");if(!el)return;const id=el.dataset.id,inp=$("ist-"+id);setOwn(id,num(inp.value),el.value);kcalc()});
+["pp","fx"].forEach(i=>$(i).addEventListener("input",()=>{if(i==="fx")$("fxinfo").textContent="Kurs von Hand gesetzt. Gilt für Schätzungen und neue Einträge; eingetragene Beträge behalten ihren Kurs.";kcalc()}));
+$("kres").onclick=()=>{KO={};try{localStorage.removeItem("jp27kosten2")}catch(e){}kcalc();$("kmsg").textContent="Eigene Einträge gelöscht, es gelten wieder die Werte aus trip.json."};
+$("kexp").onclick=()=>{const out=KP.map(p=>{const a=actual(p),q={...p};if(a){q.ist=a.v;q.istWaehrung=a.c;q.istKurs=a.k||+fx().toFixed(2);q.istDatum=a.d||today()}else{q.ist=null;delete q.istWaehrung;delete q.istKurs;delete q.istDatum}return q});const txt='"posten": '+JSON.stringify(out,null,2);$("kjson").value=txt;
+const ok=()=>{$("kmsg").textContent="Kopiert. In trip.json den Block \"posten\" unter \"kosten\" damit ersetzen, prüfen mit python3 tools/check.py, dann pushen."};
+const fb=()=>{$("kdet").open=true;$("kjson").select();$("kmsg").textContent="Kopieren wurde blockiert. Der Text steht unten markiert zum manuellen Kopieren."};
+try{navigator.clipboard.writeText(txt).then(ok,fb)}catch(e){fb()}};
+kcalc();
+const FXAPI=["https://api.frankfurter.dev/v1/latest?base=EUR&symbols=JPY","https://api.frankfurter.app/latest?from=EUR&to=JPY"];
+const getFx=i=>{if(i>=FXAPI.length){$("fxinfo").textContent=`Tageskurs nicht abrufbar, Startwert aus trip.json (${T.reise.wechselkurs}).`;return}fetch(FXAPI[i]).then(r=>r.ok?r.json():Promise.reject()).then(j=>{const k=j&&j.rates&&j.rates.JPY;if(!k)throw 0;$("fx").value=k.toFixed(2);$("fxinfo").textContent=`Tageskurs der EZB vom ${dfmt(j.date)}: 1 € = ${String(k.toFixed(2)).replace(".",",")} ¥`;kcalc()}).catch(()=>getFx(i+1))};
+getFx(0);
+
+let saved={};try{saved=JSON.parse(localStorage.getItem("jp27chk")||"{}")}catch(e){}
+const HTD=T.hotels.map((h,i)=>["Hotel buchen",`<strong>${h.stadt}, ${h.naechte}</strong> (${h.anzahlNaechte} ${h.anzahlNaechte>1?"Nächte":"Nacht"}): Empfehlung ${h.empfehlung}. Alternativen: ${h.alternativen}. Richtwert ${h.preis} pro Nacht. ${h.hinweis}.`,"h"+i]);
+const ALL=[...HTD,...CK.map((c,i)=>[c[0],c[1],String(i)])];
+$("chk").innerHTML=ALL.map(c=>`<li><label><input type="checkbox" id="c${c[2]}" ${saved[c[2]]?"checked":""}><b>${c[0]}</b><span>${c[1]}</span></label></li>`).join("");
+$("chk").addEventListener("change",e=>{saved[e.target.id.slice(1)]=e.target.checked;try{localStorage.setItem("jp27chk",JSON.stringify(saved))}catch(x){}});
+
+$("srcl").innerHTML=SR.map(([t,u])=>`<li><a href="${u}">${t}</a></li>`).join("");
+
+}
+(function(){
+const SRC=["https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js","https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js","https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"];
+let done=false;const run=()=>{if(done)return;done=true;fetch("../trip.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(T=>{try{APP(T)}catch(e){console.error(e);err("Fehler in den Reisedaten: "+e.message)}}).catch(e=>err("Die Reisedaten (trip.json) konnten nicht geladen werden. Die Seite muss über einen Webserver laufen, z. B. Netlify oder lokal mit python3 -m http.server."))};
+const err=t=>{const p=document.getElementById("pan");if(p)p.innerHTML='<div class="stay"><b>Daten fehlen</b>'+t+'</div>'};
+const fail=()=>{const ch=()=>{const o={};["addTo","on","bindTooltip","setView","fitBounds","flyToBounds","invalidateSize","clearLayers"].forEach(f=>o[f]=()=>o);return o};
+window.L={map:()=>ch(),control:{zoom:()=>ch(),layers:()=>ch()},tileLayer:()=>ch(),layerGroup:()=>ch(),latLngBounds:(a,b)=>[a,b],polyline:()=>ch(),marker:()=>ch(),divIcon:o=>o};
+const m=document.getElementById("lmap");if(m)m.innerHTML='<div class="mapfail"><b>Die Karte konnte nicht geladen werden.</b><span>Die Datei braucht Internet. Bitte herunterladen und direkt in Chrome, Safari oder Firefox öffnen, nicht in einer Vorschau. Zeitstrahl und Ortsinfos funktionieren trotzdem.</span></div>';run()};
+const tryN=n=>{if(window.L&&window.L.map)return run();if(n>=SRC.length)return fail();const sc=document.createElement("script");sc.src=SRC[n];sc.onload=()=>window.L&&window.L.map?run():tryN(n+1);sc.onerror=()=>tryN(n+1);document.head.appendChild(sc)};
+tryN(0);setTimeout(()=>{if(!done)fail()},9000)})();
+</script>
+</body>
+</html>

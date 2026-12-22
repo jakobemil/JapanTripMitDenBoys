@@ -7,7 +7,8 @@ Interaktive Reiseübersicht: Karte mit Zeitstrahl, Tagespläne, Orts-Highlights 
 | Datei | Inhalt |
 |---|---|
 | `trip.json` | **Alle Reisedaten.** Hier wird geändert. |
-| `index.html` | Darstellung: liest `trip.json` und zeigt Karte, Zeitstrahl und Tabellen. Muss bei Routenänderungen nicht angefasst werden. |
+| `index.html` | Übersichtsseite mit den drei Karten. Wird mit Mini-Karten aus den Routen erzeugt, Texte direkt in der Datei. |
+| `japan/index.html` | Japan-Seite: liest `../trip.json` und zeigt Karte, Zeitstrahl und Tabellen. Muss bei Routenänderungen nicht angefasst werden. |
 | `tools/check.py` | Prüft `trip.json` auf Tippfehler und kaputte Verweise. |
 | `griechenland/index.html` | Roadtrip Griechenland: interaktive Karte, Tagesplan, Kosten. Eine Datei, Fotos sind eingebettet. |
 | `tuerkei/index.html` | Roadtrip Türkei, gleich aufgebaut. |
@@ -18,11 +19,12 @@ Es gibt keinen Build-Schritt. Karte: Leaflet mit Kacheln von Esri und OpenStreet
 
 | Adresse | Karte |
 |---|---|
-| `/` (oder `/japan`) | Japan-Trip |
+| `/` | Übersicht mit allen drei Karten |
+| `/japan/` (oder `/jp`) | Japan-Trip |
 | `/griechenland/` (oder `/gr`) | Roadtrip Griechenland |
 | `/tuerkei/` (oder `/tr`) | Roadtrip Türkei |
 
-Griechenland und Türkei verlinken sich gegenseitig und auf Japan. Die Kurzadressen stehen in `netlify.toml`. Die beiden Roadtrip-Seiten brauchen kein `trip.json`, man kann sie auch lokal per Doppelklick öffnen.
+Jede Karte hat oben einen Link „← Alle Karten“ zurück zur Übersicht. Alte Links wie `/#tag-12` leitet die Übersicht auf `/japan/#tag-12` weiter. Die Kurzadressen stehen in `netlify.toml`. Die beiden Roadtrip-Seiten brauchen kein `trip.json`, man kann sie auch lokal per Doppelklick öffnen.
 
 ## Daten ändern
 
@@ -112,13 +114,13 @@ Einen Abstecher nach Kobe am 18. März: unter `orte` einen Eintrag `"KOB"` mit K
 
 ## Lokal ansehen
 
-Weil die Seite `trip.json` nachlädt, funktioniert ein Doppelklick auf `index.html` nicht, der Browser blockiert das. Stattdessen im Repo-Ordner:
+Weil die Seite `trip.json` nachlädt, funktioniert ein Doppelklick auf `japan/index.html` nicht, der Browser blockiert das. Stattdessen im Repo-Ordner:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-und dann http://localhost:8000 öffnen.
+und dann http://localhost:8000 öffnen (Japan direkt unter http://localhost:8000/japan/).
 
 ## Online stellen (Repo bleibt privat)
 
