@@ -55,6 +55,18 @@ for t in tage:
 for i, h in enumerate(hotels):
     if h.get("ort") not in orte:
         fehler.append(f"Hotel {i} ({h.get('stadt')}): ort '{h.get('ort')}' gibt es nicht")
+    ops = h.get("optionen", [])
+    if sum(1 for o in ops if o.get("tipp")) > 1:
+        fehler.append(f"Hotel {i} ({h.get('stadt')}): mehr als eine Option mit tipp")
+    for j, o in enumerate(ops):
+        if not str(o.get("url", "")).startswith("https://"):
+            fehler.append(f"Hotel {i} ({h.get('stadt')}), Option {j}: url fehlt oder ist kein https-Link")
+        if not isinstance(o.get("preis"), (int, float)) or o["preis"] <= 0:
+            fehler.append(f"Hotel {i} ({h.get('stadt')}), Option {j}: preis muss eine Zahl über 0 sein")
+        if o.get("bewertung") is not None and not 0 <= o["bewertung"] <= 10:
+            fehler.append(f"Hotel {i} ({h.get('stadt')}), Option {j}: bewertung muss zwischen 0 und 10 liegen")
+        if not isinstance(o.get("extras", []), list):
+            fehler.append(f"Hotel {i} ({h.get('stadt')}), Option {j}: extras muss eine Liste sein")
     n = sum(1 for t in tage if t.get("hotel") == i)
     if n != h.get("anzahlNaechte"):
         warn.append(f"Hotel {i} ({h.get('stadt')}): anzahlNaechte={h.get('anzahlNaechte')}, aber {n} Tage verweisen darauf")
@@ -99,6 +111,14 @@ for p in T.get("kosten", {}).get("posten", []):
             fehler.append(f"Kosten {pid}: istKurs {k} ist kein plausibler Euro-Yen-Kurs")
     if lo is None and ist is None:
         warn.append(f"Kosten {pid}: weder Schätzung noch Ist-Betrag")
+
+# Ortskürzel, die fest in der Seite stehen (z. B. für die Übersichtskarte), müssen in orte vorkommen.
+seite = path.parent / "japan" / "index.html"
+if seite.exists():
+    import re
+    for k in sorted(set(re.findall(r'"([A-Z]{3})"', seite.read_text(encoding="utf-8"))) - {"EUR", "JPY"}):
+        if k not in orte:
+            fehler.append(f"japan/index.html nennt den Ort '{k}', den es in orte nicht gibt")
 
 for w in warn:
     print("Hinweis:", w)

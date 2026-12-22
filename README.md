@@ -81,7 +81,22 @@ Jede Karte hat oben einen Link „← Alle Karten“ zurück zur Übersicht. Alt
 
 `tag`, `von` und `nach` müssen zu zwei aufeinanderfolgenden `stopps` des Tages passen. Optional `art` setzt die Linie für diese eine Strecke, wenn sie anders ist als der Tag (am 9.3. ist der Tag ein Flug, die Fahrten danach haben `"art": "car"`). Ändert ihr die Stopps eines Tages, meldet `tools/check.py` fehlende oder überflüssige Verbindungen.
 
-**`hotels`**: erscheinen auf der Seite als ToDos in der Checkliste „Vor der Reise erledigen“ (und als Kostenposten). `ort` (Kürzel), `naechte`, `stadt`, `empfehlung`, `alternativen`, `preis` (Text), `hinweis`, `preisMin`/`preisMax` in Yen pro Nacht für den Budget-Rechner, `anzahlNaechte`.
+**`hotels`**: erscheinen im Abschnitt „Hotels“, im Tagesplan, als ToDo in der Checkliste „Vor der Reise erledigen“ und als Kostenposten. `ort` (Kürzel), `naechte`, `stadt`, `empfehlung`, `alternativen`, `preis` (Text), `hinweis`, `preisMin`/`preisMax` in Yen pro Nacht für das Zimmer, `anzahlNaechte`, `optionen`.
+
+`optionen` sind die vier Hotels pro Übernachtung (Booking.com-Suche vom 22.12.2026, 3 Erwachsene, 1 Zimmer):
+
+```json
+{
+  "name": "SOIL Nagatoyumoto", "preis": 24000, "preisGesamt": 24000,
+  "bewertung": 8.7, "bewertungen": 234, "typ": "Hotel",
+  "lage": "mitten in Nagato Yumoto", "extras": ["Onsen", "Parken gratis"],
+  "url": "https://www.booking.com/hotel/jp/…", "tipp": true
+}
+```
+
+- `preis`: Yen pro Nacht für das Zimmer, `preisGesamt`: alle Nächte zusammen. Pro Person rechnet die Seite mit `reise.personen`.
+- `bewertung`: `null`, wenn Booking.com noch keine Bewertung zeigt.
+- `tipp`: höchstens eine Option pro Hotel, sie steht dann auch in `empfehlung`.
 
 **`kosten.posten`**: jeder Kostenpunkt mit Schätzung und echtem Betrag.
 

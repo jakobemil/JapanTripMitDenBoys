@@ -63,6 +63,25 @@ button{font:inherit;color:inherit}
 .tip{border-left:4px solid var(--ver);padding-left:12px}
 .stay{background:var(--tint);padding:12px 14px;margin-top:12px}
 .stay b{display:block}
+.stay ol{margin:6px 0 8px;padding-left:1.3em}
+.stay ol li{margin:5px 0;font-size:15px;line-height:1.4}
+.stay ol a{font-weight:700}
+.stay small{color:var(--mut);font-size:13px;white-space:nowrap}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr));gap:clamp(20px,3vw,36px)}
+.hcard{border-top:4px solid var(--ai2);padding-top:12px}
+.hcard h3{font-size:22px;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;margin-bottom:4px}
+.hcard h3 small{font:500 14px "Noto Sans JP",sans-serif;color:var(--mut)}
+.hcard>p{margin:0 0 6px;font-size:14px;color:var(--mut)}
+.hopt{list-style:none;padding:0;margin:0}
+.hopt li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:11px 0;border-bottom:1px solid var(--rule)}
+.hopt a{font-weight:700}
+.hm{font-size:14px;color:var(--mut)}
+.hp{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hp b{display:block;font-size:17px}
+.hp .hm{display:block;line-height:1.35}
+.hsc{display:inline-block;background:var(--ai2);color:#fff;font-weight:700;font-size:13px;padding:0 6px;border-radius:4px;margin-right:6px}
+.hx{display:inline-block;font-size:12px;background:var(--tint);padding:1px 7px;border-radius:4px;margin:5px 4px 0 0}
+.tipp{display:inline-block;background:var(--ver);color:#fff;font-size:11px;font-weight:700;letter-spacing:.04em;padding:0 6px;border-radius:4px;margin-left:8px;vertical-align:2px}
 .lnk{border:0;background:none;padding:0;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:var(--ink)}
 .lnk:focus-visible{outline:2px solid var(--ver)}
 .ph3{font-size:18px;margin:16px 0 6px;display:flex;align-items:center;gap:8px}
@@ -185,7 +204,7 @@ td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
 .small{font-size:14px;color:var(--mut)}
 footer{background:var(--ai);color:#dfe4ff;font-size:14px}
 @media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.map{height:420px;min-height:0}.pan{height:auto;min-height:0;border-left:0}.tl{grid-row:2}.two,.calc{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.map{height:380px}.note{display:none}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;border:0;padding:3px 0;text-align:left}.stack td::before{content:attr(data-l);font-weight:700;color:var(--mut);font-size:13px}.stack td.n{white-space:normal}.chk b{min-width:0}.chk label{grid-template-columns:28px minmax(0,1fr)}.chk span{grid-column:2}.pan{padding:18px 16px}}
+@media(max-width:600px){.hopt li{grid-template-columns:minmax(0,1fr)}.hp{text-align:left;white-space:normal}.hp b{display:inline;margin-right:8px}.hp .hm{display:inline}.hp .hm+.hm::before{content:" · "}.map{height:380px}.note{display:none}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;border:0;padding:3px 0;text-align:left}.stack td::before{content:attr(data-l);font-weight:700;color:var(--mut);font-size:13px}.stack td.n{white-space:normal}.chk b{min-width:0}.chk label{grid-template-columns:28px minmax(0,1fr)}.chk span{grid-column:2}.pan{padding:18px 16px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
@@ -209,14 +228,20 @@ footer{background:var(--ai);color:#dfe4ff;font-size:14px}
 </div>
 </header>
 <nav class="scroll" aria-label="Abschnitte">
-<a href="#karte">Karte</a><a href="#budget">Kosten</a><a href="#vorab">Vor der Reise</a><a href="#quellen">Quellen</a>
+<a href="#karte">Karte</a><a href="#hotels">Hotels</a><a href="#budget">Kosten</a><a href="#vorab">Vor der Reise</a><a href="#quellen">Quellen</a>
 </nav>
+
+<section class="band" id="hotels"><div class="wrap">
+<h2>Hotels: vier Optionen pro Nacht</h2>
+<p class="lede">Gesucht am 22. Dezember 2026 auf Booking.com für drei Erwachsene in einem Zimmer, Ziel ¥14.000–17.000 pro Nacht und eine Bewertung ab 8 von 10. Wo es das nicht gab, stehen die nächstbesten Treffer da. „Tipp“ ist die beste Mischung aus Lage, Bewertung und Preis. Die Links öffnen Booking.com mit euren Daten. Preise ändern sich, teils kommt noch eine kleine Übernachtungssteuer dazu.</p>
+<div class="hgrid" id="hgrid"></div>
+</div></section>
 
 <section class="band alt" id="budget"><div class="wrap">
 <h2>Kosten: geschätzt und tatsächlich</h2>
 <p class="lede">Jeder Posten hat eine Schätzung. Sobald etwas bezahlt ist, tragt den echten Betrag ein und wählt € oder ¥. Der Kurs des Eintragstags wird mitgespeichert, damit sich bezahlte Beträge später nicht mehr verschieben. Die Prognose nimmt echte Beträge, wo es sie gibt, sonst die Mitte der Schätzung. Hotels mit einem Zimmer für alle, ein Auto für alle.</p>
 <div class="kctl">
-<label for="pp">Personen<input id="pp" type="number" min="1" max="12" value="2"></label>
+<label for="pp">Personen<input id="pp" type="number" min="1" max="12" value="3"></label>
 <label for="fx">Kurs: 1 € = … ¥<input id="fx" type="number" min="50" max="300" step="0.01" value="180"></label>
 <button class="btn kb" type="button" id="kexp">Als JSON kopieren</button>
 <button class="btn kb" type="button" id="kres">Eigene Einträge löschen</button>
@@ -252,6 +277,9 @@ const STAY={};T.tage.forEach(t=>{if(t.hotel!=null)STAY[t.tag]=t.hotel});
 const NL=T.hotels.map((h,i)=>{const ds=T.tage.filter(t=>t.hotel===i).map(t=>t.tag);return[P[h.ort][1],ds.length>1?ds[0]+".–"+ds[ds.length-1]+". "+MN:ds[0]+". "+MN,ds.length+(ds.length>1?" Nächte":" Nacht"),ds[0],h.ort]}).filter(n=>n[3]!==undefined);
 const PL=Object.fromEntries(Object.entries(T.orte).map(([k,o])=>[k,{k:(o.kultur||[]).map(x=>x.text),e:(o.essen||[]).map(x=>x.text),t:(o.trinken||[]).map(x=>x.text)}]));
 const HT=T.hotels.map(h=>[h.naechte,h.stadt,h.empfehlung,h.alternativen,h.preis,h.hinweis,h.preisMin,h.preisMax,h.anzahlNaechte]);
+const PP=T.reise.personen||1,yen=n=>"¥"+(Math.round(n/100)*100).toLocaleString("de-DE"),bew=n=>Number(n).toFixed(1).replace(".",",");
+const HL=o=>`<a href="${o.url.replace(/&/g,"&amp;")}" target="_blank" rel="noopener">${o.name}</a>`;
+const HOPT=i=>(T.hotels[i].optionen||[]).map(o=>`<li>${HL(o)} <small>${yen(o.preis)} pro Nacht${o.bewertung?" · "+bew(o.bewertung):""}${o.tipp?" · Tipp":""}</small></li>`).join("");
 const CK=T.checkliste.map(r=>[r.wann,r.was]),SR=T.quellen.map(r=>[r.titel,r.url]);
 const VB={};(T.verbindungen||[]).forEach(v=>VB[v.tag+"|"+v.von+"|"+v.nach]=v);
 $("pp").value=T.reise.personen;$("fx").value=T.reise.wechselkurs;
@@ -277,7 +305,7 @@ BL["Straßenkarte"].addTo(map);if(L.control.layers)L.control.layers(BL,null,{pos
 const LY=L.layerGroup().addTo(map);
 const ll=k=>[P[k][3],P[k][2]];
 const fit=(keys,mx=.3,my=.2)=>{const la=keys.map(k=>P[k][3]),lo=keys.map(k=>P[k][2]);let a=Math.min(...la),b=Math.max(...la),c=Math.min(...lo),d=Math.max(...lo);if(b-a<my){const m=(a+b)/2;a=m-my/2;b=m+my/2}if(d-c<mx){const m=(c+d)/2;c=m-mx/2;d=m+mx/2}return L.latLngBounds([a,c],[b,d])};
-const overview=()=>fit(["FUK","BEP","TSU","TYO","KAM","AKA","HIM"]);
+const overview=()=>fit(["MYZ","FUK","BEP","TYO","KAM","AKA","HIM"].filter(k=>P[k]));
 const flyTo=v=>{draw();const pad=mb.clientWidth<600?[24,24]:[50,50];RM?map.fitBounds(v,{padding:pad}):map.flyToBounds(v,{padding:pad,duration:.9,maxZoom:13})};
 const COL={car:"#d93a1f",sk:"#1f2f6b",fl:"#1f2f6b",tr:"#c98a00",loc:"#1f2f6b",arr:"#1f2f6b",dep:"#1f2f6b"};
 const curve=(a,b,o)=>{const p=ll(a),q=ll(b),mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,dy=q[0]-p[0],dx=q[1]-p[1],c=[mx+dx*o,my-dy*o],r=[];for(let i=0;i<=32;i++){const t=i/32,u=1-t;r.push([u*u*p[0]+2*u*t*c[0]+t*t*q[0],u*u*p[1]+2*u*t*c[1]+t*t*q[1]])}return r};
@@ -304,7 +332,7 @@ new ResizeObserver(()=>map.invalidateSize()).observe(mb);
 const PHN={Tokyo:"Tokyo",Kyushu:"Kyushu",Yamaguchi:"Yamaguchi",Hiroshima:"Hiroshima","Seto-Inlandsee":"Seto-Inlandsee",Kansai:"Kansai"};
 let tl="",col=1,lastPh="",spans=[];
 D.forEach((d,i)=>{const p=d[0]==="Tokyo: Ankunft"?"Tokyo":d[0];if(p!==lastPh){spans.push([p,i+1,1]);lastPh=p}else spans[spans.length-1][2]++});
-tl+=spans.map(s=>`<div class="phs" style="grid-column:${s[1]}/span ${s[2]}" title="${PHN[s[0]]}">${PHN[s[0]]}</div>`).join("");
+tl+=spans.map(s=>`<div class="phs" style="grid-column:${s[1]}/span ${s[2]}" title="${PHN[s[0]]||s[0]}">${PHN[s[0]]||s[0]}</div>`).join("");
 tl+=D.map((d,i)=>{const st=S[d[1]][1],last=P[st[st.length-1]][1].split(" ")[0];return`<button class="dbtn" type="button" role="tab" id="t${d[1]}" style="grid-column:${i+1};--m:${MC[S[d[1]][0]]}" aria-label="${d[2]} ${d[1]}. März: ${TT[d[1]]}"><small>${d[2]}</small><strong>${d[1]}</strong><span>${d[1]==="25"?"Abflug":last}</span></button>`}).join("");
 $("tl").innerHTML=tl;
 const pan=$("pan");
@@ -345,7 +373,7 @@ const pick=(d,scroll)=>{const D0=D.find(x=>x[1]===String(d));if(!D0)return showA
 document.querySelectorAll(".dbtn").forEach(b=>{const on=b.id==="t"+sel;b.classList.toggle("sel",on);b.setAttribute("aria-selected",on)});
 if(scroll){const b=$("t"+sel);b&&b.scrollIntoView({block:"nearest",inline:"center",behavior:RM?"auto":"smooth"})}
 const st=S[sel][1],seen=[];st.forEach(k=>{if(!seen.includes(k))seen.push(k)});const hi=STAY[sel];
-pan.innerHTML=`<div class="dhead"><b>${sel}</b><div><span>${D0[2]}, ${sel}. März 2027</span><h2>${TT[sel]}</h2></div></div><ul class="chips">${D0[3].map(c=>`<li class="${/Auto |Rückgabe/.test(c)?"car":/Autofrei/.test(c)?"free":""}">${c}</li>`).join("")}</ul><p class="small" style="margin:0 0 4px">Ort antippen für Highlights:</p><ol class="stops">${seen.map((k,i)=>`<li>${seen.length>1?`<em>${i+1}</em>`:""}<button class="lnk" type="button" data-p="${k}">${P[k][1]}</button></li>`).join("")}</ol>${st.length>1?`<ul class="conns">${st.slice(0,-1).map((k,i)=>{const v=VB[sel+"|"+k+"|"+st[i+1]];return v?`<li><button class="conn" type="button" data-c="${sel}|${k}|${st[i+1]}"><span>${P[k][1]} → ${P[st[i+1]][1]}</span><small>${v.mittel}, ${v.dauer}</small></button></li>`:""}).join("")}</ul>`:""}<ul class="pl">${D0[4].map(x=>`<li>${x}</li>`).join("")}</ul><p><strong>Essen & Trinken:</strong> ${D0[5]}</p><p class="tip"><strong>Abseits:</strong> ${D0[6]}</p>${hi!==undefined?`<div class="stay"><b>Übernachtung: ${D0[7]}</b><a href="#vorab">Hotel buchen: ToDo in der Checkliste</a></div>`:`<div class="stay"><b>Nachtflug ab Tokyo</b>Gepäck im Hotel lassen, ca. 3 h vor Abflug am Terminal.</div>`}<div class="nav2"><button class="btn" type="button" id="prev" ${sel==="8"?"disabled":""}>← Vortag</button><button class="btn" type="button" id="next" ${sel==="25"?"disabled":""}>Nächster Tag →</button></div>`;
+pan.innerHTML=`<div class="dhead"><b>${sel}</b><div><span>${D0[2]}, ${sel}. März 2027</span><h2>${TT[sel]}</h2></div></div><ul class="chips">${D0[3].map(c=>`<li class="${/Auto |Rückgabe/.test(c)?"car":/Autofrei/.test(c)?"free":""}">${c}</li>`).join("")}</ul><p class="small" style="margin:0 0 4px">Ort antippen für Highlights:</p><ol class="stops">${seen.map((k,i)=>`<li>${seen.length>1?`<em>${i+1}</em>`:""}<button class="lnk" type="button" data-p="${k}">${P[k][1]}</button></li>`).join("")}</ol>${st.length>1?`<ul class="conns">${st.slice(0,-1).map((k,i)=>{const v=VB[sel+"|"+k+"|"+st[i+1]];return v?`<li><button class="conn" type="button" data-c="${sel}|${k}|${st[i+1]}"><span>${P[k][1]} → ${P[st[i+1]][1]}</span><small>${v.mittel}, ${v.dauer}</small></button></li>`:""}).join("")}</ul>`:""}<ul class="pl">${D0[4].map(x=>`<li>${x}</li>`).join("")}</ul><p><strong>Essen & Trinken:</strong> ${D0[5]}</p><p class="tip"><strong>Abseits:</strong> ${D0[6]}</p>${hi!==undefined?`<div class="stay"><b>Übernachtung: ${D0[7]}</b>${HOPT(hi)?`<ol>${HOPT(hi)}</ol>`:""}<a href="#hotels">Alle Hotel-Optionen mit Details</a></div>`:`<div class="stay"><b>Nachtflug ab Tokyo</b>Gepäck im Hotel lassen, ca. 3 h vor Abflug am Terminal.</div>`}<div class="nav2"><button class="btn" type="button" id="prev" ${sel==="8"?"disabled":""}>← Vortag</button><button class="btn" type="button" id="next" ${sel==="25"?"disabled":""}>Nächster Tag →</button></div>`;
 pan.scrollTop=0;$("prev").onclick=()=>go(-1);$("next").onclick=()=>go(1);
 flyTo(fit(st));try{history.replaceState(null,"","#tag-"+sel)}catch(e){}};
 const go=n=>{const i=D.findIndex(x=>x[1]===sel);const j=Math.max(0,Math.min(D.length-1,(i<0?-1:i)+n));pick(D[j][1],true)};
@@ -402,7 +430,9 @@ const getFx=i=>{if(i>=FXAPI.length){$("fxinfo").textContent=`Tageskurs nicht abr
 getFx(0);
 
 let saved={};try{saved=JSON.parse(localStorage.getItem("jp27chk")||"{}")}catch(e){}
-const HTD=T.hotels.map((h,i)=>["Hotel buchen",`<strong>${h.stadt}, ${h.naechte}</strong> (${h.anzahlNaechte} ${h.anzahlNaechte>1?"Nächte":"Nacht"}): Empfehlung ${h.empfehlung}. Alternativen: ${h.alternativen}. Richtwert ${h.preis} pro Nacht. ${h.hinweis}.`,"h"+i]);
+const NN=n=>n+(n>1?" Nächte":" Nacht");
+const HTD=T.hotels.map((h,i)=>{const tp=(h.optionen||[]).find(o=>o.tipp);return["Hotel buchen",`<strong>${h.stadt}, ${h.naechte}</strong> (${NN(h.anzahlNaechte)}, ein Zimmer für ${PP}): ${tp?`Tipp ${HL(tp)} für ${yen(tp.preis)} pro Nacht, drei weitere unter <a href="#hotels">Hotels</a>`:`Empfehlung ${h.empfehlung}. Alternativen: ${h.alternativen}`}. Richtwert ${h.preis} pro Nacht.`,"h"+i]});
+$("hgrid").innerHTML=T.hotels.map(h=>`<article class="hcard"><h3>${h.stadt}<small>${h.naechte} · ${NN(h.anzahlNaechte)}</small></h3><p>${h.hinweis}.</p><ul class="hopt">${(h.optionen||[]).map(o=>`<li><div>${HL(o)}${o.tipp?'<span class="tipp">TIPP</span>':""}<div class="hm">${o.bewertung?`<span class="hsc">${bew(o.bewertung)}</span>${o.bewertungen.toLocaleString("de-DE")} Bewertungen`:"auf Booking.com noch ohne Bewertung"} · ${o.typ} · ${o.lage}</div>${o.extras.map(x=>`<span class="hx">${x}</span>`).join("")}</div><div class="hp"><b>${yen(o.preis)}</b><span class="hm">pro Nacht</span><span class="hm">${yen(o.preis/PP)} p. P.</span>${h.anzahlNaechte>1?`<span class="hm">${yen(o.preisGesamt)} für ${NN(h.anzahlNaechte)}</span>`:""}</div></li>`).join("")}</ul></article>`).join("");
 const ALL=[...HTD,...CK.map((c,i)=>[c[0],c[1],String(i)])];
 $("chk").innerHTML=ALL.map(c=>`<li><label><input type="checkbox" id="c${c[2]}" ${saved[c[2]]?"checked":""}><b>${c[0]}</b><span>${c[1]}</span></label></li>`).join("");
 $("chk").addEventListener("change",e=>{saved[e.target.id.slice(1)]=e.target.checked;try{localStorage.setItem("jp27chk",JSON.stringify(saved))}catch(x){}});
